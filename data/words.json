@@ -12324,5 +12324,515 @@
       }
     ],
     "added": "2026-11-28"
+  },
+  {
+    "type": "idiom",
+    "term": "pave the way",
+    "meaning": "길을 닦다, 기반을 마련하다",
+    "note": "다음 일이 가능하도록 준비하거나 여건을 만들 때. pave the way for ~. 뉴스 단골. clear the way(앱에 저장됨)와 비슷하지만 pave the way는 '장기적 기반'에 초점. lay the groundwork(앱에 저장됨)도 비슷.",
+    "examples": [
+      {
+        "en": "The statement could pave the way for the party to join the government.",
+        "ko": "그 발언은 그 정당이 정부에 참여할 길을 열 수 있다."
+      },
+      {
+        "en": "Early pioneers paved the way for women in science.",
+        "ko": "초기 개척자들이 과학계 여성들의 길을 닦았다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "idiom",
+    "term": "gain ground",
+    "meaning": "세력을 넓히다, 지지를 얻다, 따라잡다",
+    "note": "인기·영향력·점유율이 커질 때. gain ground on ~(~를 따라잡다). 반대 lose ground. make up ground(앱에 저장됨, 격차를 좁히다)와 비슷.",
+    "examples": [
+      {
+        "en": "The ruling party gained ground in local elections.",
+        "ko": "여당은 지방선거에서 세력을 넓혔다."
+      },
+      {
+        "en": "Electric cars are gaining ground in Europe.",
+        "ko": "유럽에서 전기차가 점점 입지를 넓히고 있다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "idiom",
+    "term": "bounce back",
+    "meaning": "회복하다, 다시 일어서다",
+    "note": "하락·실패·병에서 빠르게 회복할 때. Stocks bounced back.(주가가 반등했다) 중립, 일상·뉴스 모두. 비슷한 rebound, recover.",
+    "examples": [
+      {
+        "en": "AI stocks bounced back strongly on Friday.",
+        "ko": "AI 관련주가 금요일 강하게 반등했다."
+      },
+      {
+        "en": "She bounced back quickly after the surgery.",
+        "ko": "그녀는 수술 후 빨리 회복했다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "idiom",
+    "term": "on the line",
+    "meaning": "위태로운, 걸려 있는",
+    "note": "잃을 위험에 처한 것. jobs/reputation/lives are on the line(일자리/평판/목숨이 걸려 있다), put something on the line(~을 걸다). 중립.",
+    "examples": [
+      {
+        "en": "With the election so close, a lot is on the line.",
+        "ko": "선거가 박빙이라 많은 것이 걸려 있다."
+      },
+      {
+        "en": "He put his reputation on the line to support the plan.",
+        "ko": "그는 그 계획을 지지하는 데 자기 평판을 걸었다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "idiom",
+    "term": "make headlines",
+    "meaning": "화제가 되다, 크게 보도되다",
+    "note": "뉴스 머리기사에 오를 만큼 주목받을 때. make headlines for ~(~로 화제가 되다). 중립.",
+    "examples": [
+      {
+        "en": "The company made headlines with its record IPO.",
+        "ko": "그 회사는 사상 최대 IPO로 화제가 됐다."
+      },
+      {
+        "en": "He made headlines for all the wrong reasons.",
+        "ko": "그는 안 좋은 이유로만 화제가 됐다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "idiom",
+    "term": "steal the show",
+    "meaning": "가장 주목받다, 인기를 독차지하다",
+    "note": "행사·공연에서 다른 사람보다 더 눈에 띌 때. 캐주얼~중립, 칭찬. 비슷한 steal the spotlight.",
+    "examples": [
+      {
+        "en": "The giant balloons stole the show at the parade.",
+        "ko": "거대한 풍선들이 퍼레이드에서 가장 큰 주목을 받았다."
+      },
+      {
+        "en": "Her speech stole the show.",
+        "ko": "그녀의 연설이 인기를 독차지했다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "idiom",
+    "term": "the lion's share",
+    "meaning": "가장 큰 몫, 대부분",
+    "note": "전체에서 가장 많은 부분. the lion's share of ~(~의 대부분). 중립, 경제 뉴스 단골.",
+    "examples": [
+      {
+        "en": "Nvidia takes the lion's share of the AI chip market.",
+        "ko": "엔비디아가 AI 칩 시장의 대부분을 차지한다."
+      },
+      {
+        "en": "The lion's share of the budget goes to defense.",
+        "ko": "예산의 가장 큰 몫이 국방에 쓰인다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "idiom",
+    "term": "against the clock",
+    "meaning": "시간에 쫓기며, 촉박하게",
+    "note": "마감 전에 끝내려고 서두를 때. race/work against the clock. 중립. race to(앱에 저장됨)와 함께.",
+    "examples": [
+      {
+        "en": "Rescuers are racing against the clock to find survivors.",
+        "ko": "구조대는 시간과 싸우며 생존자를 찾고 있다."
+      },
+      {
+        "en": "We worked against the clock to finish the report.",
+        "ko": "보고서를 끝내려고 시간에 쫓기며 일했다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "idiom",
+    "term": "hold the line",
+    "meaning": "(가격·입장·방어선을) 지키다, 버티다",
+    "note": "압박에도 현 상태를 유지할 때. hold the line on prices/taxes(가격/세금을 동결 유지하다). 전화에선 '끊지 말고 기다려 주세요'(Please hold the line). 중립.",
+    "examples": [
+      {
+        "en": "The company is trying to hold the line on prices.",
+        "ko": "그 회사는 가격을 그대로 유지하려 애쓰고 있다."
+      },
+      {
+        "en": "Please hold the line while I transfer your call.",
+        "ko": "전화 연결해 드리는 동안 끊지 말고 기다려 주세요."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "idiom",
+    "term": "back in business",
+    "meaning": "다시 정상 운영하는, 재개한",
+    "note": "멈췄던 일·가게가 다시 돌아갈 때. We're back in business!(다시 시작이다!) 캐주얼.",
+    "examples": [
+      {
+        "en": "After the power came back, the café was back in business.",
+        "ko": "전기가 돌아오자 카페는 다시 영업을 시작했다."
+      },
+      {
+        "en": "The laptop is fixed. We're back in business!",
+        "ko": "노트북 고쳤어. 다시 시작이다!"
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "word",
+    "term": "blockade",
+    "meaning": "(명) 봉쇄 / (동) 봉쇄하다",
+    "note": "군사력으로 항구·지역 출입을 막는 것. naval blockade(해상 봉쇄), breach/break a blockade(봉쇄를 뚫다), lift a blockade(봉쇄를 풀다).",
+    "examples": [
+      {
+        "en": "The vessel tried to breach the naval blockade of Iranian ports.",
+        "ko": "그 선박은 이란 항구에 대한 해상 봉쇄를 뚫으려 했다."
+      },
+      {
+        "en": "Protesters blockaded the main road.",
+        "ko": "시위대가 주요 도로를 봉쇄했다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "word",
+    "term": "disable",
+    "meaning": "(동) 무력화하다, 작동을 멈추게 하다; (기능을) 끄다",
+    "note": "① 군사: disable a vessel/missile(선박/미사일을 무력화하다). ② IT: disable notifications/an account(알림/계정을 끄다·비활성화하다). 반대 enable. 형용사 disabled(장애가 있는; 비활성화된).",
+    "examples": [
+      {
+        "en": "The U.S. military disabled another commercial vessel.",
+        "ko": "미군이 또 다른 상선을 무력화했다."
+      },
+      {
+        "en": "You can disable notifications in the settings.",
+        "ko": "설정에서 알림을 끌 수 있어요."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "word",
+    "term": "casualty",
+    "meaning": "(명) 사상자, 피해자; 희생물",
+    "note": "사망자와 부상자를 합친 말. casualty counts/figures(사상자 수), heavy casualties. 비유로 a casualty of ~(~의 희생양). toll(앱에 저장됨, 사망자 수)과 함께.",
+    "examples": [
+      {
+        "en": "Casualty counts from the explosion differ between sources.",
+        "ko": "폭발 사상자 수는 출처마다 다르다."
+      },
+      {
+        "en": "Small shops were the first casualties of the recession.",
+        "ko": "작은 가게들이 불황의 첫 희생양이었다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "word",
+    "term": "rebound",
+    "meaning": "(동/명) 반등(하다), 회복(하다)",
+    "note": "떨어졌다가 다시 오를 때. stocks rebound, a strong rebound, rebound from losses. rally(앱에 저장됨), bounce back과 비슷.",
+    "examples": [
+      {
+        "en": "AI stocks rebounded strongly on Friday.",
+        "ko": "AI 관련주가 금요일 강하게 반등했다."
+      },
+      {
+        "en": "Consumer spending rebounded in November.",
+        "ko": "11월 소비 지출이 회복됐다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "word",
+    "term": "countersue",
+    "meaning": "(동) 맞고소하다, 반소를 제기하다",
+    "note": "소송을 당한 쪽이 상대를 다시 고소하는 것. countersue someone for/over ~. 명사 countersuit / counterclaim. sue(고소하다)에 counter(반대)를 붙인 말.",
+    "examples": [
+      {
+        "en": "OpenAI countersued Apple over alleged trade secret theft.",
+        "ko": "오픈AI는 영업비밀 탈취 의혹을 두고 애플을 맞고소했다."
+      },
+      {
+        "en": "The landlord sued, and the tenant countersued.",
+        "ko": "집주인이 고소하자 세입자가 맞고소했다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "word",
+    "term": "trade secret",
+    "meaning": "(명) 영업비밀",
+    "note": "회사만 아는 기술·공정·고객 정보 등 경쟁력의 핵심. steal/protect trade secrets, trade secret theft. 법률·기업 뉴스 단골.",
+    "examples": [
+      {
+        "en": "The lawsuit accuses the company of stealing trade secrets.",
+        "ko": "그 소송은 회사가 영업비밀을 훔쳤다고 주장한다."
+      },
+      {
+        "en": "The recipe is a closely guarded trade secret.",
+        "ko": "그 레시피는 철저히 지켜지는 영업비밀이다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "word",
+    "term": "decisive",
+    "meaning": "(형) 결정적인; 단호한",
+    "note": "① 결과를 좌우하는: a decisive election/moment/victory. ② 망설이지 않는: a decisive leader(결단력 있는 지도자). 반대 indecisive(우유부단한).",
+    "examples": [
+      {
+        "en": "Spain heads into a decisive election this weekend.",
+        "ko": "스페인이 이번 주말 결정적인 선거를 치른다."
+      },
+      {
+        "en": "We need a decisive leader in a crisis.",
+        "ko": "위기엔 결단력 있는 지도자가 필요하다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "word",
+    "term": "unveil",
+    "meaning": "(동) 공개하다, 발표하다",
+    "note": "새 제품·계획·기념물을 처음 선보일 때(원래 '베일을 벗기다'). unveil a plan/product/statue. reveal보다 공식적이고 '처음 선보임'에 초점. 헤드라인 단골.",
+    "examples": [
+      {
+        "en": "Putin unveiled Russia's newest nuclear-powered submarine.",
+        "ko": "푸틴은 러시아의 최신 핵추진 잠수함을 공개했다."
+      },
+      {
+        "en": "The company will unveil its new phone next week.",
+        "ko": "그 회사는 다음 주 신형 폰을 공개한다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "word",
+    "term": "affirm",
+    "meaning": "(동) 단언하다, (공식적으로) 확인하다, 지지하다",
+    "note": "입장·사실을 분명히 밝힐 때. affirm that ~, affirm support for ~. 법원에선 '원심을 확정하다'(affirm a ruling). 명사 affirmation. confirm(확인하다)과 비슷하지만 affirm은 '입장 표명'에 초점.",
+    "examples": [
+      {
+        "en": "The party leader affirmed that his party considers Hamas a terror group.",
+        "ko": "당 대표는 자당이 하마스를 테러 단체로 본다고 분명히 밝혔다."
+      },
+      {
+        "en": "The appeals court affirmed the lower court's ruling.",
+        "ko": "항소법원은 하급심 판결을 확정했다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "word",
+    "term": "clip",
+    "meaning": "(동) 살짝 부딪치다, 스치다; 자르다 / (명) 짧은 영상, 클립",
+    "note": "① 차량·비행기가 스치듯 부딪힘: clip wings(날개끼리 부딪히다), clip a curb. ② 자르다: clip coupons/nails. ③ 명사: a video clip(짧은 영상), a paper clip.",
+    "examples": [
+      {
+        "en": "Two jets clipped wings at a Washington-area airport.",
+        "ko": "워싱턴 인근 공항에서 여객기 두 대의 날개가 부딪혔다."
+      },
+      {
+        "en": "She shared a short clip of the parade.",
+        "ko": "그녀는 퍼레이드의 짧은 영상을 공유했다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "phrase",
+    "term": "more than expected",
+    "meaning": "예상보다 더",
+    "note": "수치가 예측치를 넘었을 때. rose/fell more than expected(예상보다 더 올랐다/떨어졌다). 경제 뉴스 단골. 반대 less than expected. 비슷한 better/worse than expected.",
+    "examples": [
+      {
+        "en": "Consumer confidence rose more than expected in November.",
+        "ko": "11월 소비자 신뢰지수가 예상보다 더 올랐다."
+      },
+      {
+        "en": "The trip cost more than expected.",
+        "ko": "여행 비용이 예상보다 더 들었다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "phrase",
+    "term": "climb back above",
+    "meaning": "다시 ~ 위로 올라서다",
+    "note": "떨어졌던 가격·수치가 기준선을 회복할 때. climb back above the IPO price/$100(공모가/100달러 위로 회복하다). 반대 fall back below(다시 ~ 아래로 떨어지다).",
+    "examples": [
+      {
+        "en": "Anthropic shares climbed back above their IPO price.",
+        "ko": "앤트로픽 주가가 다시 공모가 위로 올라섰다."
+      },
+      {
+        "en": "The index climbed back above 5,000.",
+        "ko": "지수가 다시 5,000선을 회복했다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "phrase",
+    "term": "as a precaution",
+    "meaning": "만일에 대비해, 예방 차원에서",
+    "note": "당장 문제는 없지만 안전을 위해 미리 조치할 때. 공지·뉴스 단골. as a precautionary measure도 같음. just in case(앱의 in case)와 비슷하지만 더 공식적.",
+    "examples": [
+      {
+        "en": "The school was closed as a precaution.",
+        "ko": "예방 차원에서 학교가 휴교했다."
+      },
+      {
+        "en": "He was taken to the hospital as a precaution.",
+        "ko": "그는 만일에 대비해 병원으로 옮겨졌다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "phrase",
+    "term": "in the face of",
+    "meaning": "~에 직면해서, ~에도 불구하고",
+    "note": "어려움·반대 앞에서. in the face of criticism/pressure/danger. despite(앱의 in spite of)와 비슷하지만 '맞서는' 느낌.",
+    "examples": [
+      {
+        "en": "The government held firm in the face of mounting pressure.",
+        "ko": "정부는 커지는 압박에도 버텼다."
+      },
+      {
+        "en": "She stayed calm in the face of danger.",
+        "ko": "그녀는 위험 앞에서도 침착했다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "phrase",
+    "term": "by contrast",
+    "meaning": "대조적으로, 이와 달리",
+    "note": "앞 내용과 대비되는 사실을 말할 때. 글·보고서 단골. 비슷한 in contrast, on the other hand(앱에 저장됨), whereas.",
+    "examples": [
+      {
+        "en": "Tech stocks fell. By contrast, energy stocks rose.",
+        "ko": "기술주는 떨어졌다. 이와 달리 에너지주는 올랐다."
+      },
+      {
+        "en": "Last year was dry. This year, by contrast, has been very wet.",
+        "ko": "작년은 건조했다. 대조적으로 올해는 비가 무척 많았다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "phrase",
+    "term": "up and running",
+    "meaning": "정상 가동 중인, 작동하는",
+    "note": "시스템·사업이 제대로 돌아가기 시작했을 때. get ~ up and running(~을 가동시키다). 업무·IT 단골.",
+    "examples": [
+      {
+        "en": "The new system will be up and running by Monday.",
+        "ko": "새 시스템은 월요일까지 가동될 것이다."
+      },
+      {
+        "en": "It took a week to get the store up and running.",
+        "ko": "가게를 정상 운영하는 데 일주일 걸렸다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "phrase",
+    "term": "on a daily basis",
+    "meaning": "매일, 날마다",
+    "note": "daily보다 격식 있는 표현. on a regular/weekly/case-by-case basis(정기적으로/매주/사례별로) 같은 틀. 업무·보고서 단골.",
+    "examples": [
+      {
+        "en": "I check my email on a daily basis.",
+        "ko": "나는 매일 이메일을 확인한다."
+      },
+      {
+        "en": "Prices are reviewed on a weekly basis.",
+        "ko": "가격은 매주 검토된다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "phrase",
+    "term": "in place",
+    "meaning": "시행 중인, 갖춰진; 제자리에",
+    "note": "규칙·제도·시스템이 이미 마련돼 있을 때. put ~ in place(~을 마련하다, 도입하다), remain in place(유지되다). 반대 out of place(어울리지 않는).",
+    "examples": [
+      {
+        "en": "The blockade remains in place.",
+        "ko": "봉쇄는 여전히 유지되고 있다."
+      },
+      {
+        "en": "We need to put a backup plan in place.",
+        "ko": "대비책을 마련해야 해."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "phrase",
+    "term": "to date",
+    "meaning": "지금까지",
+    "note": "현재까지의 누적. 보고서·뉴스에서 so far(앱에 저장됨)의 격식체. at least the 15th vessel to date(지금까지 최소 15번째 선박).",
+    "examples": [
+      {
+        "en": "It is at least the 15th vessel disabled to date.",
+        "ko": "지금까지 무력화된 선박은 최소 15척째다."
+      },
+      {
+        "en": "To date, no one has claimed responsibility.",
+        "ko": "지금까지 아무도 배후를 자처하지 않았다."
+      }
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "type": "phrase",
+    "term": "so to speak",
+    "meaning": "말하자면, 이를테면",
+    "note": "비유적·느슨한 표현임을 알릴 때 문장 중간이나 끝에 붙임. 대화·글 모두. 비슷한 in a sense(앱에 저장됨), as it were(더 격식).",
+    "examples": [
+      {
+        "en": "He's the brain of the team, so to speak.",
+        "ko": "그는 말하자면 팀의 두뇌야."
+      },
+      {
+        "en": "We're all in the same boat, so to speak.",
+        "ko": "이를테면 우리 모두 같은 배를 탄 셈이지."
+      }
+    ],
+    "added": "2026-11-29"
   }
 ]
