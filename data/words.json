@@ -12834,5 +12834,515 @@
       }
     ],
     "added": "2026-11-29"
+  },
+  {
+    "type": "idiom",
+    "term": "weigh on",
+    "meaning": "~을 짓누르다, ~에 부담을 주다",
+    "note": "걱정·악재가 사람·시장·경제를 압박할 때. weigh on markets/the economy/someone's mind. 뉴스 단골(Sanctions weigh on the currency). 비슷한 drag down, take a toll on.",
+    "examples": [
+      {
+        "en": "Sanctions and a blockade continue to weigh on Iran's currency.",
+        "ko": "제재와 봉쇄가 이란 통화를 계속 짓누르고 있다."
+      },
+      {
+        "en": "The decision has been weighing on my mind all week.",
+        "ko": "그 결정이 일주일 내내 마음을 짓눌렀어."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "idiom",
+    "term": "come from behind",
+    "meaning": "역전하다, 뒤지다가 따라잡아 이기다",
+    "note": "경기·선거에서 뒤처져 있다가 이길 때. a come-from-behind win(역전승). 스포츠 뉴스 단골. turn the tables(앱에 저장됨)와 비슷.",
+    "examples": [
+      {
+        "en": "Oklahoma came from behind to beat Missouri.",
+        "ko": "오클라호마는 역전해서 미주리를 이겼다."
+      },
+      {
+        "en": "It was a thrilling come-from-behind victory.",
+        "ko": "짜릿한 역전승이었다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "idiom",
+    "term": "throw one's hat in the ring",
+    "meaning": "출마를 선언하다, 경쟁에 뛰어들다",
+    "note": "선거·경쟁에 공식 참여할 때. 중립, 정치 뉴스 단골. 비슷한 enter the race, announce a run.",
+    "examples": [
+      {
+        "en": "Three more candidates threw their hats in the ring.",
+        "ko": "후보 세 명이 추가로 출마를 선언했다."
+      },
+      {
+        "en": "I'm thinking of throwing my hat in the ring for team leader.",
+        "ko": "팀장 자리에 지원해 볼까 생각 중이야."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "idiom",
+    "term": "too close to call",
+    "meaning": "승부를 예측하기 어려운, 박빙인",
+    "note": "선거·경기 결과가 너무 팽팽해 아직 판정할 수 없을 때. 선거 뉴스 단골. down to the wire(앱에 저장됨)와 비슷.",
+    "examples": [
+      {
+        "en": "The race is still too close to call.",
+        "ko": "그 선거는 아직 승부를 예측하기 어렵다."
+      },
+      {
+        "en": "Networks said the state was too close to call.",
+        "ko": "방송사들은 그 주가 박빙이라 판정을 미뤘다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "idiom",
+    "term": "hang in the balance",
+    "meaning": "(결과가) 불확실하다, 위태롭다",
+    "note": "운명·결과가 아직 정해지지 않고 어느 쪽으로든 갈 수 있을 때. Thousands of jobs hang in the balance.(수천 개 일자리가 걸려 있다) 중립, 뉴스.",
+    "examples": [
+      {
+        "en": "The future of the coalition hangs in the balance.",
+        "ko": "연정의 앞날이 불확실하다."
+      },
+      {
+        "en": "Thousands of jobs hang in the balance.",
+        "ko": "수천 개의 일자리가 위태롭다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "idiom",
+    "term": "rock the boat",
+    "meaning": "평지풍파를 일으키다, 분란을 만들다",
+    "note": "잘 돌아가는 상황을 괜히 흔들 때. 주로 부정문 Don't rock the boat.(괜히 분란 만들지 마) 캐주얼~중립.",
+    "examples": [
+      {
+        "en": "He didn't want to rock the boat by complaining.",
+        "ko": "그는 불평해서 분란을 일으키고 싶지 않았다."
+      },
+      {
+        "en": "Don't rock the boat right before the deal closes.",
+        "ko": "거래 성사 직전에 괜히 판 흔들지 마."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "idiom",
+    "term": "neck and neck",
+    "meaning": "막상막하인, 대등한",
+    "note": "경주·선거에서 거의 차이가 없을 때. 경마에서 말 목이 나란한 모습. be neck and neck (with ~). too close to call과 비슷.",
+    "examples": [
+      {
+        "en": "The two candidates are neck and neck in the polls.",
+        "ko": "두 후보가 여론조사에서 막상막하다."
+      },
+      {
+        "en": "The runners were neck and neck at the finish.",
+        "ko": "주자들은 결승선에서 거의 동시였다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "idiom",
+    "term": "call someone's bluff",
+    "meaning": "(허세를 부리는 상대에게) 해볼 테면 해보라고 하다",
+    "note": "상대의 위협이 허세라고 보고 실제로 해보라고 맞받아칠 때. 포커에서 유래. 협상·정치 뉴스에서 자주.",
+    "examples": [
+      {
+        "en": "He threatened to quit, so his boss called his bluff.",
+        "ko": "그가 그만두겠다고 하자 상사는 해볼 테면 해보라고 했다."
+      },
+      {
+        "en": "Investors called the company's bluff and sold their shares.",
+        "ko": "투자자들은 회사의 허세를 꿰뚫어 보고 주식을 팔았다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "idiom",
+    "term": "a sore loser",
+    "meaning": "패배를 인정 못 하는 사람, 지고 나서 투덜대는 사람",
+    "note": "진 뒤에 화내거나 불평하는 사람. Don't be a sore loser.(지고 나서 삐치지 마) 캐주얼. 반대 a good sport(잘 지는 사람, 승패에 깔끔한 사람).",
+    "examples": [
+      {
+        "en": "Don't be a sore loser. It was just a game.",
+        "ko": "져서 삐치지 마. 그냥 게임이었잖아."
+      },
+      {
+        "en": "He was a sore loser and refused to shake hands.",
+        "ko": "그는 패배를 인정 못 하고 악수를 거부했다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "idiom",
+    "term": "win by a landslide",
+    "meaning": "압승하다",
+    "note": "큰 표차로 이길 때. a landslide victory(압승), win in a landslide도 같음. landslide는 원래 '산사태'. 반대 a narrow win(신승).",
+    "examples": [
+      {
+        "en": "The conservatives won by a landslide.",
+        "ko": "보수 진영이 압승을 거뒀다."
+      },
+      {
+        "en": "It was a landslide victory for the challenger.",
+        "ko": "도전자의 압승이었다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "word",
+    "term": "concede",
+    "meaning": "(동) (패배를) 인정하다; (마지못해) 인정하다, 내주다",
+    "note": "선거에서 concede defeat / concede the election(패배를 인정하다). 일반: concede that ~(~임을 인정하다), concede a goal(골을 내주다). 명사 concession(양보; 패배 인정).",
+    "examples": [
+      {
+        "en": "The prime minister conceded defeat in the snap election.",
+        "ko": "총리는 조기 총선에서 패배를 인정했다."
+      },
+      {
+        "en": "I concede that you were right.",
+        "ko": "네가 옳았다는 건 인정할게."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "word",
+    "term": "snap election",
+    "meaning": "(명) 조기 총선, 갑작스러운 선거",
+    "note": "예정보다 일찍 급하게 실시하는 선거. call a snap election(조기 총선을 결정하다). snap = 갑작스러운(a snap decision 즉흥적 결정).",
+    "examples": [
+      {
+        "en": "Spain held a snap election on Sunday.",
+        "ko": "스페인은 일요일 조기 총선을 치렀다."
+      },
+      {
+        "en": "The prime minister called a snap election to strengthen his majority.",
+        "ko": "총리는 과반을 강화하려고 조기 총선을 실시했다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "word",
+    "term": "poised",
+    "meaning": "(형) ~할 태세인, ~하기 직전인; 침착한",
+    "note": "곧 무언가를 할 준비가 된 상태. be poised to + 동사(~할 태세다, ~할 것으로 보인다). 뉴스 단골. be set to(앱에 저장됨)와 비슷하지만 더 '임박·유력'. 사람에게 쓰면 '침착한'.",
+    "examples": [
+      {
+        "en": "The two parties were poised to win enough seats to form a government.",
+        "ko": "두 당은 정부를 구성할 만큼 의석을 얻을 태세였다."
+      },
+      {
+        "en": "She remained poised during the interview.",
+        "ko": "그녀는 인터뷰 내내 침착했다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "word",
+    "term": "preliminary",
+    "meaning": "(형) 예비의, 잠정적인, 초기의",
+    "note": "최종 확정 전의. preliminary results/data/magnitude(잠정 결과/데이터/규모), a preliminary report. 뉴스에서 수치가 바뀔 수 있음을 표시. 비슷한 initial, provisional.",
+    "examples": [
+      {
+        "en": "A preliminary 5.0 quake struck off the coast of Los Angeles.",
+        "ko": "잠정 규모 5.0의 지진이 로스앤젤레스 앞바다에서 발생했다."
+      },
+      {
+        "en": "Preliminary results show a close race.",
+        "ko": "잠정 결과는 접전을 보여준다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "word",
+    "term": "aftershock",
+    "meaning": "(명) 여진; (비유) 여파",
+    "note": "큰 지진 뒤 이어지는 작은 지진. 비유로 사건의 후유증(the aftershocks of the crisis). aftermath(앱에 저장됨)와 비슷한 비유.",
+    "examples": [
+      {
+        "en": "The quake was followed by several aftershocks.",
+        "ko": "지진 뒤 여러 차례 여진이 이어졌다."
+      },
+      {
+        "en": "Markets are still feeling the aftershocks of the crisis.",
+        "ko": "시장은 아직 그 위기의 여파를 느끼고 있다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "word",
+    "term": "torrential",
+    "meaning": "(형) (비가) 억수같이 쏟아지는, 폭우의",
+    "note": "비가 아주 세차게 내릴 때. torrential rain/downpour(폭우). 명사 torrent(급류; 쏟아짐: a torrent of criticism 비난의 홍수).",
+    "examples": [
+      {
+        "en": "Torrential rains brought flooding to coastal Peru.",
+        "ko": "폭우로 페루 해안 지역이 침수됐다."
+      },
+      {
+        "en": "Flights were delayed by torrential rain.",
+        "ko": "폭우로 항공편이 지연됐다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "word",
+    "term": "arid",
+    "meaning": "(형) 매우 건조한, 메마른",
+    "note": "비가 거의 오지 않는 지역·기후. arid regions/land/climate. 비슷한 dry, desert-like. semi-arid(반건조).",
+    "examples": [
+      {
+        "en": "Floods hit normally arid coastal regions of Ecuador.",
+        "ko": "평소 건조한 에콰도르 해안 지역에 홍수가 났다."
+      },
+      {
+        "en": "Little can grow in such an arid climate.",
+        "ko": "그렇게 건조한 기후에선 자랄 수 있는 게 거의 없다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "word",
+    "term": "stabilization",
+    "meaning": "(명) 안정화",
+    "note": "불안정한 상황·지역·경제를 안정시키는 것. stabilization force(안정화군, 평화유지 병력), economic stabilization. 동사 stabilize(안정시키다, 안정되다).",
+    "examples": [
+      {
+        "en": "Israel approved a pilot deployment of an international stabilization force.",
+        "ko": "이스라엘은 국제 안정화군의 시범 배치를 승인했다."
+      },
+      {
+        "en": "Prices began to stabilize in the spring.",
+        "ko": "봄에 가격이 안정되기 시작했다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "word",
+    "term": "sanctions",
+    "meaning": "(명, 주로 복수) 제재",
+    "note": "국가·기업에 가하는 경제·외교적 처벌. impose/lift sanctions(제재를 부과하다/해제하다), economic sanctions, sanctions on Iran. 단수 sanction은 '승인'이라는 반대 뜻도 있으니 주의.",
+    "examples": [
+      {
+        "en": "The rial has collapsed under sanctions and a blockade.",
+        "ko": "리알화는 제재와 봉쇄 속에 폭락했다."
+      },
+      {
+        "en": "The EU imposed new sanctions on the regime.",
+        "ko": "EU는 그 정권에 새 제재를 부과했다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "word",
+    "term": "deficit",
+    "meaning": "(명) 적자; (경기에서) 점수 차, 뒤진 점수",
+    "note": "① 재정: budget/trade deficit(재정/무역 적자). 반대 surplus(흑자). ② 스포츠: overcome a 20-point deficit(20점 차를 뒤집다). in the red(앱에 저장됨)와 연결.",
+    "examples": [
+      {
+        "en": "Oklahoma overcame a 20-point deficit to win.",
+        "ko": "오클라호마는 20점 차를 뒤집고 이겼다."
+      },
+      {
+        "en": "The country's trade deficit widened last month.",
+        "ko": "그 나라의 무역 적자가 지난달 확대됐다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "phrase",
+    "term": "followed by",
+    "meaning": "뒤이어, 그다음에 ~이 이어진",
+    "note": "사건·순서를 이어 말할 때. A, followed by B(A가 있었고 이어서 B가 있었다). 뉴스·안내에서 자주. 비슷한 and then, after that.",
+    "examples": [
+      {
+        "en": "The quake was followed by several aftershocks.",
+        "ko": "지진에 이어 여러 차례 여진이 발생했다."
+      },
+      {
+        "en": "Dinner will be at 7, followed by a short speech.",
+        "ko": "저녁은 7시이고, 이어서 짧은 연설이 있습니다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "phrase",
+    "term": "form a government",
+    "meaning": "정부를 구성하다, 내각을 꾸리다",
+    "note": "의원내각제 선거 뉴스 핵심 표현. win enough seats to form a government, form a coalition government. coalition(앱에 저장됨)과 함께.",
+    "examples": [
+      {
+        "en": "The parties hope to form a government by January.",
+        "ko": "그 정당들은 1월까지 정부를 구성하길 바란다."
+      },
+      {
+        "en": "No party won enough seats to form a government alone.",
+        "ko": "어떤 정당도 단독으로 정부를 구성할 만큼의 의석을 얻지 못했다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "phrase",
+    "term": "as part of",
+    "meaning": "~의 일환으로",
+    "note": "더 큰 계획·합의의 한 부분일 때. as part of the deal/plan/effort. 뉴스·업무 단골.",
+    "examples": [
+      {
+        "en": "The force will deploy as part of the ceasefire deal.",
+        "ko": "그 병력은 휴전 합의의 일환으로 배치된다."
+      },
+      {
+        "en": "As part of the program, students study abroad for a month.",
+        "ko": "그 프로그램의 일환으로 학생들은 한 달간 해외에서 공부한다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "phrase",
+    "term": "all things considered",
+    "meaning": "모든 걸 고려하면, 이것저것 따져 보면",
+    "note": "여러 사정을 종합해 결론 낼 때. 대화·글 모두. 비슷한 on the whole, at the end of the day(앱에 저장됨).",
+    "examples": [
+      {
+        "en": "All things considered, the trip went pretty well.",
+        "ko": "이것저것 따져 보면 여행은 꽤 괜찮았어."
+      },
+      {
+        "en": "All things considered, it was the right decision.",
+        "ko": "모든 걸 고려하면 옳은 결정이었다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "phrase",
+    "term": "at the very least",
+    "meaning": "적어도, 최소한",
+    "note": "최소한의 기대·조건을 강조할 때. at least(앱에 저장됨)의 강조형.",
+    "examples": [
+      {
+        "en": "At the very least, you should apologize.",
+        "ko": "적어도 사과는 해야지."
+      },
+      {
+        "en": "The plan will save us money, at the very least.",
+        "ko": "그 계획은 최소한 돈은 아끼게 해 줄 거야."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "phrase",
+    "term": "needless to say",
+    "meaning": "말할 필요도 없이, 당연히",
+    "note": "뻔한 결과를 덧붙일 때. 문장 앞에 주로. 비슷한 it goes without saying(앱에 저장됨), of course.",
+    "examples": [
+      {
+        "en": "Needless to say, we were thrilled with the result.",
+        "ko": "말할 것도 없이 우리는 결과에 무척 기뻤다."
+      },
+      {
+        "en": "He missed the deadline. Needless to say, his boss wasn't happy.",
+        "ko": "그는 마감을 놓쳤다. 당연히 상사는 기분이 안 좋았다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "phrase",
+    "term": "long story short",
+    "meaning": "간단히 말하면, 결론만 말하면",
+    "note": "긴 사연을 줄여서 결론으로 넘어갈 때. 캐주얼한 대화 단골. 비슷한 in a nutshell(앱에 저장됨), to make a long story short.",
+    "examples": [
+      {
+        "en": "Long story short, we missed the flight.",
+        "ko": "결론만 말하면 우리 비행기 놓쳤어."
+      },
+      {
+        "en": "Long story short, I got the job.",
+        "ko": "간단히 말하면 나 합격했어."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "phrase",
+    "term": "believe it or not",
+    "meaning": "믿기 어렵겠지만, 놀랍게도",
+    "note": "의외의 사실을 꺼낼 때. 문장 앞·뒤 모두. 대화 단골.",
+    "examples": [
+      {
+        "en": "Believe it or not, I've never seen the ocean.",
+        "ko": "믿기 어렵겠지만 나 바다를 한 번도 본 적 없어."
+      },
+      {
+        "en": "The quiet student, believe it or not, won the debate.",
+        "ko": "놀랍게도 그 조용한 학생이 토론에서 이겼다."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "phrase",
+    "term": "if possible",
+    "meaning": "가능하면, 될 수 있으면",
+    "note": "정중하게 바람을 덧붙일 때. 업무 이메일 단골(Please reply by Friday, if possible). 비슷한 if you can, ideally.",
+    "examples": [
+      {
+        "en": "Please send the file by Friday, if possible.",
+        "ko": "가능하면 금요일까지 파일 보내 주세요."
+      },
+      {
+        "en": "If possible, I'd like a window seat.",
+        "ko": "가능하면 창가 자리로 주세요."
+      }
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "type": "phrase",
+    "term": "at your earliest convenience",
+    "meaning": "편하실 때 가능한 한 빨리",
+    "note": "격식 있는 업무 이메일 표현. 정중하지만 '빨리 해달라'는 뜻. 비슷한 as soon as possible(ASAP, 덜 격식), when you get a chance(구어).",
+    "examples": [
+      {
+        "en": "Please reply at your earliest convenience.",
+        "ko": "편하실 때 최대한 빨리 회신 부탁드립니다."
+      },
+      {
+        "en": "Could you call me back at your earliest convenience?",
+        "ko": "가능한 빨리 다시 전화 주시겠어요?"
+      }
+    ],
+    "added": "2026-11-30"
   }
 ]
