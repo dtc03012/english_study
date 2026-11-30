@@ -13344,5 +13344,515 @@
       }
     ],
     "added": "2026-11-30"
+  },
+  {
+    "type": "idiom",
+    "term": "run out (of)",
+    "meaning": "(돈·시간·물건이) 다 떨어지다, 바닥나다",
+    "note": "run out = 바닥나다(주어가 돈·시간), run out of ~ = ~이 다 떨어지다(주어가 사람). before money runs out(예산이 바닥나기 전에). 일상 필수.",
+    "examples": [
+      {
+        "en": "Lawmakers have two weeks before federal money runs out.",
+        "ko": "의원들에겐 연방 예산이 바닥나기 전까지 2주가 남았다."
+      },
+      {
+        "en": "We've run out of milk.",
+        "ko": "우유 다 떨어졌어."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "idiom",
+    "term": "a far cry from",
+    "meaning": "~와는 거리가 먼, ~와 딴판인",
+    "note": "두 대상이 크게 다를 때. This apartment is a far cry from our old one.(이 집은 예전 집과 딴판이야) 중립.",
+    "examples": [
+      {
+        "en": "Today's result is a far cry from last year's landslide.",
+        "ko": "오늘 결과는 작년 압승과는 딴판이다."
+      },
+      {
+        "en": "The new office is a far cry from the tiny room we started in.",
+        "ko": "새 사무실은 우리가 처음 시작한 좁은 방과는 천지 차이다."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "idiom",
+    "term": "make ends meet",
+    "meaning": "겨우 먹고살다, 수입으로 생활비를 맞추다",
+    "note": "빠듯한 돈으로 생활을 꾸려갈 때. struggle to make ends meet(근근이 살아가다). 생활비 뉴스 단골. cost of living(앱에 저장됨)과 함께.",
+    "examples": [
+      {
+        "en": "Many families are struggling to make ends meet.",
+        "ko": "많은 가정이 근근이 살아가고 있다."
+      },
+      {
+        "en": "She works two jobs to make ends meet.",
+        "ko": "그녀는 생활비를 대려고 일을 두 개 한다."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "idiom",
+    "term": "go belly up",
+    "meaning": "파산하다, 망하다",
+    "note": "회사·사업이 망할 때. 죽은 물고기가 배를 뒤집고 뜬 모습. 캐주얼~중립. 비슷한 go bust, go under, go bankrupt.",
+    "examples": [
+      {
+        "en": "The bank went belly up after years of bad loans.",
+        "ko": "그 은행은 수년간의 부실 대출 끝에 파산했다."
+      },
+      {
+        "en": "Many startups go belly up within three years.",
+        "ko": "많은 스타트업이 3년 안에 망한다."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "idiom",
+    "term": "on the brink",
+    "meaning": "(나쁜 일의) 직전에, 벼랑 끝에",
+    "note": "on the brink of collapse/war/bankruptcy(붕괴/전쟁/파산 직전). 주로 나쁜 일. on the verge of(앱에 저장됨)와 비슷하지만 더 위기감.",
+    "examples": [
+      {
+        "en": "The region is on the brink of war.",
+        "ko": "그 지역은 전쟁 직전이다."
+      },
+      {
+        "en": "The company was on the brink of bankruptcy.",
+        "ko": "그 회사는 파산 직전이었다."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "idiom",
+    "term": "keep one's head above water",
+    "meaning": "간신히 버티다, 근근이 유지하다",
+    "note": "빚·업무에 빠지지 않고 겨우 버틸 때. 물에 빠지지 않으려 머리를 내미는 모습. 중립. make ends meet와 비슷.",
+    "examples": [
+      {
+        "en": "Small businesses are barely keeping their heads above water.",
+        "ko": "소상공인들은 겨우겨우 버티고 있다."
+      },
+      {
+        "en": "I'm just trying to keep my head above water at work.",
+        "ko": "회사에서 그냥 겨우 버티는 중이야."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "idiom",
+    "term": "cut one's losses",
+    "meaning": "(더 손해 보기 전에) 손을 떼다, 손절하다",
+    "note": "잘 안 되는 일에서 더 잃기 전에 그만둘 때. 투자·사업·관계 모두. 중립. throw in the towel(앱에 저장됨)과 비슷하지만 '손해 최소화'에 초점.",
+    "examples": [
+      {
+        "en": "Investors decided to cut their losses and sell.",
+        "ko": "투자자들은 손절하고 팔기로 했다."
+      },
+      {
+        "en": "It's time to cut our losses and move on.",
+        "ko": "이제 손 떼고 넘어갈 때야."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "idiom",
+    "term": "a perfect storm",
+    "meaning": "최악의 악재가 겹친 상황",
+    "note": "여러 나쁜 요인이 한꺼번에 겹쳐 큰 위기를 만들 때. 경제·사회 뉴스 단골. 중립.",
+    "examples": [
+      {
+        "en": "High rates and weak demand created a perfect storm for banks.",
+        "ko": "고금리와 수요 부진이 겹쳐 은행들에 최악의 상황이 닥쳤다."
+      },
+      {
+        "en": "It was a perfect storm of bad luck.",
+        "ko": "불운이 한꺼번에 겹친 최악의 상황이었다."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "idiom",
+    "term": "have one's back to the wall",
+    "meaning": "궁지에 몰리다, 벼랑 끝에 서다",
+    "note": "더 물러설 곳 없이 어려운 처지. with our backs to the wall(궁지에 몰린 채). 중립.",
+    "examples": [
+      {
+        "en": "With their backs to the wall, the team fought hard.",
+        "ko": "궁지에 몰린 그 팀은 사력을 다했다."
+      },
+      {
+        "en": "The company has its back to the wall after losing its biggest client.",
+        "ko": "그 회사는 최대 고객을 잃고 궁지에 몰렸다."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "idiom",
+    "term": "in the pipeline",
+    "meaning": "준비 중인, 진행 중인",
+    "note": "계획·제품이 곧 나올 단계. in the works(앱에 저장됨)와 같은 뜻. 업무·업계 뉴스.",
+    "examples": [
+      {
+        "en": "Several new products are in the pipeline.",
+        "ko": "신제품 여러 개가 준비 중이다."
+      },
+      {
+        "en": "More layoffs could be in the pipeline.",
+        "ko": "추가 감원이 예고돼 있을 수 있다."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "word",
+    "term": "hail",
+    "meaning": "(동) 환영하다, 극찬하다 / (명) 우박",
+    "note": "뉴스에서 hail ~ as ...(~를 ...라고 칭송하다), hail a victory/deal. 헤드라인 단골. 일상 hail a taxi(택시를 부르다). 명사 '우박'.",
+    "examples": [
+      {
+        "en": "Spain's right hailed 'sweeping change' after its election win.",
+        "ko": "스페인 우파는 선거 승리 후 '전면적 변화'를 환영했다."
+      },
+      {
+        "en": "Critics hailed the film as a masterpiece.",
+        "ko": "평론가들은 그 영화를 걸작이라고 극찬했다."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "word",
+    "term": "sweeping",
+    "meaning": "(형) 전면적인, 광범위한, 대대적인",
+    "note": "변화·개혁·권한이 아주 넓을 때. sweeping change/reforms/powers/victory. 앱의 shake-up 예문(sweeping shake-up)에도 나옴. 비슷한 far-reaching, wide-ranging.",
+    "examples": [
+      {
+        "en": "The new government promised sweeping reforms.",
+        "ko": "새 정부는 전면적인 개혁을 약속했다."
+      },
+      {
+        "en": "The party won a sweeping victory.",
+        "ko": "그 정당은 압도적인 승리를 거뒀다."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "word",
+    "term": "crimes against humanity",
+    "meaning": "(명) 반인도적 범죄",
+    "note": "민간인을 대상으로 한 광범위하고 조직적인 공격(살해·고문 등). 국제형사재판소(ICC) 재판 뉴스 단골. be accused of crimes against humanity.",
+    "examples": [
+      {
+        "en": "The former leader is accused of crimes against humanity.",
+        "ko": "전직 지도자는 반인도적 범죄 혐의를 받고 있다."
+      },
+      {
+        "en": "The court tried him for crimes against humanity.",
+        "ko": "법원은 그를 반인도적 범죄로 재판했다."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "word",
+    "term": "seize",
+    "meaning": "(동) 압수하다, 장악하다; (기회를) 잡다",
+    "note": "강제로 손에 넣을 때. regulators seized the bank(규제 당국이 은행을 압류·인수했다), seize drugs/power/control, seize the opportunity(기회를 잡다). 명사 seizure(압수; 발작).",
+    "examples": [
+      {
+        "en": "Regulators seized the bank in the largest failure since 2024.",
+        "ko": "규제 당국은 2024년 이후 최대 규모의 파산 은행을 인수했다."
+      },
+      {
+        "en": "Seize the opportunity while you can.",
+        "ko": "할 수 있을 때 기회를 잡아."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "word",
+    "term": "failure",
+    "meaning": "(명) 실패; (은행·기업의) 파산; (장치의) 고장",
+    "note": "bank failure(은행 파산), heart failure(심부전), system failure(시스템 고장). 동사 fail. 문맥으로 구별. outage(앱에 저장됨)와 함께.",
+    "examples": [
+      {
+        "en": "It was the largest U.S. bank failure since 2024.",
+        "ko": "2024년 이후 최대 규모의 미국 은행 파산이었다."
+      },
+      {
+        "en": "The outage was caused by a power failure.",
+        "ko": "그 장애는 정전 때문이었다."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "word",
+    "term": "oral argument",
+    "meaning": "(명) (법정) 구두 변론",
+    "note": "대법원 등에서 변호인들이 판사 앞에서 직접 주장하는 절차. hear oral arguments(구두 변론을 듣다). 미국 대법원 뉴스 단골. oral = 입의, 말로 하는.",
+    "examples": [
+      {
+        "en": "The Supreme Court will hear oral arguments on the gun ban.",
+        "ko": "대법원은 총기 금지 사건의 구두 변론을 들을 예정이다."
+      },
+      {
+        "en": "Oral arguments are scheduled for March.",
+        "ko": "구두 변론은 3월로 잡혀 있다."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "word",
+    "term": "magnitude",
+    "meaning": "(명) (지진의) 규모; 크기, 중대성",
+    "note": "지진 뉴스: a magnitude 7.4 earthquake(규모 7.4 지진). 일반: the magnitude of the problem(문제의 심각성). 비슷한 scale, size.",
+    "examples": [
+      {
+        "en": "A magnitude 7.4 earthquake struck near the Aleutian Islands.",
+        "ko": "알류샨 열도 인근에서 규모 7.4의 지진이 발생했다."
+      },
+      {
+        "en": "Few people understood the magnitude of the crisis.",
+        "ko": "위기의 심각성을 제대로 이해한 사람은 거의 없었다."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "word",
+    "term": "tsunami",
+    "meaning": "(명) 쓰나미, 해일; (비유) 쇄도",
+    "note": "지진으로 생긴 거대한 파도. tsunami warning/advisory(쓰나미 경보/주의보). 비유: a tsunami of complaints(불만의 쇄도). 일본어에서 온 말.",
+    "examples": [
+      {
+        "en": "The quake prompted a tsunami warning for coastal Alaska.",
+        "ko": "그 지진으로 알래스카 해안에 쓰나미 경보가 발령됐다."
+      },
+      {
+        "en": "The company faced a tsunami of complaints.",
+        "ko": "그 회사는 쏟아지는 불만에 직면했다."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "word",
+    "term": "measure",
+    "meaning": "(명) 법안, 조치; 척도 / (동) 측정하다",
+    "note": "정치 뉴스: a funding measure(예산안), ballot measure(주민 투표 안건), take measures(조치를 취하다). 일상: measure the room(방을 재다). by that measure(그 기준으로 보면).",
+    "examples": [
+      {
+        "en": "Lawmakers must pass a funding measure within two weeks.",
+        "ko": "의원들은 2주 안에 예산안을 통과시켜야 한다."
+      },
+      {
+        "en": "The city took measures to reduce traffic.",
+        "ko": "시는 교통량을 줄이기 위한 조치를 취했다."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "word",
+    "term": "license",
+    "meaning": "(명) 면허, 허가(증), 라이선스 / (동) 허가하다",
+    "note": "방송·운전·영업 허가. station licenses(방송국 면허), driver's license, license fee. 영국식 명사 licence. 동사 be licensed to ~(~할 자격이 있다).",
+    "examples": [
+      {
+        "en": "A judge blocked a review of the network's station licenses.",
+        "ko": "판사는 그 방송사의 방송국 면허 심사를 막았다."
+      },
+      {
+        "en": "Do you have a driver's license?",
+        "ko": "운전면허 있어요?"
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "phrase",
+    "term": "have ~ left",
+    "meaning": "~이 남아 있다",
+    "note": "남은 시간·돈·양을 말할 때. have two weeks left(2주 남았다), There's no milk left.(우유가 하나도 안 남았어) 일상·뉴스 모두.",
+    "examples": [
+      {
+        "en": "Lawmakers have only two weeks left to pass the bill.",
+        "ko": "의원들에겐 법안을 통과시킬 시간이 2주밖에 남지 않았다."
+      },
+      {
+        "en": "How much money do we have left?",
+        "ko": "우리 돈 얼마 남았어?"
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "phrase",
+    "term": "at stake",
+    "meaning": "걸려 있는, 위태로운",
+    "note": "잃을 수 있는 중요한 것이 걸려 있을 때. A lot is at stake.(많은 게 걸려 있다), What's at stake?(뭐가 걸린 문제야?) on the line(앱에 저장됨)과 같은 뜻.",
+    "examples": [
+      {
+        "en": "With billions at stake, both sides refused to back down.",
+        "ko": "수십억 달러가 걸려 있어 양측 모두 물러서지 않았다."
+      },
+      {
+        "en": "Your health is at stake. Please see a doctor.",
+        "ko": "네 건강이 걸린 문제야. 병원 가 봐."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "phrase",
+    "term": "in time",
+    "meaning": "(늦지 않게) 시간에 맞춰; 결국, 머지않아",
+    "note": "① 늦지 않게: in time for dinner(저녁 시간에 맞춰). on time(정시에)과 구별. ② 시간이 지나면: In time, you'll forget.(시간이 지나면 잊을 거야) in the nick of time(앱에 저장됨)과 연결.",
+    "examples": [
+      {
+        "en": "We got home just in time for dinner.",
+        "ko": "우리는 저녁 시간에 딱 맞춰 집에 왔다."
+      },
+      {
+        "en": "In time, things will get better.",
+        "ko": "시간이 지나면 나아질 거야."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "phrase",
+    "term": "under way",
+    "meaning": "진행 중인, 시작된",
+    "note": "일이 이미 시작돼 진행되고 있을 때. Talks are under way.(협상이 진행 중이다) get under way(시작되다). underway 한 단어로도 씀. 뉴스 단골.",
+    "examples": [
+      {
+        "en": "The trial is now under way in The Hague.",
+        "ko": "헤이그에서 재판이 진행 중이다."
+      },
+      {
+        "en": "Preparations are well under way.",
+        "ko": "준비가 한창 진행 중이다."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "phrase",
+    "term": "out of the question",
+    "meaning": "절대 불가능한, 논외인",
+    "note": "전혀 고려할 수 없을 때. That's out of the question.(그건 말도 안 돼, 불가능해) 단호한 거절. 비슷한 no way, impossible.",
+    "examples": [
+      {
+        "en": "A pay raise this year is out of the question.",
+        "ko": "올해 임금 인상은 절대 불가능하다."
+      },
+      {
+        "en": "Going out in this storm is out of the question.",
+        "ko": "이 폭풍에 나가는 건 말도 안 돼."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "phrase",
+    "term": "with the exception of",
+    "meaning": "~을 제외하고",
+    "note": "예외를 정확히 밝히는 격식 있는 표현. apart from(앱에 저장됨), except (for)와 비슷.",
+    "examples": [
+      {
+        "en": "All the stores were closed, with the exception of one café.",
+        "ko": "카페 하나를 빼고 모든 가게가 문을 닫았다."
+      },
+      {
+        "en": "With the exception of Friday, I'm free all week.",
+        "ko": "금요일만 빼고 이번 주 내내 시간 돼."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "phrase",
+    "term": "in exchange for",
+    "meaning": "~의 대가로, ~와 맞바꿔",
+    "note": "무언가를 주고 다른 것을 받을 때. in exchange for help/money/information. 비슷한 in return for.",
+    "examples": [
+      {
+        "en": "He offered information in exchange for a lighter sentence.",
+        "ko": "그는 감형을 대가로 정보를 제공했다."
+      },
+      {
+        "en": "I'll help you move in exchange for dinner.",
+        "ko": "저녁 사주면 이사 도와줄게."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "phrase",
+    "term": "by then",
+    "meaning": "그때쯤이면, 그때까지는",
+    "note": "미래·과거의 특정 시점까지. By then, it'll be too late.(그때쯤이면 너무 늦을 거야) by the time(앱에 저장됨)과 함께.",
+    "examples": [
+      {
+        "en": "The vote is next Friday. By then, we'll know more.",
+        "ko": "표결은 다음 주 금요일이야. 그때쯤이면 더 알게 될 거야."
+      },
+      {
+        "en": "I called at 10, but by then the store had closed.",
+        "ko": "10시에 전화했는데 그때는 이미 가게가 닫았었어."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "phrase",
+    "term": "every other",
+    "meaning": "하나 걸러, 격~",
+    "note": "every other day/week(이틀에 한 번/격주로). 둘 중 하나씩. 비슷한 every second ~. 주의: every other person은 문맥에 따라 '다른 모든 사람'이 될 수도 있음.",
+    "examples": [
+      {
+        "en": "I go to the gym every other day.",
+        "ko": "나는 이틀에 한 번 헬스장에 가."
+      },
+      {
+        "en": "The magazine comes out every other week.",
+        "ko": "그 잡지는 격주로 나온다."
+      }
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "type": "phrase",
+    "term": "no more than",
+    "meaning": "겨우 ~밖에, 많아야 ~",
+    "note": "상한을 강조할 때. no more than 10 minutes(10분도 안 걸리는, 많아야 10분). 공지에서 '최대 ~까지'. 비슷한 at most, only.",
+    "examples": [
+      {
+        "en": "The walk takes no more than five minutes.",
+        "ko": "걸어서 5분도 안 걸려."
+      },
+      {
+        "en": "Please keep your answers to no more than 200 words.",
+        "ko": "답변은 200단어 이내로 해 주세요."
+      }
+    ],
+    "added": "2026-12-01"
   }
 ]
