@@ -13854,5 +13854,515 @@
       }
     ],
     "added": "2026-12-01"
+  },
+  {
+    "type": "idiom",
+    "term": "pass away",
+    "meaning": "돌아가시다, 세상을 떠나다",
+    "note": "die의 정중하고 완곡한 표현. 부고·대화에서 예의 있게 씀. 명사 passing(별세). 비슷한 pass on. 뉴스 헤드라인은 짧게 dies를 많이 씀.",
+    "examples": [
+      {
+        "en": "The actor passed away peacefully at 93.",
+        "ko": "그 배우는 93세로 평온하게 세상을 떠났다."
+      },
+      {
+        "en": "My grandfather passed away last year.",
+        "ko": "할아버지가 작년에 돌아가셨어요."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "idiom",
+    "term": "the end of an era",
+    "meaning": "한 시대의 끝",
+    "note": "오랫동안 이어진 상징적인 무언가가 끝날 때. It's the end of an era. 유명인 별세·은퇴·폐업 뉴스에 자주. 중립.",
+    "examples": [
+      {
+        "en": "His death marks the end of an era in British film.",
+        "ko": "그의 죽음은 영국 영화의 한 시대가 끝났음을 뜻한다."
+      },
+      {
+        "en": "The old bookstore closed today. It's the end of an era.",
+        "ko": "그 오래된 서점이 오늘 문을 닫았어. 한 시대가 끝났네."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "idiom",
+    "term": "a household name",
+    "meaning": "누구나 아는 이름, 국민 스타",
+    "note": "모든 가정에서 알 만큼 유명한 사람·브랜드. become a household name(유명해지다). 중립.",
+    "examples": [
+      {
+        "en": "He became a household name in the 1960s.",
+        "ko": "그는 1960년대에 누구나 아는 이름이 됐다."
+      },
+      {
+        "en": "The app quickly became a household name.",
+        "ko": "그 앱은 금세 국민 앱이 됐다."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "idiom",
+    "term": "big shoes to fill",
+    "meaning": "(전임자가 훌륭해서) 뒤를 잇기 어려운 자리",
+    "note": "뛰어난 사람의 후임이 될 때. have big shoes to fill(전임자 뒤를 잇기 부담스럽다), leave big shoes to fill. 중립.",
+    "examples": [
+      {
+        "en": "The new coach has big shoes to fill.",
+        "ko": "새 감독은 전임자 뒤를 잇기가 쉽지 않다."
+      },
+      {
+        "en": "She left big shoes to fill when she retired.",
+        "ko": "그녀가 은퇴하면서 후임자에게 큰 부담을 남겼다."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "idiom",
+    "term": "in the spotlight",
+    "meaning": "주목받는, 세간의 관심을 받는",
+    "note": "관심·조명이 집중될 때. be in the spotlight, put ~ in the spotlight. 반대 out of the spotlight. under the radar(앱에 저장됨)의 반대 느낌.",
+    "examples": [
+      {
+        "en": "The company is back in the spotlight after the scandal.",
+        "ko": "그 회사는 스캔들 이후 다시 주목받고 있다."
+      },
+      {
+        "en": "She's not comfortable being in the spotlight.",
+        "ko": "그녀는 주목받는 걸 불편해한다."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "idiom",
+    "term": "stand the test of time",
+    "meaning": "세월이 지나도 변함없다, 오래 살아남다",
+    "note": "시간이 흘러도 가치·인기가 유지될 때. 칭찬. 영화·음악·제품·관계에 씀.",
+    "examples": [
+      {
+        "en": "His films have stood the test of time.",
+        "ko": "그의 영화들은 세월이 흘러도 변함없이 사랑받는다."
+      },
+      {
+        "en": "Good design stands the test of time.",
+        "ko": "좋은 디자인은 시간이 지나도 살아남는다."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "idiom",
+    "term": "behind closed doors",
+    "meaning": "비공개로, 밀실에서",
+    "note": "외부에 공개하지 않고 몰래. talks held behind closed doors(비공개 협상). 중립~약간 비판적. behind the scenes(앱에 저장됨)와 비슷하지만 '회의가 비공개'에 초점.",
+    "examples": [
+      {
+        "en": "The deal was negotiated behind closed doors.",
+        "ko": "그 거래는 비공개로 협상됐다."
+      },
+      {
+        "en": "What happens behind closed doors stays private.",
+        "ko": "밀실에서 일어난 일은 비밀로 남는다."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "idiom",
+    "term": "off the record",
+    "meaning": "비공식적으로, 공개하지 않는 조건으로",
+    "note": "기자에게 '보도하지 말라'는 조건으로 말할 때. speak off the record. 반대 on the record(공식적으로, 기록에 남게). 업무에서도 '비공식적으로 말하자면'.",
+    "examples": [
+      {
+        "en": "The official spoke to reporters off the record.",
+        "ko": "그 당국자는 보도하지 않는 조건으로 기자들에게 말했다."
+      },
+      {
+        "en": "Off the record, I think the plan won't work.",
+        "ko": "비공식적으로 말하자면 그 계획은 안 될 것 같아."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "idiom",
+    "term": "the talk of the town",
+    "meaning": "장안의 화제, 모두의 이야깃거리",
+    "note": "동네·업계에서 모두가 이야기하는 대상. 캐주얼~중립. make headlines(앱에 저장됨)와 비슷.",
+    "examples": [
+      {
+        "en": "The new restaurant is the talk of the town.",
+        "ko": "새로 생긴 식당이 장안의 화제다."
+      },
+      {
+        "en": "Their surprise wedding was the talk of the town.",
+        "ko": "그들의 깜짝 결혼식은 모두의 이야깃거리였다."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "idiom",
+    "term": "a big deal",
+    "meaning": "대단한 일, 큰일",
+    "note": "중요하거나 심각한 일. It's no big deal.(별일 아니야), make a big deal out of ~(~을 크게 문제 삼다). 대화 필수 표현. 캐주얼.",
+    "examples": [
+      {
+        "en": "Don't worry, it's no big deal.",
+        "ko": "걱정 마, 별일 아니야."
+      },
+      {
+        "en": "Passing the bill was a big deal for the senator.",
+        "ko": "그 법안 통과는 그 상원의원에게 큰일이었다."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "word",
+    "term": "overwhelmingly",
+    "meaning": "(부) 압도적으로",
+    "note": "큰 차이로, 대다수가. pass/vote overwhelmingly(압도적으로 통과시키다/투표하다), overwhelmingly positive(압도적으로 긍정적인). 형용사 overwhelming(압도적인; 감당하기 벅찬).",
+    "examples": [
+      {
+        "en": "The House overwhelmingly passed a new bill on the files.",
+        "ko": "하원은 그 문건 관련 새 법안을 압도적으로 통과시켰다."
+      },
+      {
+        "en": "Reviews were overwhelmingly positive.",
+        "ko": "평가는 압도적으로 긍정적이었다."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "word",
+    "term": "subpoena",
+    "meaning": "(명) 소환장 / (동) (증인·문서를) 소환하다",
+    "note": "법원·의회가 증언이나 자료 제출을 강제로 요구하는 것. issue a subpoena, subpoena someone/records. 발음 [서피나]. testify(앱에 저장됨)와 함께 청문회 뉴스 단골.",
+    "examples": [
+      {
+        "en": "A senator floated a subpoena for the commerce secretary.",
+        "ko": "한 상원의원이 상무장관에 대한 소환장 발부를 제안했다."
+      },
+      {
+        "en": "The committee subpoenaed the company's records.",
+        "ko": "위원회는 그 회사의 기록을 제출하라고 소환했다."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "word",
+    "term": "float",
+    "meaning": "(동) (아이디어를) 슬쩍 제안하다, 띄우다; 뜨다",
+    "note": "뉴스에서 float an idea/plan/proposal = 반응을 보려고 생각을 내놓다. 일상: 물에 뜨다. 경제: float a currency(변동환율제로 하다). 비슷한 suggest, propose(더 공식).",
+    "examples": [
+      {
+        "en": "The senator floated the idea of a subpoena.",
+        "ko": "그 상원의원은 소환장 발부 아이디어를 띄웠다."
+      },
+      {
+        "en": "Leaves floated down the river.",
+        "ko": "나뭇잎들이 강물을 따라 떠내려갔다."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "word",
+    "term": "execution",
+    "meaning": "(명) 사형 집행; 실행, 수행",
+    "note": "① 법: block/stay an execution(사형 집행을 막다/연기하다). 동사 execute(처형하다). ② 업무: execution of a plan(계획 실행), good execution(실행력). 문맥으로 구별.",
+    "examples": [
+      {
+        "en": "A federal judge blocked the execution of the shooter.",
+        "ko": "연방 판사는 그 총격범의 사형 집행을 막았다."
+      },
+      {
+        "en": "The idea was good, but the execution was poor.",
+        "ko": "아이디어는 좋았지만 실행이 형편없었다."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "word",
+    "term": "flood watch",
+    "meaning": "(명) 홍수 주의보",
+    "note": "미국 기상 경보 단계: watch(주의보: 일어날 가능성) < warning(경보: 발생 중이거나 임박). under a flood watch(홍수 주의보가 내려진). tornado watch/warning도 같은 체계.",
+    "examples": [
+      {
+        "en": "More than 26 million people are under a flood watch.",
+        "ko": "2,600만 명 넘는 주민에게 홍수 주의보가 내려졌다."
+      },
+      {
+        "en": "The flood watch was upgraded to a warning overnight.",
+        "ko": "밤사이 홍수 주의보가 경보로 격상됐다."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "word",
+    "term": "shrink",
+    "meaning": "(동) 줄어들다, 작아지다; 줄이다 (shrink-shrank-shrunk)",
+    "note": "인구·경제·옷이 줄어들 때. the population/economy shrank, shrink costs. 명사 shrinkage. 구어 명사 shrink(정신과 의사). 비슷한 contract(경제), decline.",
+    "examples": [
+      {
+        "en": "The U.S. population is expected to shrink for the first time.",
+        "ko": "미국 인구가 사상 처음으로 줄어들 것으로 예상된다."
+      },
+      {
+        "en": "My sweater shrank in the wash.",
+        "ko": "스웨터가 빨래하다 줄어들었어."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "word",
+    "term": "re-elect",
+    "meaning": "(동) 재선하다, 다시 선출하다",
+    "note": "같은 자리에 다시 뽑을 때. be re-elected as ~(~로 재선되다), win re-election(재선에 성공하다). 명사 re-election.",
+    "examples": [
+      {
+        "en": "Schumer was re-elected as Senate Democrats' leader.",
+        "ko": "슈머는 상원 민주당 원내대표로 재선됐다."
+      },
+      {
+        "en": "She is running for re-election next year.",
+        "ko": "그녀는 내년 재선에 도전한다."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "word",
+    "term": "antisemitic",
+    "meaning": "(형) 반유대주의의",
+    "note": "유대인에 대한 혐오·차별. antisemitic attacks/remarks/bullying. 명사 antisemitism. 하이픈 쓴 anti-Semitic도 같은 뜻(요즘은 붙여 쓰는 추세).",
+    "examples": [
+      {
+        "en": "The school district faces complaints about antisemitic bullying.",
+        "ko": "그 학군은 반유대주의 괴롭힘 관련 항의를 받고 있다."
+      },
+      {
+        "en": "Leaders condemned the rise in antisemitism.",
+        "ko": "지도자들은 반유대주의 확산을 규탄했다."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "word",
+    "term": "bullying",
+    "meaning": "(명) 괴롭힘, 왕따",
+    "note": "약한 사람을 반복적으로 괴롭히는 것. school bullying, cyberbullying(사이버 괴롭힘), workplace bullying. 동사 bully. harassment(앱에 저장됨)와 비슷하지만 학교·또래 맥락에서 더 흔함.",
+    "examples": [
+      {
+        "en": "The district launched a new anti-bullying program.",
+        "ko": "그 학군은 새 괴롭힘 방지 프로그램을 시작했다."
+      },
+      {
+        "en": "Cyberbullying is a growing problem among teens.",
+        "ko": "사이버 괴롭힘은 십대 사이에서 커지는 문제다."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "word",
+    "term": "beloved",
+    "meaning": "(형) 사랑받는, 소중한",
+    "note": "많은 사람에게 깊이 사랑받는. beloved actor/star/teacher. 부고 기사 단골. 발음 [비러비드](명사 앞), [비러브드](be beloved by). 비슷한 much-loved, cherished.",
+    "examples": [
+      {
+        "en": "Beloved Oscar-winning star Michael Caine dies at 93.",
+        "ko": "사랑받은 오스카 수상 배우 마이클 케인이 93세로 별세했다."
+      },
+      {
+        "en": "She was a beloved teacher at the school for 30 years.",
+        "ko": "그녀는 30년 동안 그 학교에서 사랑받은 선생님이었다."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "phrase",
+    "term": "at the age of",
+    "meaning": "~세의 나이에",
+    "note": "나이를 말할 때. at the age of 93 = at 93. 부고·전기에서 자주. 대화에선 at 93처럼 짧게도 씀.",
+    "examples": [
+      {
+        "en": "He died at the age of 93.",
+        "ko": "그는 93세의 나이로 세상을 떠났다."
+      },
+      {
+        "en": "She started coding at the age of 10.",
+        "ko": "그녀는 열 살에 코딩을 시작했다."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "phrase",
+    "term": "in memory of",
+    "meaning": "~을 기리며, ~을 추모하여",
+    "note": "고인을 기억하기 위해. in memory of + 사람. 비슷한 in honor of(~을 기념하여, 산 사람에게도). 추모 행사·기부에 자주.",
+    "examples": [
+      {
+        "en": "Fans gathered in memory of the late actor.",
+        "ko": "팬들이 고인이 된 배우를 추모하며 모였다."
+      },
+      {
+        "en": "The park bench was dedicated in memory of her father.",
+        "ko": "그 공원 벤치는 그녀의 아버지를 기리며 헌정됐다."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "phrase",
+    "term": "in the end",
+    "meaning": "결국, 마침내",
+    "note": "여러 과정을 거친 최종 결과. at the end(끝에, 물리적 끝)와 구별: at the end of the movie(영화 끝부분에). 비슷한 eventually, at the end of the day(앱에 저장됨).",
+    "examples": [
+      {
+        "en": "In the end, we decided to stay home.",
+        "ko": "결국 우리는 집에 있기로 했다."
+      },
+      {
+        "en": "It was hard, but in the end it was worth it.",
+        "ko": "힘들었지만 결국엔 그럴 가치가 있었다."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "phrase",
+    "term": "come to think of it",
+    "meaning": "생각해 보니, 그러고 보니",
+    "note": "말하다가 문득 떠오른 생각을 꺼낼 때. 대화 단골. 비슷한 now that I think about it, now that you mention it(앱의 now that).",
+    "examples": [
+      {
+        "en": "Come to think of it, I haven't seen her all week.",
+        "ko": "그러고 보니 이번 주 내내 그녀를 못 봤네."
+      },
+      {
+        "en": "Come to think of it, that was a great idea.",
+        "ko": "생각해 보니 그거 좋은 아이디어였어."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "phrase",
+    "term": "first of all",
+    "meaning": "우선, 무엇보다 먼저",
+    "note": "여러 요점 중 첫 번째를 꺼낼 때. 대화·발표 단골. 뒤에 second, also, finally 등. 비슷한 to begin with, firstly(글).",
+    "examples": [
+      {
+        "en": "First of all, thank you for coming.",
+        "ko": "우선 와 주셔서 감사합니다."
+      },
+      {
+        "en": "First of all, we need to fix the budget.",
+        "ko": "무엇보다 먼저 예산부터 바로잡아야 해."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "phrase",
+    "term": "to sum up",
+    "meaning": "요약하자면, 정리하면",
+    "note": "발표·글 마무리에서 핵심을 정리할 때. 비슷한 in summary, in short, in a nutshell(앱에 저장됨, 더 구어).",
+    "examples": [
+      {
+        "en": "To sum up, sales are down but costs are under control.",
+        "ko": "정리하면 매출은 줄었지만 비용은 통제되고 있습니다."
+      },
+      {
+        "en": "To sum up, we need more time and more people.",
+        "ko": "요약하자면 시간과 인력이 더 필요해요."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "phrase",
+    "term": "it seems (that)",
+    "meaning": "~인 것 같다, ~로 보인다",
+    "note": "확실하지 않은 판단을 부드럽게 말할 때. It seems like ~(구어), It seems to me that ~(내가 보기엔). seemingly(앱에 저장됨)의 동사형.",
+    "examples": [
+      {
+        "en": "It seems that the flight has been delayed.",
+        "ko": "비행기가 지연된 것 같아요."
+      },
+      {
+        "en": "It seems like everyone is busy today.",
+        "ko": "오늘은 다들 바쁜 것 같네."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "phrase",
+    "term": "as far back as",
+    "meaning": "~만큼 오래전에도, 이미 ~부터",
+    "note": "얼마나 오래전부터인지 강조. as far back as 1990/the 1960s. 비슷한 as early as(앱에 저장됨, 시점이 이름을 강조).",
+    "examples": [
+      {
+        "en": "His career goes as far back as the 1950s.",
+        "ko": "그의 경력은 1950년대까지 거슬러 올라간다."
+      },
+      {
+        "en": "Experts warned about the problem as far back as 2010.",
+        "ko": "전문가들은 이미 2010년부터 그 문제를 경고했다."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "phrase",
+    "term": "in recent years",
+    "meaning": "최근 몇 년간",
+    "note": "현재완료와 잘 어울림. 보고서·뉴스 단골. 비슷한 recently, over the past few years, lately.",
+    "examples": [
+      {
+        "en": "Housing prices have risen sharply in recent years.",
+        "ko": "최근 몇 년간 집값이 급등했다."
+      },
+      {
+        "en": "In recent years, more people have started working from home.",
+        "ko": "최근 몇 년 사이 재택근무를 시작한 사람이 늘었다."
+      }
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "type": "phrase",
+    "term": "so much for",
+    "meaning": "~은 물 건너갔네, ~은 이걸로 끝이군",
+    "note": "계획·기대가 틀어졌을 때 약간 비꼬듯 말함. So much for the picnic.(소풍은 물 건너갔네) 캐주얼. ② 주제 마무리: So much for the background.(배경 설명은 이 정도로 하고)",
+    "examples": [
+      {
+        "en": "It's pouring rain. So much for our picnic.",
+        "ko": "비가 퍼붓네. 우리 소풍은 물 건너갔다."
+      },
+      {
+        "en": "So much for the diet. I just ate a whole pizza.",
+        "ko": "다이어트는 끝났네. 방금 피자 한 판 다 먹었어."
+      }
+    ],
+    "added": "2026-12-02"
   }
 ]
