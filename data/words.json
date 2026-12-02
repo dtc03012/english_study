@@ -14364,5 +14364,515 @@
       }
     ],
     "added": "2026-12-02"
+  },
+  {
+    "type": "idiom",
+    "term": "put your money where your mouth is",
+    "meaning": "말만 하지 말고 행동(돈)으로 보여줘라",
+    "note": "주장한 대로 실제로 돈·행동을 걸 때. 중립~캐주얼. 비슷한 walk the talk, back it up.",
+    "examples": [
+      {
+        "en": "If you believe in the company, put your money where your mouth is and invest.",
+        "ko": "그 회사를 믿는다면 말만 하지 말고 투자해."
+      },
+      {
+        "en": "He always talks about helping, but he never puts his money where his mouth is.",
+        "ko": "그는 늘 돕겠다고 말만 하지 실제로 행동하진 않아."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "idiom",
+    "term": "save for a rainy day",
+    "meaning": "만일을 위해 저축하다",
+    "note": "어려울 때를 대비해 돈을 모아둘 때. rainy day fund(비상금). 중립.",
+    "examples": [
+      {
+        "en": "I put a little money aside each month to save for a rainy day.",
+        "ko": "나는 만일을 대비해 매달 조금씩 돈을 따로 모아."
+      },
+      {
+        "en": "The city has a rainy day fund for emergencies.",
+        "ko": "시는 비상시를 대비한 예비 자금이 있다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "idiom",
+    "term": "a nest egg",
+    "meaning": "노후 자금, 비상금",
+    "note": "미래(특히 은퇴)를 위해 모아 둔 돈. build a nest egg(목돈을 모으다). 중립.",
+    "examples": [
+      {
+        "en": "They've built a nice nest egg for retirement.",
+        "ko": "그들은 노후를 위한 목돈을 꽤 모았다."
+      },
+      {
+        "en": "The market crash wiped out part of his nest egg.",
+        "ko": "시장 폭락으로 그의 노후 자금 일부가 날아갔다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "idiom",
+    "term": "live within one's means",
+    "meaning": "분수에 맞게 살다, 버는 만큼 쓰다",
+    "note": "수입보다 많이 쓰지 않는 것. 반대 live beyond one's means(분수에 넘치게 살다). 재테크 조언 단골. 중립.",
+    "examples": [
+      {
+        "en": "Buffett was famous for living within his means.",
+        "ko": "버핏은 분수에 맞게 검소하게 사는 것으로 유명했다."
+      },
+      {
+        "en": "If you live beyond your means, debt will catch up with you.",
+        "ko": "분수에 넘치게 살면 결국 빚에 쫓기게 돼."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "idiom",
+    "term": "bet the farm",
+    "meaning": "전 재산을 걸다, 모든 걸 걸다",
+    "note": "한 가지에 모든 것을 거는 위험한 선택. 주로 부정문 Don't bet the farm on it.(거기에 다 걸지 마) 캐주얼. don't put all your eggs in one basket(앱에 저장됨)과 연결.",
+    "examples": [
+      {
+        "en": "Don't bet the farm on a single stock.",
+        "ko": "주식 한 종목에 전 재산을 걸지 마."
+      },
+      {
+        "en": "The company bet the farm on AI.",
+        "ko": "그 회사는 AI에 모든 걸 걸었다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "idiom",
+    "term": "a safe bet",
+    "meaning": "안전한 선택, 거의 확실한 일",
+    "note": "위험이 적은 선택이나 거의 틀림없는 예측. It's a safe bet that ~(~라고 봐도 무방하다). 중립.",
+    "examples": [
+      {
+        "en": "Index funds are a safe bet for beginners.",
+        "ko": "인덱스 펀드는 초보자에게 안전한 선택이다."
+      },
+      {
+        "en": "It's a safe bet that prices will go up again.",
+        "ko": "가격이 또 오를 거라고 봐도 무방해."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "idiom",
+    "term": "money talks",
+    "meaning": "돈이 말한다, 돈이면 다 된다",
+    "note": "돈이 영향력·결정을 좌우한다는 뜻. 약간 냉소적. 캐주얼.",
+    "examples": [
+      {
+        "en": "In politics, money talks.",
+        "ko": "정치에선 돈이 말한다."
+      },
+      {
+        "en": "They changed the rules fast. Money talks.",
+        "ko": "그들은 규정을 순식간에 바꿨지. 돈이면 다 돼."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "idiom",
+    "term": "slow and steady wins the race",
+    "meaning": "천천히 꾸준히 하는 사람이 결국 이긴다",
+    "note": "토끼와 거북이 우화에서 나온 말. 투자·공부·운동에서 꾸준함을 강조할 때. 중립.",
+    "examples": [
+      {
+        "en": "When it comes to investing, slow and steady wins the race.",
+        "ko": "투자에선 천천히 꾸준히 하는 게 결국 이긴다."
+      },
+      {
+        "en": "Don't rush your English study. Slow and steady wins the race.",
+        "ko": "영어 공부 서두르지 마. 꾸준한 게 이겨."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "idiom",
+    "term": "the real deal",
+    "meaning": "진짜배기, 진품",
+    "note": "가짜·과장이 아니라 진짜 실력·가치가 있는 사람·것. 칭찬, 캐주얼. 비슷한 the genuine article.",
+    "examples": [
+      {
+        "en": "He wasn't just famous. He was the real deal.",
+        "ko": "그는 그냥 유명한 게 아니라 진짜배기였다."
+      },
+      {
+        "en": "This bag is the real deal, not a copy.",
+        "ko": "이 가방은 짝퉁이 아니라 진품이야."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "idiom",
+    "term": "a penny for your thoughts",
+    "meaning": "무슨 생각해?",
+    "note": "말없이 생각에 잠긴 사람에게 가볍게 묻는 말. 캐주얼, 다정한 느낌.",
+    "examples": [
+      {
+        "en": "You look far away. A penny for your thoughts?",
+        "ko": "멍하니 있네. 무슨 생각해?"
+      },
+      {
+        "en": "A penny for your thoughts — you've been quiet all evening.",
+        "ko": "무슨 생각해? 저녁 내내 조용하네."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "closed-door",
+    "meaning": "(형) 비공개의",
+    "note": "외부·언론에 공개하지 않는. closed-door testimony/meeting/session(비공개 증언/회의/회의). behind closed doors(앱에 저장됨)의 형용사형.",
+    "examples": [
+      {
+        "en": "The CEO gave closed-door testimony to the House for about 12 hours.",
+        "ko": "그 CEO는 약 12시간 동안 하원에서 비공개 증언을 했다."
+      },
+      {
+        "en": "Leaders held a closed-door meeting on the budget.",
+        "ko": "지도부는 예산을 놓고 비공개 회의를 열었다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "overhaul",
+    "meaning": "(동/명) 전면 개편(하다), 정비(하다)",
+    "note": "제도·시스템을 뜯어고칠 때. overhaul the tax system, a major overhaul of ~. 원래 기계 '분해 정비'. reform(앱에 저장됨), shake-up(앱에 저장됨)과 비슷.",
+    "examples": [
+      {
+        "en": "The House passed legislation to overhaul how projects are permitted.",
+        "ko": "하원은 사업 인허가 방식을 전면 개편하는 법안을 통과시켰다."
+      },
+      {
+        "en": "The website needs a complete overhaul.",
+        "ko": "그 웹사이트는 전면 개편이 필요하다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "bedrock",
+    "meaning": "(명/형) 기반, 근간; 근간이 되는",
+    "note": "원래 '기반암'. 비유로 가장 근본적인 토대. bedrock laws/principles(근간이 되는 법/원칙), the bedrock of ~(~의 기반).",
+    "examples": [
+      {
+        "en": "Critics say the bill would weaken bedrock environmental laws.",
+        "ko": "비판자들은 그 법안이 근간이 되는 환경법을 약화시킬 거라고 말한다."
+      },
+      {
+        "en": "Trust is the bedrock of any relationship.",
+        "ko": "신뢰는 모든 관계의 기반이다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "settler",
+    "meaning": "(명) 정착민, 이주민",
+    "note": "새 땅에 들어가 사는 사람. 중동 뉴스에서 Israeli settlers(이스라엘 정착민), settler violence. 역사: early settlers(초기 정착민). 앱의 settlement(정착촌) 참고.",
+    "examples": [
+      {
+        "en": "Israeli settlers attacked holy sites in the West Bank.",
+        "ko": "이스라엘 정착민들이 서안지구의 성지들을 공격했다."
+      },
+      {
+        "en": "Early settlers built the town in the 1800s.",
+        "ko": "초기 정착민들이 1800년대에 그 마을을 세웠다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "occupied",
+    "meaning": "(형) 점령된; (자리·사람이) 사용 중인, 바쁜",
+    "note": "① 군사: the occupied West Bank/territories(점령지). ② 일상: The seat is occupied.(자리 있어요), keep someone occupied(~를 바쁘게 하다). 동사 occupy.",
+    "examples": [
+      {
+        "en": "The attacks took place across the occupied West Bank.",
+        "ko": "공격은 점령지 서안지구 곳곳에서 일어났다."
+      },
+      {
+        "en": "Sorry, this seat is occupied.",
+        "ko": "죄송해요, 여기 자리 있어요."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "belatedly",
+    "meaning": "(부) 뒤늦게",
+    "note": "때를 놓치고 늦게. belatedly passed/admitted(뒤늦게 통과시켰다/인정했다). 형용사 belated(늦은): belated birthday wishes(늦은 생일 축하).",
+    "examples": [
+      {
+        "en": "Congress belatedly passed a major energy bill.",
+        "ko": "의회는 뒤늦게 주요 에너지 법안을 통과시켰다."
+      },
+      {
+        "en": "Happy belated birthday!",
+        "ko": "늦었지만 생일 축하해!"
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "question",
+    "meaning": "(동) 심문하다, 질문하다; 의문을 제기하다",
+    "note": "뉴스에서 be questioned by police/lawmakers(경찰/의원들에게 조사받다). question whether ~(~인지 의문을 제기하다). 명사 '질문'뿐 아니라 동사로 자주.",
+    "examples": [
+      {
+        "en": "The CEO was questioned by lawmakers for about 12 hours.",
+        "ko": "그 CEO는 약 12시간 동안 의원들에게 질문을 받았다."
+      },
+      {
+        "en": "Some investors question whether the plan will work.",
+        "ko": "일부 투자자는 그 계획이 통할지 의문을 제기한다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "rock",
+    "meaning": "(동) 뒤흔들다, 큰 충격을 주다",
+    "note": "헤드라인에서 지진·스캔들이 강타할 때: a quake rocks Mexico(지진이 멕시코를 강타하다), scandal rocks the company. rattle(앱에 저장됨)보다 강함.",
+    "examples": [
+      {
+        "en": "A 6.8 magnitude quake rocked Mexico.",
+        "ko": "규모 6.8 지진이 멕시코를 강타했다."
+      },
+      {
+        "en": "The news of his death rocked the investment world.",
+        "ko": "그의 별세 소식은 투자계를 뒤흔들었다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "pause",
+    "meaning": "(동/명) 일시 중지(하다)",
+    "note": "잠깐 멈출 때. execution paused(사형 집행이 일시 중단됐다), pause a video. suspend(앱에 저장됨)보다 가볍고 일상적. press pause(잠시 멈추다).",
+    "examples": [
+      {
+        "en": "The shooter's execution was paused by a federal judge.",
+        "ko": "총격범의 사형 집행이 연방 판사에 의해 일시 중단됐다."
+      },
+      {
+        "en": "Can you pause the movie for a second?",
+        "ko": "영화 잠깐 멈춰 줄래?"
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "infrastructure",
+    "meaning": "(명) 기반 시설, 인프라",
+    "note": "도로·전력·통신 등 사회 기반 시설. infrastructure projects/spending(인프라 사업/지출). IT에선 서버·네트워크 기반. 셀 수 없는 명사.",
+    "examples": [
+      {
+        "en": "The bill speeds up permits for energy and infrastructure projects.",
+        "ko": "그 법안은 에너지·인프라 사업의 인허가를 앞당긴다."
+      },
+      {
+        "en": "The country needs to invest in its aging infrastructure.",
+        "ko": "그 나라는 노후한 기반 시설에 투자해야 한다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "phrase",
+    "term": "aged ~",
+    "meaning": "~세의",
+    "note": "부고·기사에서 나이를 밝히는 짧은 형태. died aged 93 = died at the age of 93(앱에 저장됨). 영국식 기사에서 특히 흔함. a man aged 40(40세 남성).",
+    "examples": [
+      {
+        "en": "Sir Michael Caine dies aged 93.",
+        "ko": "마이클 케인 경, 93세로 별세."
+      },
+      {
+        "en": "Children aged 5 to 12 can join the program.",
+        "ko": "5세에서 12세 어린이가 프로그램에 참여할 수 있다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "phrase",
+    "term": "be known as",
+    "meaning": "~로 알려져 있다, ~라고 불리다",
+    "note": "별명·호칭·명성. be known as the 'Oracle of Omaha'(오마하의 현인으로 불리다). be known for(~로 유명하다, 이유)와 구별.",
+    "examples": [
+      {
+        "en": "Buffett was known as the 'Oracle of Omaha.'",
+        "ko": "버핏은 '오마하의 현인'으로 불렸다."
+      },
+      {
+        "en": "This area is known for its great food.",
+        "ko": "이 지역은 맛있는 음식으로 유명하다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "phrase",
+    "term": "one of the ~est",
+    "meaning": "가장 ~한 것 중 하나",
+    "note": "최상급 + 복수 명사. one of the greatest investors(가장 위대한 투자자 중 한 명). 주의: 뒤에 반드시 복수형.",
+    "examples": [
+      {
+        "en": "He was one of the most successful investors in history.",
+        "ko": "그는 역사상 가장 성공한 투자자 중 한 명이었다."
+      },
+      {
+        "en": "This is one of the best books I've ever read.",
+        "ko": "이건 내가 읽은 최고의 책 중 하나야."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "phrase",
+    "term": "as a rule",
+    "meaning": "대체로, 원칙적으로",
+    "note": "일반적인 습관·규칙. As a rule, I don't ~. 비슷한 generally, usually, rule of thumb(앱에 저장됨, 경험칙).",
+    "examples": [
+      {
+        "en": "As a rule, I don't check email after 8 p.m.",
+        "ko": "나는 원칙적으로 저녁 8시 이후엔 이메일을 확인하지 않아."
+      },
+      {
+        "en": "As a rule, he avoided tech stocks.",
+        "ko": "대체로 그는 기술주를 피했다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "phrase",
+    "term": "at all costs",
+    "meaning": "무슨 일이 있어도, 어떤 대가를 치르더라도",
+    "note": "반드시 지켜야 하거나 피해야 할 때. avoid ~ at all costs. whatever it takes(앱에 저장됨)와 비슷.",
+    "examples": [
+      {
+        "en": "Avoid debt at all costs.",
+        "ko": "무슨 일이 있어도 빚은 피해."
+      },
+      {
+        "en": "They wanted to win at all costs.",
+        "ko": "그들은 어떤 대가를 치르더라도 이기고 싶었다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "phrase",
+    "term": "in no time",
+    "meaning": "금방, 눈 깜짝할 사이에",
+    "note": "아주 빨리. You'll be done in no time.(금방 끝날 거야) 캐주얼. 비슷한 in a flash, very soon.",
+    "examples": [
+      {
+        "en": "With this app, you'll learn the basics in no time.",
+        "ko": "이 앱이면 기초는 금방 배울 거야."
+      },
+      {
+        "en": "The tickets sold out in no time.",
+        "ko": "표가 눈 깜짝할 사이에 매진됐다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "phrase",
+    "term": "for a living",
+    "meaning": "생계로, 직업으로",
+    "note": "What do you do for a living?(무슨 일 하세요?)이 대표 질문. 직업을 물을 때 매우 자연스러운 표현.",
+    "examples": [
+      {
+        "en": "What do you do for a living?",
+        "ko": "무슨 일 하세요?"
+      },
+      {
+        "en": "She writes software for a living.",
+        "ko": "그녀는 소프트웨어 개발로 먹고산다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "phrase",
+    "term": "at first",
+    "meaning": "처음에는",
+    "note": "처음엔 그랬지만 나중엔 바뀐 상황. At first, ~. But later ~. first of all(앱에 저장됨, 우선)과 구별.",
+    "examples": [
+      {
+        "en": "At first, I didn't like coffee.",
+        "ko": "처음엔 커피를 안 좋아했어."
+      },
+      {
+        "en": "At first the plan seemed crazy, but it worked.",
+        "ko": "처음엔 그 계획이 말도 안 돼 보였지만 통했다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "phrase",
+    "term": "after all",
+    "meaning": "결국, 어쨌든; (이유) 뭐니 뭐니 해도",
+    "note": "① 예상과 달리 결국: It didn't rain after all.(결국 비 안 왔네) ② 이유를 덧붙일 때: Let him rest. After all, he's 90.(쉬게 해 드려. 아흔이시잖아)",
+    "examples": [
+      {
+        "en": "We didn't need the umbrella after all.",
+        "ko": "결국 우산은 필요 없었네."
+      },
+      {
+        "en": "Be patient with him. After all, he's new here.",
+        "ko": "그 사람한테 너그럽게 해. 아무래도 여기 처음이잖아."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "phrase",
+    "term": "by nature",
+    "meaning": "천성적으로, 본래",
+    "note": "타고난 성격·성질. He's shy by nature.(그는 천성이 수줍다) 비슷한 naturally, inherently.",
+    "examples": [
+      {
+        "en": "She's cautious by nature.",
+        "ko": "그녀는 천성적으로 조심스럽다."
+      },
+      {
+        "en": "Markets are, by nature, unpredictable.",
+        "ko": "시장은 본래 예측할 수 없다."
+      }
+    ],
+    "added": "2026-12-03"
   }
 ]
