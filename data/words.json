@@ -15168,5 +15168,26 @@
       }
     ],
     "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "nation",
+    "meaning": "(명) 국가, 나라; 국민 (전체)",
+    "note": "country가 땅·영토로서의 나라에 가깝다면, nation은 같은 역사·문화를 공유하는 국민 공동체로서의 나라에 가깝습니다. 기사의 a nation wary of AI는 'AI를 경계하는 국민 (전체)'라는 뜻입니다. 형용사는 national(국가의, 전국적인), 관련어로 nationwide(전국적인)가 있습니다.",
+    "examples": [
+      {
+        "en": "Tech companies are out of step with a nation wary of AI.",
+        "ko": "기술 기업들은 AI를 경계하는 국민 정서와 동떨어져 있다."
+      },
+      {
+        "en": "The president addressed the nation on TV last night.",
+        "ko": "대통령이 어젯밤 TV로 대국민 연설을 했다."
+      },
+      {
+        "en": "The whole nation celebrated the World Cup win.",
+        "ko": "온 국민이 월드컵 우승을 축하했다."
+      }
+    ],
+    "added": "2026-12-03"
   }
 ]
