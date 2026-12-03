@@ -15189,5 +15189,446 @@
       }
     ],
     "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "chamber",
+    "meaning": "(명) (의회의) 원(院); 방, 회의실",
+    "note": "both chambers of Congress는 상원과 하원 양원을 말합니다. 원래 뜻은 '방'입니다(chamber of commerce는 상공회의소). 미국 뉴스에 아주 자주 나옵니다.",
+    "examples": [
+      {
+        "en": "Democrats are poised to take power in both chambers of Congress.",
+        "ko": "민주당은 상·하 양원 모두에서 다수당이 될 참이다."
+      },
+      {
+        "en": "The bill passed the upper chamber yesterday.",
+        "ko": "그 법안은 어제 상원을 통과했다."
+      },
+      {
+        "en": "The meeting was held in the council chamber.",
+        "ko": "회의는 시의회 회의실에서 열렸다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "phrase",
+    "term": "take a closer look at",
+    "meaning": "~을 더 자세히 들여다보다, 면밀히 살펴보다",
+    "note": "자세히 조사하거나 검토하겠다는 뜻입니다. 일상(사진·서류)과 뉴스(조사·감독)에 모두 씁니다. 비슷한 표현으로 look into, examine이 있습니다.",
+    "examples": [
+      {
+        "en": "Democrats are preparing to take a closer look at Meta's lobbying.",
+        "ko": "민주당은 메타의 로비 활동을 면밀히 들여다볼 준비를 하고 있다."
+      },
+      {
+        "en": "Let's take a closer look at the numbers.",
+        "ko": "숫자를 좀 더 자세히 보자."
+      },
+      {
+        "en": "Take a closer look. It's not the same bag.",
+        "ko": "자세히 봐. 같은 가방이 아니야."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "aligned",
+    "meaning": "(형) ~와 같은 편인, 성향이 같은; 정렬된",
+    "note": "Trump-aligned는 트럼프 진영과 뜻이 같은, 친트럼프 성향이라는 뜻입니다. be aligned with ~(~와 입장이 같다)로 씁니다. 동사는 align(정렬하다, 맞추다)입니다.",
+    "examples": [
+      {
+        "en": "Meta made major donations to Trump-aligned projects.",
+        "ko": "메타는 친트럼프 성향의 사업들에 거액을 기부했다."
+      },
+      {
+        "en": "Our goals are closely aligned with yours.",
+        "ko": "우리 목표는 당신들의 목표와 거의 일치합니다."
+      },
+      {
+        "en": "Make sure the pictures are aligned.",
+        "ko": "사진들이 일렬로 맞춰졌는지 확인해."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "nondisclosure agreement",
+    "meaning": "(명) 비밀유지계약(NDA)",
+    "note": "계약 내용이나 정보를 외부에 공개하지 않기로 하는 계약입니다. 흔히 NDA라고 줄여 말하며, sign an NDA(비밀유지계약을 맺다)처럼 씁니다. disclose는 '공개하다'라는 뜻입니다.",
+    "examples": [
+      {
+        "en": "House Democrats are examining Meta's use of nondisclosure agreements with local governments.",
+        "ko": "하원 민주당은 메타가 지방정부와 맺은 비밀유지계약을 조사하고 있다."
+      },
+      {
+        "en": "I had to sign an NDA before the interview.",
+        "ko": "면접 전에 비밀유지계약서에 서명해야 했다."
+      },
+      {
+        "en": "I can't talk about it. I'm under an NDA.",
+        "ko": "그건 말 못 해. 비밀유지계약이 걸려 있거든."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "progressive",
+    "meaning": "(형/명) 진보적인; 진보주의자; 점진적인",
+    "note": "정치에서는 진보 성향을 말합니다(progressive lawmakers는 진보 성향 의원들). 반대는 conservative(보수적인)입니다. 일상에서는 '점점 심해지는'이라는 뜻도 있습니다(a progressive disease).",
+    "examples": [
+      {
+        "en": "Progressive lawmakers called for a pause on data center construction.",
+        "ko": "진보 성향 의원들은 데이터센터 건설 중단을 촉구했다."
+      },
+      {
+        "en": "She has very progressive views.",
+        "ko": "그녀는 매우 진보적인 시각을 가지고 있다."
+      },
+      {
+        "en": "The tax system is progressive, so the rich pay more.",
+        "ko": "세금이 누진제라 부자가 더 많이 낸다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "build-out",
+    "meaning": "(명) (대규모) 구축, 확장",
+    "note": "인프라·네트워크·시설을 대규모로 짓고 늘리는 일을 말합니다. the AI data center build-out(AI 데이터센터 구축), 5G build-out처럼 씁니다. 동사구는 build out입니다.",
+    "examples": [
+      {
+        "en": "Lawmakers called for a federal pause on the AI data center build-out.",
+        "ko": "의원들은 AI 데이터센터 구축을 연방 차원에서 일시 중단하라고 촉구했다."
+      },
+      {
+        "en": "The company is spending billions on its network build-out.",
+        "ko": "그 회사는 네트워크 구축에 수십억 달러를 쓰고 있다."
+      },
+      {
+        "en": "The build-out will take three years.",
+        "ko": "구축에는 3년이 걸릴 것이다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "following",
+    "meaning": "(전) ~ 이후에, ~에 이어; (형) 다음의",
+    "note": "뉴스에서 after 대신 자주 씁니다(following the election은 선거 이후). 형용사로는 the following day(그다음 날), the following(다음 내용)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "They called for a pause following the election.",
+        "ko": "그들은 선거 이후 중단을 촉구했다."
+      },
+      {
+        "en": "Following the meeting, we went out for lunch.",
+        "ko": "회의 후에 우리는 점심 먹으러 나갔다."
+      },
+      {
+        "en": "Please answer the following questions.",
+        "ko": "다음 질문에 답하세요."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "committee",
+    "meaning": "(명) 위원회",
+    "note": "의회의 상임위원회나 회사·단체의 위원회를 말합니다. 철자에 m, t, e가 두 번씩 들어갑니다. House committee(하원 위원회), sit on a committee(위원회 위원이다)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "Up to three committees are considering probes next year.",
+        "ko": "최대 세 개 위원회가 내년 조사를 검토하고 있다."
+      },
+      {
+        "en": "She sits on the budget committee.",
+        "ko": "그녀는 예산위원회 위원이다."
+      },
+      {
+        "en": "The committee will vote on Friday.",
+        "ko": "위원회는 금요일에 표결한다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "dossier",
+    "meaning": "(명) (특정 인물·사건에 대한) 자료 모음, 신상 파일",
+    "note": "발음은 [도시에이]입니다. 어떤 대상에 관한 정보를 모아 놓은 파일을 말하며, 정치·첩보 뉴스에 자주 나옵니다. compile a dossier on ~(~에 대한 자료를 모으다).",
+    "examples": [
+      {
+        "en": "A dossier of targets includes 44 references to Meta.",
+        "ko": "표적 명단 자료에는 메타가 44번 언급돼 있다."
+      },
+      {
+        "en": "The agency kept a dossier on him.",
+        "ko": "그 기관은 그에 대한 신상 파일을 보관하고 있었다."
+      },
+      {
+        "en": "The lawyers prepared a thick dossier of evidence.",
+        "ko": "변호사들은 두꺼운 증거 자료집을 준비했다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "compile",
+    "meaning": "(동) (자료를) 모아 정리하다, 편찬하다",
+    "note": "여러 곳의 정보를 모아 목록이나 보고서로 만들 때 씁니다. compile a list/report/data처럼 쓰고, 프로그래밍에서는 '컴파일하다'입니다. 명사는 compilation(모음집)입니다.",
+    "examples": [
+      {
+        "en": "The dossier was compiled by allies of two senators.",
+        "ko": "그 자료는 두 상원의원의 측근들이 정리했다."
+      },
+      {
+        "en": "I compiled a list of useful English phrases.",
+        "ko": "나는 유용한 영어 표현 목록을 정리했다."
+      },
+      {
+        "en": "The report was compiled from public data.",
+        "ko": "그 보고서는 공개 데이터를 모아 작성됐다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "ally",
+    "meaning": "(명) 동맹, 협력자, 측근; (동) 편을 들다",
+    "note": "정치에서 allies of Sen. Warren은 워런 의원 측 인사들(측근)을 말합니다. 국가 간에는 동맹국입니다. Trump ally(트럼프의 우군)처럼 씁니다. 복수는 allies, 형용사는 allied입니다.",
+    "examples": [
+      {
+        "en": "Steve Bannon is a Trump ally.",
+        "ko": "스티브 배넌은 트럼프의 우군이다."
+      },
+      {
+        "en": "South Korea and the US are close allies.",
+        "ko": "한국과 미국은 가까운 동맹국이다."
+      },
+      {
+        "en": "You need allies at work.",
+        "ko": "직장에서는 내 편이 필요해."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "reference",
+    "meaning": "(명) 언급; 참고; 추천서",
+    "note": "기사의 44 references to Meta는 메타가 44번 언급됐다는 뜻입니다. make a reference to ~(~를 언급하다), for reference(참고로), 취업 시 references(추천인)처럼 씁니다. 동사 refer to는 '언급하다, 참고하다'입니다.",
+    "examples": [
+      {
+        "en": "The report includes 44 references to Meta.",
+        "ko": "그 보고서에는 메타가 44번 언급된다."
+      },
+      {
+        "en": "For reference, the meeting is at 3.",
+        "ko": "참고로 회의는 3시입니다."
+      },
+      {
+        "en": "Can you give me a reference for the job?",
+        "ko": "그 일자리에 추천서 좀 써 줄 수 있어?"
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "phrase",
+    "term": "in short",
+    "meaning": "요컨대, 한마디로",
+    "note": "앞의 말을 짧게 요약할 때 씁니다. 비슷한 표현으로 in a word, to sum up이 있고, long story short는 더 캐주얼합니다.",
+    "examples": [
+      {
+        "en": "She's smart, tough and connected. In short, nobody's better for the job.",
+        "ko": "그녀는 똑똑하고 강하고 인맥도 넓다. 한마디로 이 일에 그녀만 한 사람이 없다."
+      },
+      {
+        "en": "In short, we need more time.",
+        "ko": "요컨대 시간이 더 필요해."
+      },
+      {
+        "en": "In short, the trip was a disaster.",
+        "ko": "한마디로 여행은 엉망이었어."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "connected",
+    "meaning": "(형) 연줄이 있는, 인맥이 넓은; 연결된",
+    "note": "사람에게 쓰면 영향력 있는 사람들과 연줄이 있다는 뜻입니다(well-connected는 인맥이 탄탄한). 기본 뜻은 '연결된'입니다(Are you connected to Wi-Fi?).",
+    "examples": [
+      {
+        "en": "Dina Powell is smart, tough and connected.",
+        "ko": "디나 파월은 똑똑하고 강단 있고 인맥이 넓다."
+      },
+      {
+        "en": "He's well-connected in the film industry.",
+        "ko": "그는 영화계에 인맥이 탄탄하다."
+      },
+      {
+        "en": "My phone isn't connected to the internet.",
+        "ko": "내 폰이 인터넷에 연결이 안 돼."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "phrase",
+    "term": "clean up one's image",
+    "meaning": "이미지를 쇄신하다, 나빠진 평판을 세탁하다",
+    "note": "나빠진 평판을 바로잡을 때 씁니다. 기사의 clean up an image는 회사 이미지 쇄신을 말합니다. clean up 자체는 '청소하다, 정리하다'이고, clean up one's act는 '행실을 바로잡다'입니다.",
+    "examples": [
+      {
+        "en": "Nobody is better at cleaning up an image.",
+        "ko": "이미지 쇄신에 그녀보다 나은 사람은 없다."
+      },
+      {
+        "en": "The company hired a PR firm to clean up its image.",
+        "ko": "그 회사는 이미지를 쇄신하려고 홍보 회사를 고용했다."
+      },
+      {
+        "en": "He's trying to clean up his image after the scandal.",
+        "ko": "그는 스캔들 이후 이미지를 회복하려 애쓰고 있다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "idiom",
+    "term": "work the refs",
+    "meaning": "심판에게 어필하다, 판정하는 쪽에 압력을 넣다",
+    "note": "스포츠에서 심판에게 계속 항의해 다음 판정을 유리하게 끌어내는 데서 나온 말입니다. 정치·비즈니스에서는 규제 당국·언론·관료를 계속 설득하고 압박해 유리한 결과를 얻는 것을 뜻합니다. refs는 referees(심판)의 줄임말입니다.",
+    "examples": [
+      {
+        "en": "Nobody is better at working the refs in Washington.",
+        "ko": "워싱턴에서 판정하는 쪽에 압력 넣기로 그녀만 한 사람이 없다."
+      },
+      {
+        "en": "The coach kept working the refs all game.",
+        "ko": "그 감독은 경기 내내 심판에게 어필했다."
+      },
+      {
+        "en": "Politicians often work the refs by attacking the media.",
+        "ko": "정치인들은 종종 언론을 공격하며 압박을 넣는다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "unchecked",
+    "meaning": "(형) 견제받지 않는, 통제되지 않은",
+    "note": "check는 '견제하다, 억제하다'라는 뜻입니다(checks and balances는 견제와 균형). unchecked AI development(통제 없는 AI 개발), go unchecked(방치되다)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "Bannon is a critic of unchecked AI development.",
+        "ko": "배넌은 통제받지 않는 AI 개발을 비판하는 사람이다."
+      },
+      {
+        "en": "If the problem goes unchecked, it will get worse.",
+        "ko": "그 문제를 그냥 두면 더 악화될 것이다."
+      },
+      {
+        "en": "Unchecked power is dangerous.",
+        "ko": "견제받지 않는 권력은 위험하다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "phrase",
+    "term": "deny reality",
+    "meaning": "현실을 부정하다",
+    "note": "명백한 사실을 받아들이지 않을 때 씁니다. 형용사 in denial(현실을 부정하는 상태인)과 함께 자주 나옵니다. make people deny reality는 사람들이 현실을 부정하게 만든다는 뜻입니다.",
+    "examples": [
+      {
+        "en": "She can't make people deny reality.",
+        "ko": "그녀도 사람들이 현실을 외면하게 만들 수는 없다."
+      },
+      {
+        "en": "You can't deny reality forever.",
+        "ko": "언제까지나 현실을 부정할 순 없어."
+      },
+      {
+        "en": "He's still in denial about the breakup.",
+        "ko": "그는 아직도 이별을 받아들이지 못하고 있다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "word",
+    "term": "critic",
+    "meaning": "(명) 비판하는 사람, 비평가",
+    "note": "a critic of ~는 '~을 비판하는 사람'입니다. 영화·음식 평론가도 critic입니다. 관련어로 criticize(비판하다), criticism(비판), critical(비판적인; 중대한)이 있습니다.",
+    "examples": [
+      {
+        "en": "He is a prominent critic of unchecked AI.",
+        "ko": "그는 통제 없는 AI를 비판하는 대표적 인물이다."
+      },
+      {
+        "en": "Critics say the bill goes too far.",
+        "ko": "비판자들은 그 법안이 지나치다고 말한다."
+      },
+      {
+        "en": "The film got great reviews from critics.",
+        "ko": "그 영화는 평론가들에게 호평을 받았다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "phrase",
+    "term": "take power",
+    "meaning": "권력을 잡다, 집권하다",
+    "note": "선거나 쿠데타 등으로 정권을 쥘 때 씁니다. take office(취임하다), come to power(권력을 잡다)와 비슷합니다.",
+    "examples": [
+      {
+        "en": "Democrats are poised to take power in Congress.",
+        "ko": "민주당은 의회 권력을 잡을 참이다."
+      },
+      {
+        "en": "The new government took power in January.",
+        "ko": "새 정부는 1월에 집권했다."
+      },
+      {
+        "en": "The military took power in a coup.",
+        "ko": "군부가 쿠데타로 정권을 잡았다."
+      }
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "type": "phrase",
+    "term": "jail time",
+    "meaning": "징역(형), 수감",
+    "note": "실제로 감옥에 가는 처벌을 말합니다. face jail time(징역형에 처할 수 있다), threaten ~ with jail time(감옥에 보내겠다고 위협하다)처럼 씁니다. prison time도 같은 뜻입니다.",
+    "examples": [
+      {
+        "en": "Trump once threatened him with jail time.",
+        "ko": "트럼프는 한때 그를 감옥에 보내겠다고 위협했다."
+      },
+      {
+        "en": "He could face jail time for fraud.",
+        "ko": "그는 사기죄로 징역형을 받을 수도 있다."
+      },
+      {
+        "en": "She avoided jail time and got community service.",
+        "ko": "그녀는 징역을 면하고 사회봉사 명령을 받았다."
+      }
+    ],
+    "added": "2026-12-03"
   }
 ]
