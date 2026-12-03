@@ -15630,5 +15630,515 @@
       }
     ],
     "added": "2026-12-03"
+  },
+  {
+    "type": "idiom",
+    "term": "a piece of cake",
+    "meaning": "식은 죽 먹기, 아주 쉬운 일",
+    "note": "아주 쉬운 일을 말합니다. 캐주얼한 표현입니다. 비슷한 표현으로 a breeze, easy as pie가 있습니다.",
+    "examples": [
+      {
+        "en": "The test was a piece of cake.",
+        "ko": "시험은 식은 죽 먹기였어."
+      },
+      {
+        "en": "Don't worry, setting up the app is a piece of cake.",
+        "ko": "걱정 마, 앱 설정은 아주 쉬워."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "idiom",
+    "term": "let the cat out of the bag",
+    "meaning": "비밀을 (무심코) 누설하다",
+    "note": "실수로 비밀을 말해 버릴 때 씁니다. spill the beans(앱에 저장됨)와 같은 뜻입니다. 캐주얼한 표현입니다.",
+    "examples": [
+      {
+        "en": "Who let the cat out of the bag about the surprise party?",
+        "ko": "깜짝 파티 얘기 누가 흘렸어?"
+      },
+      {
+        "en": "I almost let the cat out of the bag at dinner.",
+        "ko": "저녁 먹다가 비밀을 말할 뻔했어."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "idiom",
+    "term": "add insult to injury",
+    "meaning": "설상가상으로, 엎친 데 덮친 격으로",
+    "note": "이미 나쁜 상황을 더 나쁘게 만들 때 씁니다. To add insult to injury, ~ 형태로 자주 씁니다. 중립적인 표현이고 뉴스에도 나옵니다.",
+    "examples": [
+      {
+        "en": "My flight was canceled, and to add insult to injury, they lost my bag.",
+        "ko": "비행기가 취소됐는데, 엎친 데 덮친 격으로 가방까지 잃어버렸대."
+      },
+      {
+        "en": "He lost the game and, to add insult to injury, got injured.",
+        "ko": "그는 경기에서 졌고, 설상가상으로 부상까지 입었다."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "idiom",
+    "term": "word of mouth",
+    "meaning": "입소문",
+    "note": "광고 없이 사람들 입을 통해 퍼지는 것을 말합니다. by word of mouth(입소문으로), word-of-mouth marketing(입소문 마케팅)처럼 씁니다. 중립적인 표현입니다.",
+    "examples": [
+      {
+        "en": "The restaurant became popular through word of mouth.",
+        "ko": "그 식당은 입소문으로 유명해졌다."
+      },
+      {
+        "en": "We got most of our customers by word of mouth.",
+        "ko": "고객 대부분은 입소문으로 왔어요."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "idiom",
+    "term": "rule the roost",
+    "meaning": "실권을 쥐다, 좌지우지하다",
+    "note": "roost는 닭이 자는 횃대로, 집이나 조직에서 실제로 결정권을 가진 사람을 말합니다. 약간 유머러스한 표현입니다.",
+    "examples": [
+      {
+        "en": "In our house, my mom rules the roost.",
+        "ko": "우리 집에선 엄마가 실권자야."
+      },
+      {
+        "en": "A few big tech firms rule the roost in AI.",
+        "ko": "AI 분야는 몇몇 대형 기술 기업이 좌지우지한다."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "idiom",
+    "term": "a taste of one's own medicine",
+    "meaning": "자업자득, 똑같이 당하기",
+    "note": "남에게 한 나쁜 짓을 똑같이 당할 때 씁니다. give someone a taste of their own medicine(똑같이 갚아 주다)처럼 씁니다. 캐주얼한 표현입니다.",
+    "examples": [
+      {
+        "en": "He's always late, so I gave him a taste of his own medicine.",
+        "ko": "걔가 맨날 늦어서 나도 똑같이 늦게 갔지."
+      },
+      {
+        "en": "The bully finally got a taste of his own medicine.",
+        "ko": "그 괴롭히던 애가 결국 자기가 한 대로 당했다."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "idiom",
+    "term": "bark up the wrong tree",
+    "meaning": "헛다리 짚다, 엉뚱한 사람을 탓하다",
+    "note": "사냥개가 엉뚱한 나무를 보고 짖는 데서 나온 말입니다. 잘못된 대상이나 방향을 쫓을 때 씁니다. 주로 진행형 You're barking up the wrong tree.로 씁니다. 캐주얼한 표현입니다.",
+    "examples": [
+      {
+        "en": "If you think I took your charger, you're barking up the wrong tree.",
+        "ko": "내가 네 충전기 가져갔다고 생각하면 헛다리 짚은 거야."
+      },
+      {
+        "en": "Investigators may be barking up the wrong tree.",
+        "ko": "수사관들이 헛다리를 짚고 있는지도 모른다."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "idiom",
+    "term": "get a kick out of",
+    "meaning": "~을 아주 재밌어하다, ~에서 큰 즐거움을 얻다",
+    "note": "무언가를 정말 즐길 때 씁니다. 캐주얼한 표현입니다. get a kick out of ~ing 형태로도 씁니다. 비슷한 표현으로 really enjoy가 있습니다.",
+    "examples": [
+      {
+        "en": "My kids get a kick out of this game.",
+        "ko": "우리 애들이 이 게임을 엄청 좋아해."
+      },
+      {
+        "en": "I get a kick out of learning new idioms.",
+        "ko": "새 숙어 배우는 게 너무 재밌어."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "idiom",
+    "term": "drop the ball",
+    "meaning": "실수하다, (책임진 일을) 놓치다",
+    "note": "공을 떨어뜨리는 데서 나온 말로, 맡은 일을 제대로 못 했을 때 씁니다. 직장에서 매우 흔합니다. I dropped the ball on that.(그건 제가 놓쳤네요)처럼 씁니다. 중립에서 캐주얼한 표현입니다.",
+    "examples": [
+      {
+        "en": "Sorry, I dropped the ball on that email.",
+        "ko": "죄송해요, 그 이메일 제가 놓쳤어요."
+      },
+      {
+        "en": "Critics say regulators dropped the ball on chip exports.",
+        "ko": "비판자들은 규제 당국이 반도체 수출 관리를 소홀히 했다고 말한다."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "idiom",
+    "term": "lie through one's teeth",
+    "meaning": "새빨간 거짓말을 하다",
+    "note": "뻔뻔하게 대놓고 거짓말할 때 씁니다. 강한 비난조의 캐주얼한 표현입니다. lie to someone(누구에게 거짓말하다)보다 훨씬 강합니다.",
+    "examples": [
+      {
+        "en": "I know he's lying through his teeth.",
+        "ko": "그가 새빨간 거짓말을 하고 있다는 거 알아."
+      },
+      {
+        "en": "She accused the CEO of lying through his teeth.",
+        "ko": "그녀는 그 CEO가 뻔뻔하게 거짓말을 한다고 비난했다."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "word",
+    "term": "pardon",
+    "meaning": "(명/동) 사면(하다); 실례합니다",
+    "note": "뉴스에서는 대통령 사면을 말합니다. issue a pardon(사면을 내리다), pardon someone(사면하다)처럼 씁니다. 일상에서는 Pardon?(뭐라고요?), Pardon me.(실례합니다)로 씁니다.",
+    "examples": [
+      {
+        "en": "Trump issued 63 pardons and commutations.",
+        "ko": "트럼프가 63건의 사면과 감형을 발표했다."
+      },
+      {
+        "en": "Pardon me, is this seat taken?",
+        "ko": "실례합니다, 여기 자리 있나요?"
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "word",
+    "term": "commutation",
+    "meaning": "(명) 감형",
+    "note": "형벌을 더 가벼운 형벌로 바꾸는 것으로, 죄를 없애 주는 pardon과는 다릅니다. 동사는 commute a sentence(감형하다)이고, commute는 '통근하다'라는 뜻도 있습니다.",
+    "examples": [
+      {
+        "en": "The list included dozens of pardons and commutations.",
+        "ko": "명단에는 수십 건의 사면과 감형이 포함됐다."
+      },
+      {
+        "en": "The governor commuted his death sentence to life in prison.",
+        "ko": "주지사는 그의 사형을 종신형으로 감형했다."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "word",
+    "term": "grill",
+    "meaning": "(동) 추궁하다, 몰아붙이다; 석쇠에 굽다",
+    "note": "헤드라인에서는 의원들이 증인을 집요하게 추궁할 때 씁니다(Senators grill CEO). 원래 뜻은 고기를 굽는 것입니다.",
+    "examples": [
+      {
+        "en": "Senators grilled the CEO over alleged chip diversion to China.",
+        "ko": "상원의원들이 중국으로의 반도체 우회 유출 의혹을 두고 CEO를 추궁했다."
+      },
+      {
+        "en": "We grilled burgers in the backyard.",
+        "ko": "뒷마당에서 버거를 구웠어."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "word",
+    "term": "diversion",
+    "meaning": "(명) (불법) 전용, 우회 유출; 기분 전환; 우회로",
+    "note": "뉴스에서는 수출 통제 품목이 다른 나라로 빠져나가는 것을 말합니다(chip diversion, diversion of funds는 자금 유용). 일상에서는 기분 전환이나 우회로(traffic diversion)를 뜻합니다. 동사는 divert입니다.",
+    "examples": [
+      {
+        "en": "Lawmakers questioned him about the alleged diversion of AI chips.",
+        "ko": "의원들은 AI 반도체 우회 유출 의혹에 대해 그에게 질문했다."
+      },
+      {
+        "en": "Reading is a nice diversion from work.",
+        "ko": "독서는 일에서 벗어나는 좋은 기분 전환이다."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "word",
+    "term": "unleash",
+    "meaning": "(동) (공격·힘을) 퍼붓다, 쏟아 내다, 촉발하다",
+    "note": "원래는 목줄(leash)을 풀어 준다는 뜻입니다. 뉴스에서는 unleash attacks/strikes(공격을 퍼붓다), unleash chaos(혼란을 일으키다)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "Russia unleashed daytime attacks on Kyiv.",
+        "ko": "러시아가 키이우에 대낮 공격을 퍼부었다."
+      },
+      {
+        "en": "The new policy could unleash a wave of investment.",
+        "ko": "새 정책이 투자 붐을 촉발할 수 있다."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "word",
+    "term": "rival",
+    "meaning": "(명/형/동) 경쟁자; 경쟁하는; ~에 필적하다",
+    "note": "a rival to Starlink(스타링크의 경쟁자), rival companies(경쟁사)처럼 씁니다. 동사로는 '~에 맞먹다'라는 뜻입니다. competitor보다 맞수라는 느낌이 강합니다.",
+    "examples": [
+      {
+        "en": "Russia expanded its satellite network as a rival to Starlink.",
+        "ko": "러시아가 스타링크의 경쟁자로 위성망을 확장했다."
+      },
+      {
+        "en": "Few cities can rival Seoul's nightlife.",
+        "ko": "서울의 밤 문화에 필적할 도시는 드물다."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "word",
+    "term": "vessel",
+    "meaning": "(명) 선박; 그릇; 혈관",
+    "note": "뉴스에서는 ship보다 격식 있는 '선박'으로 씁니다. strike a vessel(선박을 타격하다)처럼 씁니다. 그 밖에 blood vessel(혈관), 그릇이라는 뜻도 있습니다.",
+    "examples": [
+      {
+        "en": "A US strike on a vessel in the Caribbean killed six.",
+        "ko": "카리브해의 한 선박에 대한 미군 타격으로 6명이 숨졌다."
+      },
+      {
+        "en": "The vessel was carrying cargo to Europe.",
+        "ko": "그 선박은 유럽으로 화물을 운반하고 있었다."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "word",
+    "term": "daytime",
+    "meaning": "(명/형) 낮(의), 주간(의)",
+    "note": "daytime attacks(대낮 공격), daytime TV(낮 방송)처럼 씁니다. 반대는 nighttime입니다. during the daytime(낮 동안)이라고도 씁니다.",
+    "examples": [
+      {
+        "en": "The daytime strikes hit a shopping mall and an opera house.",
+        "ko": "대낮 공습이 쇼핑몰과 오페라 극장을 강타했다."
+      },
+      {
+        "en": "It's warm in the daytime but cold at night.",
+        "ko": "낮엔 따뜻한데 밤엔 추워."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "word",
+    "term": "hearing",
+    "meaning": "(명) 청문회, 심리; 청력",
+    "note": "의회 청문회(a Senate hearing, hold a hearing)나 법원 심리(court hearing)를 말합니다. 일상에서는 청력이라는 뜻입니다(hearing loss는 청력 손실).",
+    "examples": [
+      {
+        "en": "Senators held a hearing on AI chip exports.",
+        "ko": "상원의원들이 AI 반도체 수출에 관한 청문회를 열었다."
+      },
+      {
+        "en": "My grandfather has poor hearing.",
+        "ko": "할아버지는 귀가 잘 안 들리신다."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "word",
+    "term": "strike",
+    "meaning": "(명/동) 공습, 타격; 파업; 치다",
+    "note": "뉴스에서는 군사 공격(drone strikes, airstrike)이나 파업(go on strike)을 뜻합니다. 동사로는 '치다, 강타하다'입니다. 과거형은 struck입니다.",
+    "examples": [
+      {
+        "en": "Russian drone strikes hit the capital.",
+        "ko": "러시아의 드론 공습이 수도를 강타했다."
+      },
+      {
+        "en": "Workers went on strike for better pay.",
+        "ko": "노동자들이 임금 인상을 요구하며 파업에 들어갔다."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "phrase",
+    "term": "shoot down",
+    "meaning": "격추하다; (제안·의견을) 일축하다",
+    "note": "① 미사일이나 드론을 격추할 때 씁니다. ② 남의 아이디어를 단칼에 거절할 때도 씁니다(He shot down my idea). 과거형은 shot down입니다.",
+    "examples": [
+      {
+        "en": "Poland pushed NATO to shoot down missiles.",
+        "ko": "폴란드는 NATO에 미사일을 격추하라고 압박했다."
+      },
+      {
+        "en": "My boss shot down my idea in two seconds.",
+        "ko": "상사가 내 아이디어를 2초 만에 퇴짜 놨어."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "phrase",
+    "term": "gain steam",
+    "meaning": "탄력을 받다, 힘을 얻다",
+    "note": "증기기관에서 나온 말로, 운동이나 협상이 점점 힘을 받을 때 씁니다. pick up steam, gain momentum(앱의 momentum 참고)과 같은 뜻입니다.",
+    "examples": [
+      {
+        "en": "Coalition talks are gaining steam.",
+        "ko": "연정 협상이 탄력을 받고 있다."
+      },
+      {
+        "en": "The idea gained steam after the election.",
+        "ko": "그 아이디어는 선거 이후 힘을 얻었다."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "phrase",
+    "term": "make sure",
+    "meaning": "반드시 ~하도록 하다, 확인하다",
+    "note": "make sure (that) + 문장 또는 make sure to + 동사원형으로 씁니다. 부탁할 때 Make sure you ~.(꼭 ~해)로 아주 흔합니다. 비슷한 표현으로 ensure(격식), double-check가 있습니다.",
+    "examples": [
+      {
+        "en": "Make sure you lock the door.",
+        "ko": "문 꼭 잠가."
+      },
+      {
+        "en": "I called to make sure the reservation was confirmed.",
+        "ko": "예약이 확정됐는지 확인하려고 전화했어."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "phrase",
+    "term": "look forward to ~ing",
+    "meaning": "~을 고대하다",
+    "note": "to 뒤에 동명사나 명사가 옵니다(to see가 아니라 to seeing). 이메일 끝인사로 I look forward to hearing from you.가 단골입니다.",
+    "examples": [
+      {
+        "en": "I look forward to hearing from you.",
+        "ko": "답장 기다리겠습니다."
+      },
+      {
+        "en": "We're looking forward to the holidays.",
+        "ko": "우리는 연휴를 고대하고 있어."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "phrase",
+    "term": "get used to",
+    "meaning": "~에 익숙해지다",
+    "note": "익숙해지는 과정을 말합니다. be used to(이미 익숙한 상태, 앱에 저장됨), used to + 동사원형(예전엔 ~했다)과 구별하세요. 뒤에는 명사나 ~ing가 옵니다.",
+    "examples": [
+      {
+        "en": "You'll get used to the new schedule.",
+        "ko": "새 일정에 곧 익숙해질 거야."
+      },
+      {
+        "en": "It took me months to get used to driving here.",
+        "ko": "여기서 운전하는 데 익숙해지는 데 몇 달 걸렸어."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "phrase",
+    "term": "had better",
+    "meaning": "~하는 게 좋을 거다(안 하면 곤란)",
+    "note": "충고나 경고로 should보다 강하고 압박하는 느낌입니다. 보통 You'd better ~로 줄여 말하고, 부정은 had better not입니다. 윗사람에게 쓰면 무례할 수 있습니다.",
+    "examples": [
+      {
+        "en": "You'd better leave now or you'll miss the train.",
+        "ko": "지금 나가는 게 좋을 거야, 안 그러면 기차 놓쳐."
+      },
+      {
+        "en": "We'd better not tell her yet.",
+        "ko": "아직 그녀한테 말하지 않는 게 좋겠어."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "phrase",
+    "term": "it's worth ~ing",
+    "meaning": "~할 가치가 있다",
+    "note": "worth 뒤에 동명사나 명사가 옵니다. It's worth a try.(해 볼 만해), It's not worth it.(그럴 가치 없어)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "It's worth visiting the museum if you have time.",
+        "ko": "시간 있으면 그 박물관은 가 볼 만해."
+      },
+      {
+        "en": "Is it worth paying extra for the upgrade?",
+        "ko": "업그레이드에 돈 더 낼 가치가 있을까?"
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "phrase",
+    "term": "on track",
+    "meaning": "순조롭게 진행 중인, 예정대로인",
+    "note": "목표나 일정대로 가고 있을 때 씁니다. on track to ~(~할 것으로 순항 중인)처럼 씁니다. 반대는 off track입니다. 업무와 뉴스에서 흔합니다.",
+    "examples": [
+      {
+        "en": "The project is on track to finish in March.",
+        "ko": "프로젝트는 3월 완료를 향해 순항 중이다."
+      },
+      {
+        "en": "The economy is back on track.",
+        "ko": "경제가 다시 정상 궤도에 올랐다."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "phrase",
+    "term": "behind schedule",
+    "meaning": "예정보다 늦은",
+    "note": "일정보다 늦을 때 씁니다. 반대는 ahead of schedule(예정보다 빠른)이고, 예정대로는 on schedule입니다.",
+    "examples": [
+      {
+        "en": "The construction is three months behind schedule.",
+        "ko": "공사가 예정보다 3개월 늦어지고 있다."
+      },
+      {
+        "en": "We finished ahead of schedule.",
+        "ko": "우리는 예정보다 일찍 끝냈다."
+      }
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "type": "phrase",
+    "term": "out of stock",
+    "meaning": "품절된, 재고가 없는",
+    "note": "가게나 온라인 쇼핑에서 자주 씁니다. 반대는 in stock(재고 있음)이고, sold out(매진)과 비슷합니다.",
+    "examples": [
+      {
+        "en": "Sorry, that size is out of stock.",
+        "ko": "죄송해요, 그 사이즈는 품절이에요."
+      },
+      {
+        "en": "The new phone went out of stock in hours.",
+        "ko": "새 폰이 몇 시간 만에 품절됐다."
+      }
+    ],
+    "added": "2026-12-04"
   }
 ]
