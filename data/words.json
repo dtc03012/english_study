@@ -16650,5 +16650,515 @@
       }
     ],
     "added": "2026-12-05"
+  },
+  {
+    "type": "idiom",
+    "term": "not my cup of tea",
+    "meaning": "내 취향이 아니다",
+    "note": "싫다고 딱 잘라 말하기보다 부드럽게 '내 스타일은 아니야'라고 할 때 씁니다. 캐주얼한 표현입니다. 반대로 just my cup of tea는 '딱 내 취향'입니다.",
+    "examples": [
+      {
+        "en": "Horror movies are not my cup of tea.",
+        "ko": "공포 영화는 내 취향이 아니야."
+      },
+      {
+        "en": "Jazz isn't really my cup of tea, but I enjoyed the show.",
+        "ko": "재즈는 내 취향은 아닌데 공연은 즐거웠어."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "idiom",
+    "term": "keep someone posted",
+    "meaning": "~에게 계속 소식을 알려 주다",
+    "note": "진행 상황을 계속 업데이트해 달라거나 해 주겠다고 할 때 씁니다. Keep me posted!(소식 알려 줘!)처럼 업무와 일상 모두에서 매우 흔합니다. keep someone updated, keep someone in the loop와 비슷합니다.",
+    "examples": [
+      {
+        "en": "Keep me posted on the job interview.",
+        "ko": "면접 결과 알려 줘."
+      },
+      {
+        "en": "I'll keep you posted if anything changes.",
+        "ko": "바뀌는 거 있으면 계속 알려 줄게."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "idiom",
+    "term": "up to speed",
+    "meaning": "최신 상황을 아는, 따라잡은",
+    "note": "get/bring someone up to speed(최신 상황을 알려 주다)로 씁니다. 업무에서 매우 흔한 표현입니다. in the loop와 비슷합니다.",
+    "examples": [
+      {
+        "en": "Can you bring me up to speed on the project?",
+        "ko": "프로젝트 진행 상황 좀 알려 줄래?"
+      },
+      {
+        "en": "It took me a week to get up to speed at my new job.",
+        "ko": "새 직장에서 업무를 따라잡는 데 일주일 걸렸어."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "idiom",
+    "term": "wrap one's head around",
+    "meaning": "~을 이해하다, 받아들이다",
+    "note": "복잡하거나 믿기 힘든 것을 이해하려 할 때 씁니다. 주로 can't wrap my head around ~(도무지 이해가 안 돼)로 씁니다. 캐주얼한 표현입니다.",
+    "examples": [
+      {
+        "en": "I can't wrap my head around this tax form.",
+        "ko": "이 세금 서류는 도무지 이해가 안 돼."
+      },
+      {
+        "en": "It's hard to wrap your head around how fast AI is changing.",
+        "ko": "AI가 얼마나 빨리 변하는지 실감하기 어렵다."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "idiom",
+    "term": "come rain or shine",
+    "meaning": "무슨 일이 있어도, 날씨에 상관없이",
+    "note": "날씨와 상관없이, 또는 어떤 상황이든 반드시 한다는 뜻입니다. rain or shine으로 짧게 쓰기도 하고, 행사 안내에서도 씁니다(The event will be held rain or shine).",
+    "examples": [
+      {
+        "en": "He goes running every morning, come rain or shine.",
+        "ko": "그는 비가 오나 눈이 오나 매일 아침 달린다."
+      },
+      {
+        "en": "The market is open rain or shine.",
+        "ko": "그 장터는 날씨와 상관없이 열린다."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "idiom",
+    "term": "fair and square",
+    "meaning": "정정당당하게",
+    "note": "반칙 없이 공정하게 이겼을 때 씁니다. 주로 win fair and square로 씁니다. 캐주얼한 표현입니다.",
+    "examples": [
+      {
+        "en": "We won fair and square.",
+        "ko": "우리는 정정당당하게 이겼어."
+      },
+      {
+        "en": "She beat me fair and square.",
+        "ko": "그녀가 공정하게 나를 이겼다."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "idiom",
+    "term": "cut it close",
+    "meaning": "아슬아슬하다, 빠듯하게 하다",
+    "note": "시간이나 돈을 거의 여유 없이 맞출 때 씁니다. That was cutting it close!(아슬아슬했다!)처럼 씁니다. 캐주얼한 표현이고, 비슷한 말로 just in time이 있습니다.",
+    "examples": [
+      {
+        "en": "We made the flight, but it was cutting it close.",
+        "ko": "비행기는 탔는데 정말 아슬아슬했어."
+      },
+      {
+        "en": "Leaving at 8:50 for a 9:00 meeting is cutting it close.",
+        "ko": "9시 회의에 8시 50분에 출발하는 건 너무 빠듯해."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "idiom",
+    "term": "knock it out of the park",
+    "meaning": "대성공을 거두다, 아주 잘 해내다",
+    "note": "야구에서 장외 홈런을 치는 데서 나왔습니다. 발표나 프로젝트를 훌륭하게 해냈을 때 칭찬으로 씁니다. 캐주얼한 표현입니다. 비슷한 말로 nail it이 있습니다.",
+    "examples": [
+      {
+        "en": "You knocked it out of the park with that presentation!",
+        "ko": "너 그 발표 완전 대박이었어!"
+      },
+      {
+        "en": "The new product really knocked it out of the park.",
+        "ko": "새 제품이 정말 대성공을 거뒀다."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "idiom",
+    "term": "hit it off",
+    "meaning": "(처음 만나서) 죽이 잘 맞다",
+    "note": "처음 만난 사람과 금방 친해질 때 씁니다. hit it off with ~(~와 죽이 맞다)로 씁니다. 캐주얼한 표현입니다. get along(잘 지내다)과 비슷하지만 '바로 통했다'는 느낌이 있습니다.",
+    "examples": [
+      {
+        "en": "We hit it off right away.",
+        "ko": "우리는 바로 죽이 잘 맞았어."
+      },
+      {
+        "en": "I hope you two hit it off.",
+        "ko": "너희 둘이 잘 맞았으면 좋겠다."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "idiom",
+    "term": "under one's belt",
+    "meaning": "경험·성과로 쌓은, 이미 해낸",
+    "note": "경험, 자격, 성과를 이미 갖추고 있을 때 씁니다. with ten years of experience under her belt(10년 경력을 쌓은)처럼 씁니다. 중립적인 표현입니다.",
+    "examples": [
+      {
+        "en": "She has ten years of experience under her belt.",
+        "ko": "그녀는 10년 경력을 쌓았다."
+      },
+      {
+        "en": "With one marathon under my belt, I'm ready for another.",
+        "ko": "마라톤 한 번 완주해 봤으니 또 할 준비 됐어."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "word",
+    "term": "charge",
+    "meaning": "(동/명) 기소하다, 혐의; 요금(을 청구하다); 충전하다",
+    "note": "뉴스에서는 be charged with ~(~ 혐의로 기소되다), face charges(기소되다), drop charges(공소를 취하하다)로 씁니다. 일상에서는 요금(free of charge는 무료)이나 충전이라는 뜻입니다.",
+    "examples": [
+      {
+        "en": "A father has been charged in a house fire that killed five children.",
+        "ko": "아이 다섯 명이 숨진 주택 화재와 관련해 아버지가 기소됐다."
+      },
+      {
+        "en": "Is there a charge for delivery?",
+        "ko": "배달비 따로 있나요?"
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "word",
+    "term": "omit",
+    "meaning": "(동) 빠뜨리다, 누락하다",
+    "note": "실수로 빠뜨리거나 일부러 생략할 때 씁니다. omitted ballots(누락된 투표용지)처럼 씁니다. 명사는 omission(누락)이고, leave out과 비슷합니다.",
+    "examples": [
+      {
+        "en": "2,567 omitted early ballots changed the race's outcome.",
+        "ko": "누락된 사전투표 2,567장이 선거 결과를 바꿨다."
+      },
+      {
+        "en": "You omitted my name from the list.",
+        "ko": "명단에서 내 이름이 빠졌어."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "word",
+    "term": "ballot",
+    "meaning": "(명) 투표용지; 투표",
+    "note": "cast a ballot(투표하다), early/absentee ballot(사전/부재자 투표), on the ballot(투표 대상에 오른)처럼 씁니다. vote보다 '투표용지'라는 실물 느낌이 강합니다.",
+    "examples": [
+      {
+        "en": "Officials found thousands of uncounted ballots.",
+        "ko": "당국은 개표되지 않은 투표용지 수천 장을 찾았다."
+      },
+      {
+        "en": "Voters cast their ballots early.",
+        "ko": "유권자들은 일찍 투표했다."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "word",
+    "term": "outcome",
+    "meaning": "(명) 결과",
+    "note": "결정이나 사건의 최종 결과를 말합니다. result보다 약간 격식 있고, change/affect the outcome처럼 씁니다. 뉴스와 업무에서 흔합니다.",
+    "examples": [
+      {
+        "en": "The error changed the outcome of the election.",
+        "ko": "그 실수로 선거 결과가 바뀌었다."
+      },
+      {
+        "en": "We're happy with the outcome of the meeting.",
+        "ko": "회의 결과에 만족합니다."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "word",
+    "term": "blast",
+    "meaning": "(명/동) 폭발; 폭파하다; 맹비난하다; 신나는 시간",
+    "note": "헤드라인에서 explosion 대신 쓰는 짧은 단어입니다(blast kills five). blast critics(비판자들을 맹비난하다)처럼 쓰고, 일상에서는 We had a blast!(완전 재밌었어!)라고 합니다.",
+    "examples": [
+      {
+        "en": "A blast at a nuclear research site killed five people.",
+        "ko": "핵 연구 시설의 폭발로 5명이 숨졌다."
+      },
+      {
+        "en": "We had a blast at the party.",
+        "ko": "파티 정말 재밌었어."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "word",
+    "term": "sentence",
+    "meaning": "(동/명) 선고하다; 형(刑); 문장",
+    "note": "be sentenced to ~(~형을 선고받다), a prison sentence(징역형), serve a sentence(복역하다)처럼 씁니다. 앱의 commutation(감형)과 함께 보면 좋습니다.",
+    "examples": [
+      {
+        "en": "He was sentenced to six months in prison.",
+        "ko": "그는 징역 6개월을 선고받았다."
+      },
+      {
+        "en": "She is serving a five-year sentence.",
+        "ko": "그녀는 5년형을 복역 중이다."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "word",
+    "term": "smuggling",
+    "meaning": "(명) 밀수, 밀반출",
+    "note": "chip/drug/human smuggling(반도체/마약/인신 밀수)처럼 씁니다. 동사는 smuggle, 사람은 smuggler입니다. 앱의 diversion(우회 유출)과 비슷한 맥락입니다.",
+    "examples": [
+      {
+        "en": "The CEO faced questions over chip smuggling claims.",
+        "ko": "그 CEO는 반도체 밀반출 의혹으로 질문을 받았다."
+      },
+      {
+        "en": "Police arrested a drug smuggling ring.",
+        "ko": "경찰은 마약 밀수 조직을 체포했다."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "word",
+    "term": "rescue",
+    "meaning": "(동/명) 구조(하다), 구출(하다)",
+    "note": "rescue workers(구조대원), come to the rescue(구하러 오다), rescue dog(구조견, 유기견)처럼 씁니다. 금융 뉴스에서는 rescue package(구제금융안)라고도 합니다.",
+    "examples": [
+      {
+        "en": "A drone boat rescued a pilot after his jet went down.",
+        "ko": "전투기가 추락한 뒤 드론 보트가 조종사를 구조했다."
+      },
+      {
+        "en": "My friend came to the rescue when my car broke down.",
+        "ko": "차가 고장 났을 때 친구가 구하러 와 줬어."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "word",
+    "term": "deadly",
+    "meaning": "(형) 치명적인, 인명 피해가 큰",
+    "note": "the deadliest ~ in years(수년 만에 가장 인명 피해가 큰 ~)처럼 헤드라인에서 자주 씁니다. 부사처럼 deadly serious(아주 진지한)로도 씁니다. fatal(치명적인, 사망에 이르는)과 비슷합니다.",
+    "examples": [
+      {
+        "en": "It was the world's deadliest tunnel fire in years.",
+        "ko": "수년 만에 세계에서 가장 인명 피해가 큰 터널 화재였다."
+      },
+      {
+        "en": "The virus can be deadly for older people.",
+        "ko": "그 바이러스는 노인에게 치명적일 수 있다."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "word",
+    "term": "apologize",
+    "meaning": "(동) 사과하다",
+    "note": "apologize (to someone) for ~(~에게 ~에 대해 사과하다)로 씁니다. 명사는 apology이고, issue an apology(사과문을 내다)처럼 씁니다. 뉴스에서는 '공식 사과하다'라는 뜻으로 자주 나옵니다.",
+    "examples": [
+      {
+        "en": "The county board apologized for the counting error.",
+        "ko": "카운티 선관위가 개표 오류에 대해 사과했다."
+      },
+      {
+        "en": "I apologize for the late reply.",
+        "ko": "답장이 늦어 죄송합니다."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "phrase",
+    "term": "go down",
+    "meaning": "추락하다; 내려가다; (일이) 일어나다",
+    "note": "① 비행기가 추락할 때 씁니다(a jet went down). ② 가격·수치가 내려갈 때 씁니다(Prices went down). ③ 캐주얼하게 '일이 벌어지다'라는 뜻도 있습니다(What's going down?).",
+    "examples": [
+      {
+        "en": "An F-16 went down near Iran.",
+        "ko": "F-16 전투기가 이란 인근에서 추락했다."
+      },
+      {
+        "en": "Gas prices finally went down.",
+        "ko": "기름값이 드디어 내렸다."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "phrase",
+    "term": "kind of",
+    "meaning": "좀, 약간, 어느 정도",
+    "note": "말을 부드럽게 흐릴 때 쓰는 아주 흔한 구어입니다. 발음은 kinda입니다. sort of와 같은 뜻이고, 명사 앞에 오면 '종류'(a kind of fruit)라는 뜻이라 구별해야 합니다.",
+    "examples": [
+      {
+        "en": "I'm kind of tired today.",
+        "ko": "오늘 좀 피곤해."
+      },
+      {
+        "en": "It was kind of a weird day.",
+        "ko": "좀 이상한 하루였어."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "phrase",
+    "term": "in general",
+    "meaning": "일반적으로, 대체로",
+    "note": "전반적인 경향을 말할 때 씁니다. 문장 맨 앞이나 맨 끝에 둡니다. generally, overall, as a rule(앱에 저장됨)과 비슷합니다. 명사 뒤에 붙으면 '~ 전반'이라는 뜻입니다(people in general은 사람들 전반).",
+    "examples": [
+      {
+        "en": "In general, I prefer tea to coffee.",
+        "ko": "대체로 나는 커피보다 차가 좋아."
+      },
+      {
+        "en": "Prices in general are higher this year.",
+        "ko": "올해는 물가가 전반적으로 높다."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "phrase",
+    "term": "it seems like ~",
+    "meaning": "~인 것 같다",
+    "note": "주관적인 느낌을 부드럽게 말할 때 씁니다. 뒤에 문장이나 명사가 옵니다. It looks like ~(보이는 대로), I feel like ~(내 느낌상)와 비슷합니다.",
+    "examples": [
+      {
+        "en": "It seems like everyone is talking about AI.",
+        "ko": "다들 AI 얘기만 하는 것 같아."
+      },
+      {
+        "en": "It seems like it's going to rain.",
+        "ko": "비가 올 것 같아."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "phrase",
+    "term": "in a way",
+    "meaning": "어떤 면에서는, 어느 정도는",
+    "note": "단정하지 않고 일부만 인정할 때 씁니다. 비슷한 표현으로 in some ways, to some extent가 있습니다. in the way(방해가 되는)와 헷갈리지 마세요.",
+    "examples": [
+      {
+        "en": "In a way, losing that job was a good thing.",
+        "ko": "어떤 면에서는 그 일자리를 잃은 게 잘된 일이었어."
+      },
+      {
+        "en": "You're right, in a way.",
+        "ko": "어느 정도는 네 말이 맞아."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "phrase",
+    "term": "would you mind ~ing?",
+    "meaning": "~해 주시겠어요?",
+    "note": "정중하게 부탁할 때 씁니다. 대답할 때 주의하세요. 직역하면 '꺼리세요?'라서, 해 줄 때는 Not at all.(전혀요, 해 드릴게요)이라고 답합니다. 허락을 구할 때는 Do you mind if I ~?를 씁니다.",
+    "examples": [
+      {
+        "en": "Would you mind closing the window?",
+        "ko": "창문 좀 닫아 주시겠어요?"
+      },
+      {
+        "en": "Do you mind if I sit here? — Not at all.",
+        "ko": "여기 앉아도 될까요? — 그럼요."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "phrase",
+    "term": "it's up to you",
+    "meaning": "네가 결정해, 너한테 달렸어",
+    "note": "결정권을 상대에게 넘길 때 씁니다. be up to someone(~에게 달려 있다) 형태로 It's up to the voters.(유권자가 결정할 일이다)처럼도 씁니다.",
+    "examples": [
+      {
+        "en": "Pizza or pasta? It's up to you.",
+        "ko": "피자 아니면 파스타? 네가 골라."
+      },
+      {
+        "en": "Whether to sign is up to you.",
+        "ko": "서명할지는 너한테 달렸어."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "phrase",
+    "term": "despite",
+    "meaning": "~에도 불구하고",
+    "note": "뒤에 명사나 ~ing가 옵니다(despite the rain). 문장이 올 때는 although를 씁니다. in spite of와 같은 뜻이고, despite of는 틀린 표현입니다. 뉴스에서 매우 흔합니다.",
+    "examples": [
+      {
+        "en": "The OECD raised its growth forecast despite the energy shock.",
+        "ko": "OECD는 에너지 충격에도 불구하고 성장 전망을 올렸다."
+      },
+      {
+        "en": "Despite being tired, she finished the report.",
+        "ko": "피곤했는데도 그녀는 보고서를 끝냈다."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "phrase",
+    "term": "either way",
+    "meaning": "어느 쪽이든, 어쨌든",
+    "note": "두 선택지 중 무엇이든 결과가 같을 때 씁니다. 대화에서 아주 흔합니다. 비슷한 말로 anyway, regardless가 있습니다.",
+    "examples": [
+      {
+        "en": "We can meet today or tomorrow. Either way works for me.",
+        "ko": "오늘이든 내일이든 난 다 괜찮아."
+      },
+      {
+        "en": "Win or lose, either way we'll celebrate.",
+        "ko": "이기든 지든 어쨌든 축하하자."
+      }
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "type": "phrase",
+    "term": "in order to",
+    "meaning": "~하기 위해",
+    "note": "목적을 말할 때 씁니다. 그냥 to보다 격식 있고 목적을 분명하게 드러냅니다. 부정형은 in order not to, 같은 뜻으로 so as to가 있습니다.",
+    "examples": [
+      {
+        "en": "He left early in order to catch the train.",
+        "ko": "그는 기차를 타기 위해 일찍 나섰다."
+      },
+      {
+        "en": "We need more data in order to decide.",
+        "ko": "결정하려면 데이터가 더 필요하다."
+      }
+    ],
+    "added": "2026-12-06"
   }
 ]
