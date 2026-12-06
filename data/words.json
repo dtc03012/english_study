@@ -17160,5 +17160,515 @@
       }
     ],
     "added": "2026-12-06"
+  },
+  {
+    "type": "idiom",
+    "term": "bite off more than one can chew",
+    "meaning": "감당 못 할 일을 벌이다, 과욕을 부리다",
+    "note": "자기 능력보다 많은 일을 맡았을 때 씁니다. 캐주얼한 표현입니다. 비슷한 말로 overcommit, take on too much가 있습니다.",
+    "examples": [
+      {
+        "en": "I bit off more than I could chew with three projects at once.",
+        "ko": "프로젝트 세 개를 동시에 맡다니 감당 못 할 일을 벌였어."
+      },
+      {
+        "en": "Don't bite off more than you can chew.",
+        "ko": "감당 못 할 일은 벌이지 마."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "idiom",
+    "term": "make a mountain out of a molehill",
+    "meaning": "별것 아닌 일을 크게 부풀리다",
+    "note": "두더지 흙더미(molehill)를 산(mountain)으로 만든다는 말입니다. 사소한 일에 과민 반응할 때 씁니다. 캐주얼한 표현입니다.",
+    "examples": [
+      {
+        "en": "It's just a small scratch. Don't make a mountain out of a molehill.",
+        "ko": "그냥 작은 흠집이야. 별것 아닌 걸로 호들갑 떨지 마."
+      },
+      {
+        "en": "The media made a mountain out of a molehill.",
+        "ko": "언론이 별일 아닌 걸 크게 부풀렸다."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "idiom",
+    "term": "off the top of my head",
+    "meaning": "얼핏 생각나는 대로는, 당장 떠오르기로는",
+    "note": "자료를 확인하지 않고 즉석에서 말할 때 씁니다. 업무에서 매우 흔하고, 정확하지 않을 수 있다는 뉘앙스가 있습니다.",
+    "examples": [
+      {
+        "en": "Off the top of my head, I'd say about 50 people came.",
+        "ko": "당장 떠오르기로는 한 50명쯤 왔던 것 같아."
+      },
+      {
+        "en": "I can't remember his number off the top of my head.",
+        "ko": "그 사람 번호가 바로 생각나진 않아."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "idiom",
+    "term": "pull the plug",
+    "meaning": "(사업·계획을) 중단시키다, 손을 떼다",
+    "note": "플러그를 뽑는다는 데서 나왔습니다. 프로젝트나 투자를 중단할 때 씁니다(pull the plug on ~). 뉴스와 업무에서 흔합니다.",
+    "examples": [
+      {
+        "en": "The company pulled the plug on the project.",
+        "ko": "그 회사는 그 프로젝트를 중단시켰다."
+      },
+      {
+        "en": "Investors could pull the plug at any time.",
+        "ko": "투자자들이 언제든 손을 뗄 수 있다."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "idiom",
+    "term": "take the plunge",
+    "meaning": "큰 결심을 하고 뛰어들다",
+    "note": "망설이던 결혼, 이직, 창업, 투자 같은 큰 결정을 마침내 실행할 때 씁니다. 캐주얼한 표현입니다. 비슷한 말로 go for it이 있습니다.",
+    "examples": [
+      {
+        "en": "They finally took the plunge and got married.",
+        "ko": "그들은 마침내 결심하고 결혼했다."
+      },
+      {
+        "en": "I took the plunge and quit my job to start a business.",
+        "ko": "큰맘 먹고 회사 그만두고 창업했어."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "idiom",
+    "term": "water under the bridge",
+    "meaning": "지나간 일, 이미 끝난 일",
+    "note": "과거의 갈등이나 실수를 더 이상 신경 쓰지 않는다고 할 때 씁니다. It's water under the bridge.(다 지난 일이야)처럼 씁니다. 화해할 때 자주 씁니다.",
+    "examples": [
+      {
+        "en": "Don't worry about the argument. It's water under the bridge.",
+        "ko": "그 말다툼은 신경 쓰지 마. 다 지난 일이야."
+      },
+      {
+        "en": "Our old problems are water under the bridge now.",
+        "ko": "우리 예전 문제는 이제 다 지난 일이야."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "idiom",
+    "term": "when pigs fly",
+    "meaning": "그럴 일은 절대 없다",
+    "note": "돼지가 날 때나 가능하다는 뜻으로, 비꼬는 투의 캐주얼한 표현입니다. 비슷한 말로 not in a million years가 있습니다.",
+    "examples": [
+      {
+        "en": "He'll clean his room when pigs fly.",
+        "ko": "걔가 방 청소를 한다고? 그럴 일 절대 없어."
+      },
+      {
+        "en": "Lower rent in this city? When pigs fly.",
+        "ko": "이 도시에서 월세가 내린다고? 꿈 깨."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "idiom",
+    "term": "a hot potato",
+    "meaning": "뜨거운 감자, 다루기 곤란한 문제",
+    "note": "누구도 맡기 싫어하는 민감한 사안을 말합니다. a political hot potato처럼 뉴스에서 흔합니다. 한국어의 '뜨거운 감자'와 거의 같은 뜻입니다.",
+    "examples": [
+      {
+        "en": "Immigration is a political hot potato.",
+        "ko": "이민 문제는 정치적으로 뜨거운 감자다."
+      },
+      {
+        "en": "Nobody wanted to handle that hot potato.",
+        "ko": "아무도 그 곤란한 문제를 맡고 싶어 하지 않았다."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "idiom",
+    "term": "chip in",
+    "meaning": "(돈·힘을) 보태다, 거들다",
+    "note": "여럿이 조금씩 돈을 모으거나 일을 도울 때 씁니다. Let's all chip in for a gift.처럼 씁니다. 캐주얼한 표현입니다. 대화에 한마디 끼어들 때도 씁니다.",
+    "examples": [
+      {
+        "en": "Let's all chip in for her birthday present.",
+        "ko": "다 같이 돈 모아서 그녀 생일 선물 사자."
+      },
+      {
+        "en": "Everyone chipped in to clean up after the storm.",
+        "ko": "폭풍이 지나간 뒤 모두가 거들어 청소했다."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "idiom",
+    "term": "play hardball",
+    "meaning": "강경하게 나오다, 세게 밀어붙이다",
+    "note": "협상이나 정치에서 양보 없이 거칠게 나올 때 씁니다. 야구의 딱딱한 공에서 나온 말입니다. 반대로 부드럽게 대하는 것은 play nice라고 합니다.",
+    "examples": [
+      {
+        "en": "The union is playing hardball in the negotiations.",
+        "ko": "노조가 협상에서 강경하게 나오고 있다."
+      },
+      {
+        "en": "If they want to play hardball, so can we.",
+        "ko": "저쪽이 세게 나오면 우리도 그럴 수 있어."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "word",
+    "term": "tornado",
+    "meaning": "(명) 토네이도, 회오리바람",
+    "note": "구어로는 twister라고도 합니다. tornado warning(토네이도 경보), a tornado touched down(토네이도가 지상에 닿았다)처럼 씁니다. 복수형은 tornadoes입니다.",
+    "examples": [
+      {
+        "en": "Tornadoes were reported in Texas and Oklahoma.",
+        "ko": "텍사스와 오클라호마에서 토네이도가 보고됐다."
+      },
+      {
+        "en": "A tornado warning is in effect until 9 p.m.",
+        "ko": "오후 9시까지 토네이도 경보가 발령 중이다."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "word",
+    "term": "batter",
+    "meaning": "(동) 강타하다, 연달아 두들기다; (명) 반죽; 타자",
+    "note": "헤드라인에서 폭풍이나 악재가 휩쓸 때 씁니다(Storms batter the South). 경제 뉴스에서는 battered stocks(타격받은 주식)처럼 씁니다. 요리에서는 반죽, 야구에서는 타자라는 뜻입니다.",
+    "examples": [
+      {
+        "en": "Twisters battered the South over the weekend.",
+        "ko": "주말 동안 회오리바람이 남부를 강타했다."
+      },
+      {
+        "en": "The economy was battered by high prices.",
+        "ko": "경제는 고물가에 타격을 받았다."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "word",
+    "term": "retire",
+    "meaning": "(동) 은퇴하다; (자러) 가다",
+    "note": "retire from ~(~에서 은퇴하다), announce one's retirement(은퇴를 발표하다)처럼 씁니다. 명사는 retirement, 은퇴한 사람은 retiree입니다. 정치인은 not seek reelection(재선에 나서지 않다)으로도 표현합니다.",
+    "examples": [
+      {
+        "en": "Senator Schumer said he will retire at the end of his term.",
+        "ko": "슈머 상원의원은 임기를 마치고 은퇴하겠다고 밝혔다."
+      },
+      {
+        "en": "My father retired last year.",
+        "ko": "아버지는 작년에 은퇴하셨다."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "word",
+    "term": "orchestrate",
+    "meaning": "(동) (배후에서) 조직하다, 획책하다",
+    "note": "원래는 오케스트라용으로 편곡한다는 뜻입니다. 뉴스에서는 공격이나 음모를 배후에서 기획할 때 씁니다(orchestrate an attack). 긍정적으로 행사를 총괄한다는 뜻으로도 씁니다.",
+    "examples": [
+      {
+        "en": "Pakistan accused India's spy agency of orchestrating the attack.",
+        "ko": "파키스탄은 인도 정보기관이 그 공격을 배후 조종했다고 비난했다."
+      },
+      {
+        "en": "She orchestrated the whole event.",
+        "ko": "그녀가 행사 전체를 총괄했다."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "word",
+    "term": "expel",
+    "meaning": "(동) 제명하다, 추방하다",
+    "note": "be expelled from a party/school(당에서 제명되다/학교에서 퇴학당하다), expel diplomats(외교관을 추방하다)처럼 씁니다. 명사는 expulsion입니다.",
+    "examples": [
+      {
+        "en": "The party expelled a former minister.",
+        "ko": "그 당은 전직 장관을 제명했다."
+      },
+      {
+        "en": "He was expelled from school for cheating.",
+        "ko": "그는 부정행위로 퇴학당했다."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "word",
+    "term": "commemorate",
+    "meaning": "(동) 기념하다, 추모하다",
+    "note": "희생자를 추모하거나 중요한 날을 기념할 때 씁니다. commemorate the anniversary/victims처럼 씁니다. celebrate와 달리 슬픈 일에도 씁니다. 명사는 commemoration입니다.",
+    "examples": [
+      {
+        "en": "Thousands gathered to commemorate the victims.",
+        "ko": "수천 명이 모여 희생자들을 추모했다."
+      },
+      {
+        "en": "A statue was built to commemorate the war.",
+        "ko": "그 전쟁을 기념하는 동상이 세워졌다."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "word",
+    "term": "bid",
+    "meaning": "(명/동) 시도; 입찰(하다); 출마",
+    "note": "뉴스에서는 '노력, 시도'라는 뜻으로 매우 흔합니다(in a bid to ~는 ~하기 위해). bid to unseat(축출하려는 시도), reelection bid(재선 도전), make a bid(입찰하다)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "The opposition leader faces a deadline in his bid to unseat the prime minister.",
+        "ko": "야당 대표는 총리를 끌어내리려는 시도에서 중대한 마감 시한을 앞두고 있다."
+      },
+      {
+        "en": "The city made a bid to host the Olympics.",
+        "ko": "그 도시는 올림픽 유치에 도전했다."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "word",
+    "term": "variant",
+    "meaning": "(명) 변이(종), 변형",
+    "note": "a new COVID variant(새 코로나 변이)처럼 씁니다. 제품의 다른 버전이라는 뜻도 있습니다(color variants). vary(달라지다)와 같은 계열의 단어입니다.",
+    "examples": [
+      {
+        "en": "Health officials are tracking a new COVID variant.",
+        "ko": "보건 당국이 새 코로나 변이를 추적하고 있다."
+      },
+      {
+        "en": "The phone comes in three color variants.",
+        "ko": "그 폰은 세 가지 색상으로 나온다."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "word",
+    "term": "leak",
+    "meaning": "(명/동) 유출(하다), 새다",
+    "note": "an exam paper leak(시험지 유출), leaked documents(유출 문서)처럼 씁니다. 물이나 가스가 샐 때도 씁니다. leak to the press(언론에 흘리다)도 자주 나옵니다.",
+    "examples": [
+      {
+        "en": "The exam paper leak forced a re-sit.",
+        "ko": "시험지 유출로 재시험을 치르게 됐다."
+      },
+      {
+        "en": "The roof is leaking again.",
+        "ko": "지붕이 또 새."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "word",
+    "term": "seizure",
+    "meaning": "(명) 압수; 장악; 발작",
+    "note": "seizure of illegal liquor(밀주 압수), seizure of power(권력 장악)처럼 씁니다. 의학에서는 seizure가 발작입니다. 동사 seize(압수하다, 장악하다)도 함께 알아두세요.",
+    "examples": [
+      {
+        "en": "The raid led to the seizure of illicit liquor.",
+        "ko": "단속으로 밀주가 압수됐다."
+      },
+      {
+        "en": "He had a seizure and was rushed to hospital.",
+        "ko": "그는 발작을 일으켜 병원으로 급히 옮겨졌다."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "phrase",
+    "term": "at large",
+    "meaning": "(범인·동물이) 잡히지 않은; 전반적인",
+    "note": "뉴스에서는 탈주범이나 탈출한 동물이 아직 잡히지 않았을 때 씁니다(remain at large). 명사 뒤에 붙으면 '~ 전반'이라는 뜻입니다(society at large는 사회 전반).",
+    "examples": [
+      {
+        "en": "A tiger that escaped remains at large.",
+        "ko": "탈출한 호랑이가 아직 잡히지 않았다."
+      },
+      {
+        "en": "This affects society at large.",
+        "ko": "이건 사회 전반에 영향을 준다."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "phrase",
+    "term": "it's been a while",
+    "meaning": "오랜만이야, 한참 됐다",
+    "note": "오랜만에 만나거나 연락할 때 씁니다. It's been a while since ~(~한 지 오래됐다)로도 씁니다. Long time no see보다 자연스럽고 흔합니다.",
+    "examples": [
+      {
+        "en": "Hey, it's been a while! How are you?",
+        "ko": "야, 오랜만이다! 잘 지냈어?"
+      },
+      {
+        "en": "It's been a while since I went to the gym.",
+        "ko": "헬스장 간 지 한참 됐어."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "phrase",
+    "term": "how come ~?",
+    "meaning": "어째서 ~야?, 왜 ~야?",
+    "note": "why보다 캐주얼하고 의아함이 담겨 있습니다. 주의할 점은 어순이 평서문이라는 것입니다(How come you're late? / Why are you late?).",
+    "examples": [
+      {
+        "en": "How come you didn't call me?",
+        "ko": "왜 나한테 전화 안 했어?"
+      },
+      {
+        "en": "How come it's so cold today?",
+        "ko": "오늘 왜 이렇게 추운 거야?"
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "phrase",
+    "term": "I'm afraid ~",
+    "meaning": "유감스럽지만 ~이다, 죄송하지만 ~",
+    "note": "나쁜 소식이나 거절을 부드럽게 전할 때 씁니다. 무서워한다는 뜻이 아닙니다. I'm afraid not.(아쉽지만 안 돼요), I'm afraid so.(유감이지만 그래요)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "I'm afraid we're fully booked tonight.",
+        "ko": "죄송하지만 오늘 밤은 예약이 다 찼습니다."
+      },
+      {
+        "en": "Is the store open? — I'm afraid not.",
+        "ko": "가게 열었어요? — 아쉽지만 안 열었어요."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "phrase",
+    "term": "until further notice",
+    "meaning": "추후 공지가 있을 때까지",
+    "note": "공지나 안내문에서 쓰는 업무와 뉴스 표현입니다. closed until further notice(추후 공지까지 휴업)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "The office is closed until further notice.",
+        "ko": "사무실은 추후 공지가 있을 때까지 휴무입니다."
+      },
+      {
+        "en": "Flights are suspended until further notice.",
+        "ko": "운항은 추후 공지가 있을 때까지 중단된다."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "phrase",
+    "term": "more than ever",
+    "meaning": "그 어느 때보다",
+    "note": "예전보다 훨씬 더 그렇다고 강조할 때 씁니다. now more than ever(지금이야말로)는 연설과 기사에서 단골로 나옵니다.",
+    "examples": [
+      {
+        "en": "We need each other now more than ever.",
+        "ko": "지금이야말로 우리는 서로가 필요하다."
+      },
+      {
+        "en": "Prices are higher than ever.",
+        "ko": "물가가 그 어느 때보다 높다."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "phrase",
+    "term": "so far so good",
+    "meaning": "지금까진 괜찮아, 아직까진 순조로워",
+    "note": "진행 상황을 물으면 가볍게 대답할 때 씁니다. 앞으로는 모른다는 뉘앙스가 살짝 있습니다. 앱의 so far(지금까지)와 연결해서 외우세요.",
+    "examples": [
+      {
+        "en": "How's the new job? — So far so good.",
+        "ko": "새 직장 어때? — 아직까진 괜찮아."
+      },
+      {
+        "en": "So far so good with the new app.",
+        "ko": "새 앱은 지금까진 문제없어."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "phrase",
+    "term": "the other day",
+    "meaning": "며칠 전에, 일전에",
+    "note": "정확한 날짜 없이 최근 며칠 전을 말할 때 씁니다. 대화에서 매우 흔합니다. other day(다른 날)와 헷갈리지 마세요. 반드시 the를 붙입니다.",
+    "examples": [
+      {
+        "en": "I saw your brother the other day.",
+        "ko": "며칠 전에 너희 형 봤어."
+      },
+      {
+        "en": "The other day, I tried a new coffee shop.",
+        "ko": "일전에 새로 생긴 카페에 가 봤어."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "phrase",
+    "term": "from now on",
+    "meaning": "지금부터, 앞으로는",
+    "note": "결심이나 규칙의 변화를 말할 때 씁니다. 비슷한 말로 going forward(업무에서 자주 씀), from this point on이 있습니다.",
+    "examples": [
+      {
+        "en": "From now on, I'll study English every morning.",
+        "ko": "지금부터 매일 아침 영어 공부할 거야."
+      },
+      {
+        "en": "From now on, all meetings will be online.",
+        "ko": "앞으로 모든 회의는 온라인으로 합니다."
+      }
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "type": "phrase",
+    "term": "at some point",
+    "meaning": "언젠가, 어느 시점에",
+    "note": "정확한 시간을 모르거나 정하지 않았을 때 씁니다. 과거와 미래 모두에 쓸 수 있습니다. sometime, eventually와 비슷합니다.",
+    "examples": [
+      {
+        "en": "We should talk about this at some point.",
+        "ko": "언젠가 이 얘기는 해야 할 것 같아."
+      },
+      {
+        "en": "At some point, I lost my wallet.",
+        "ko": "어느 순간 지갑을 잃어버렸어."
+      }
+    ],
+    "added": "2026-12-07"
   }
 ]
