@@ -17670,5 +17670,515 @@
       }
     ],
     "added": "2026-12-07"
+  },
+  {
+    "type": "idiom",
+    "term": "a slap on the wrist",
+    "meaning": "솜방망이 처벌, 가벼운 경고",
+    "note": "잘못에 비해 처벌이 너무 가벼울 때 비판조로 씁니다. 뉴스에 자주 나오며, get off with a slap on the wrist(가벼운 처벌로 끝나다)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "Critics say the fine was just a slap on the wrist.",
+        "ko": "비판자들은 그 벌금이 솜방망이 처벌에 불과하다고 말한다."
+      },
+      {
+        "en": "He got off with a slap on the wrist.",
+        "ko": "그는 가벼운 경고로 끝났다."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "idiom",
+    "term": "back to the grind",
+    "meaning": "다시 일상(업무)으로 복귀",
+    "note": "주말이나 휴가 뒤 다시 지루한 일이나 공부로 돌아갈 때 씁니다. 캐주얼한 표현이고, 월요일에 딱 맞는 표현입니다. grind는 고된 반복 업무를 말합니다.",
+    "examples": [
+      {
+        "en": "Weekend's over. Back to the grind.",
+        "ko": "주말 끝. 다시 일하러 가야지."
+      },
+      {
+        "en": "After the holidays, it's back to the grind.",
+        "ko": "연휴가 끝나면 다시 일상으로 복귀야."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "idiom",
+    "term": "down to earth",
+    "meaning": "소탈한, 현실적인",
+    "note": "유명하거나 성공했는데도 잘난 척하지 않고 소탈한 사람을 칭찬할 때 씁니다. 명사 앞에 오면 하이픈을 넣어 down-to-earth로 씁니다.",
+    "examples": [
+      {
+        "en": "She's famous, but she's really down to earth.",
+        "ko": "그녀는 유명한데도 정말 소탈해."
+      },
+      {
+        "en": "I like his down-to-earth advice.",
+        "ko": "나는 그의 현실적인 조언이 좋아."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "idiom",
+    "term": "go off the rails",
+    "meaning": "궤도를 벗어나다, 엉망이 되다",
+    "note": "기차가 탈선하는 데서 나왔습니다. 계획, 대화, 사람이 통제를 잃고 엇나갈 때 씁니다. 캐주얼한 표현입니다. 비슷한 말로 go sideways가 있습니다.",
+    "examples": [
+      {
+        "en": "The meeting went off the rails after an hour.",
+        "ko": "회의가 한 시간쯤 지나자 엉망이 됐다."
+      },
+      {
+        "en": "The project went off the rails when the budget ran out.",
+        "ko": "예산이 바닥나자 프로젝트가 궤도를 벗어났다."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "idiom",
+    "term": "hang by a thread",
+    "meaning": "풍전등화다, 위태롭다",
+    "note": "실 한 가닥에 매달려 있다는 뜻으로, 생명이나 협상, 직장 등이 아주 위태로울 때 씁니다. 뉴스에서 흔합니다.",
+    "examples": [
+      {
+        "en": "The ceasefire is hanging by a thread.",
+        "ko": "휴전이 풍전등화 상태다."
+      },
+      {
+        "en": "His job is hanging by a thread.",
+        "ko": "그의 자리가 위태롭다."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "idiom",
+    "term": "jump through hoops",
+    "meaning": "(번거로운) 절차를 줄줄이 거치다",
+    "note": "서커스 동물이 고리를 통과하는 데서 나왔습니다. 관공서나 회사의 귀찮은 절차를 이것저것 거쳐야 할 때 불평조로 씁니다.",
+    "examples": [
+      {
+        "en": "I had to jump through hoops to get a visa.",
+        "ko": "비자 받으려고 온갖 절차를 다 거쳐야 했어."
+      },
+      {
+        "en": "Customers shouldn't have to jump through hoops to get a refund.",
+        "ko": "고객이 환불받으려고 번거로운 절차를 거쳐야 해선 안 된다."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "idiom",
+    "term": "on a roll",
+    "meaning": "잘 풀리는 중인, 상승세를 탄",
+    "note": "연달아 성공할 때 씁니다. 캐주얼한 표현입니다. 비슷한 말로 on a winning streak, on fire가 있습니다.",
+    "examples": [
+      {
+        "en": "I've finished three tasks already. I'm on a roll!",
+        "ko": "벌써 일 세 개 끝냈어. 오늘 잘 풀린다!"
+      },
+      {
+        "en": "The team is on a roll with five straight wins.",
+        "ko": "그 팀은 5연승으로 상승세를 타고 있다."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "idiom",
+    "term": "rain on someone's parade",
+    "meaning": "남의 기쁨에 찬물을 끼얹다",
+    "note": "남이 신나 있을 때 나쁜 소식을 전하거나 흥을 깰 때 씁니다. 주로 I hate to rain on your parade, but ~(흥을 깨서 미안하지만 ~)로 씁니다.",
+    "examples": [
+      {
+        "en": "I hate to rain on your parade, but the concert is canceled.",
+        "ko": "흥을 깨서 미안한데 콘서트 취소됐대."
+      },
+      {
+        "en": "Don't let anyone rain on your parade.",
+        "ko": "누가 네 기쁨에 찬물 끼얹게 두지 마."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "idiom",
+    "term": "scratch the surface",
+    "meaning": "겉핥기만 하다, 빙산의 일각만 다루다",
+    "note": "주로 only/barely scratch the surface 형태로, 아직 깊이 다루지 못했을 때 씁니다. 업무와 뉴스 모두에서 흔합니다.",
+    "examples": [
+      {
+        "en": "We've only scratched the surface of what AI can do.",
+        "ko": "AI가 할 수 있는 것 중 우린 겨우 겉만 핥았을 뿐이다."
+      },
+      {
+        "en": "This report barely scratches the surface.",
+        "ko": "이 보고서는 겉핥기에 불과하다."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "idiom",
+    "term": "spread oneself too thin",
+    "meaning": "너무 많은 일을 벌여 힘이 분산되다",
+    "note": "여러 일을 동시에 맡아 어느 하나도 제대로 못 할 때 씁니다. 앱의 bite off more than one can chew와 비슷합니다.",
+    "examples": [
+      {
+        "en": "I'm spreading myself too thin with two jobs.",
+        "ko": "투잡 하느라 힘이 너무 분산되고 있어."
+      },
+      {
+        "en": "Don't spread yourself too thin this semester.",
+        "ko": "이번 학기엔 너무 많은 걸 벌이지 마."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "word",
+    "term": "displaced",
+    "meaning": "(형) (집을 잃고) 피란한, 쫓겨난",
+    "note": "displaced people/residents(피란민, 이재민), be displaced by war/floods처럼 씁니다. 명사는 displacement입니다. refugee는 국경을 넘은 난민이고, displaced는 주로 국내 피란민을 말합니다.",
+    "examples": [
+      {
+        "en": "Heavy rain worsened conditions for Gaza's displaced.",
+        "ko": "폭우로 가자지구 피란민들의 상황이 악화됐다."
+      },
+      {
+        "en": "Thousands were displaced by the floods.",
+        "ko": "홍수로 수천 명이 집을 잃었다."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "word",
+    "term": "redraw",
+    "meaning": "(동) (경계·지도를) 다시 긋다",
+    "note": "redraw maps/district lines(선거구를 다시 획정하다)처럼 씁니다. 미국 선거구 조정(redistricting) 뉴스에 단골로 나옵니다. 과거형은 redrew, 과거분사는 redrawn입니다.",
+    "examples": [
+      {
+        "en": "The governor asked lawmakers to redraw the state's legislative maps.",
+        "ko": "주지사는 의회에 주 의회 선거구를 다시 그리라고 요청했다."
+      },
+      {
+        "en": "The war redrew the borders of Europe.",
+        "ko": "그 전쟁으로 유럽의 국경이 다시 그어졌다."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "word",
+    "term": "shortage",
+    "meaning": "(명) 부족, 품귀",
+    "note": "a shortage of ~(~ 부족), labor/housing/chip shortage(인력/주택/반도체 부족)처럼 씁니다. 비슷한 말로 lack, scarcity가 있고, 반대는 surplus(과잉)입니다.",
+    "examples": [
+      {
+        "en": "The Pentagon stressed a shortage of munitions.",
+        "ko": "미 국방부는 탄약 부족을 강조했다."
+      },
+      {
+        "en": "There's a shortage of nurses in rural areas.",
+        "ko": "농촌 지역에는 간호사가 부족하다."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "word",
+    "term": "tap",
+    "meaning": "(동) (자금·자원을) 끌어다 쓰다, 활용하다; 가볍게 두드리다",
+    "note": "뉴스에서는 tap funds/a settlement(자금을 끌어다 쓰다), tap into a market(시장을 공략하다)처럼 씁니다. 사람을 '발탁하다'라는 뜻도 있습니다(tapped as CEO). 일상에서는 화면을 톡 누를 때 씁니다.",
+    "examples": [
+      {
+        "en": "The White House is tapping a $300 million settlement to fund projects.",
+        "ko": "백악관은 사업 자금으로 3억 달러 합의금을 끌어다 쓰고 있다."
+      },
+      {
+        "en": "Tap the button to start.",
+        "ko": "버튼을 눌러 시작하세요."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "word",
+    "term": "funding",
+    "meaning": "(명) 자금 (지원), 재원",
+    "note": "funding for ~(~을 위한 자금), cut funding(예산을 삭감하다), a funding battle/fight(예산 싸움)처럼 씁니다. 동사 fund는 '자금을 대다'입니다.",
+    "examples": [
+      {
+        "en": "Lawmakers are locked in a funding battle.",
+        "ko": "의원들이 예산 싸움을 벌이고 있다."
+      },
+      {
+        "en": "The school lost its federal funding.",
+        "ko": "그 학교는 연방 지원금을 잃었다."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "word",
+    "term": "tout",
+    "meaning": "(동) 자랑하다, 내세우다, 홍보하다",
+    "note": "정치인이 성과를 띄우거나 홍보할 때 헤드라인에 자주 나옵니다(tout an achievement/plan). 약간 과장해서 자랑한다는 뉘앙스가 있습니다. 앱의 promotional과 연결해서 외우세요.",
+    "examples": [
+      {
+        "en": "The president heads to Pennsylvania to tout his affordability push.",
+        "ko": "대통령이 물가 대책을 홍보하러 펜실베이니아로 간다."
+      },
+      {
+        "en": "The company touted its new phone as the fastest ever.",
+        "ko": "그 회사는 새 폰이 역대 가장 빠르다고 자랑했다."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "word",
+    "term": "affordability",
+    "meaning": "(명) (가격) 감당 가능성, 생활비 부담 완화",
+    "note": "미국 정치에서 '생활비 문제'를 말하는 핵심 단어입니다(the affordability crisis). 형용사는 affordable(감당할 만한 가격의)이고, housing affordability(주택 구매 여력)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "Affordability is the top issue for voters.",
+        "ko": "생활비 부담이 유권자들의 최대 관심사다."
+      },
+      {
+        "en": "Housing affordability has gotten worse.",
+        "ko": "주택 구매 여력이 더 나빠졌다."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "word",
+    "term": "tanker",
+    "meaning": "(명) 유조선, 탱커",
+    "note": "oil tanker(유조선), tanker truck(탱크로리)처럼 씁니다. 호르무즈 해협 같은 해운·에너지 뉴스에 단골로 나옵니다. 앱의 vessel(선박)과 함께 외우세요.",
+    "examples": [
+      {
+        "en": "Three oil tankers hit mines in the Strait of Hormuz.",
+        "ko": "유조선 세 척이 호르무즈 해협에서 기뢰에 부딪혔다."
+      },
+      {
+        "en": "Tanker traffic slowed after the attacks.",
+        "ko": "공격 이후 유조선 통행이 줄었다."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "word",
+    "term": "stress",
+    "meaning": "(동) 강조하다; (명) 스트레스, 압박",
+    "note": "뉴스에서는 '강조하다'라는 뜻으로 자주 씁니다(stress the need for ~). emphasize와 같은 뜻이고 더 짧습니다. 일상에서는 stressed out(스트레스 받은)으로 씁니다.",
+    "examples": [
+      {
+        "en": "The Pentagon stressed the need for more funding.",
+        "ko": "국방부는 추가 예산이 필요하다고 강조했다."
+      },
+      {
+        "en": "I'm so stressed out about exams.",
+        "ko": "시험 때문에 스트레스 엄청 받아."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "word",
+    "term": "worsen",
+    "meaning": "(동) 악화되다, 악화시키다",
+    "note": "make worse와 같은 뜻의 한 단어입니다. worsening conditions(악화하는 상황)처럼 씁니다. 반대는 improve입니다. 앱의 deteriorate보다 쉽고 일반적인 단어입니다.",
+    "examples": [
+      {
+        "en": "Torrential rain worsened conditions in the camps.",
+        "ko": "폭우로 난민촌 상황이 악화됐다."
+      },
+      {
+        "en": "His cough worsened overnight.",
+        "ko": "그의 기침이 밤새 심해졌다."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "phrase",
+    "term": "in a shift",
+    "meaning": "입장을 바꿔, 기존과 달리",
+    "note": "정부나 기업이 입장을 바꿨을 때 뉴스 문장 맨 앞에 쓰는 틀입니다. In a shift, ~ / In a reversal, ~(번복해서)처럼 씁니다. shift는 '변화, 이동'이라는 뜻입니다.",
+    "examples": [
+      {
+        "en": "In a shift, the Pentagon is stressing a munitions shortage.",
+        "ko": "기존과 달리 국방부가 탄약 부족을 강조하고 있다."
+      },
+      {
+        "en": "In a major shift, the company will allow remote work.",
+        "ko": "크게 방향을 틀어 그 회사는 재택근무를 허용하기로 했다."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "phrase",
+    "term": "shut down",
+    "meaning": "(시스템·가게가) 중단되다, 폐쇄하다; (기기를) 끄다",
+    "note": "시스템이나 서비스가 멈출 때(The site shut down), 정부 셧다운(government shutdown), 컴퓨터 종료에 씁니다. 사람을 주어로 쓰면 '말을 딱 끊다'라는 뜻도 있습니다.",
+    "examples": [
+      {
+        "en": "A State Department payment tool shut down after a hack.",
+        "ko": "해킹 이후 국무부 결제 시스템이 중단됐다."
+      },
+      {
+        "en": "Don't forget to shut down your computer.",
+        "ko": "컴퓨터 끄는 거 잊지 마."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "phrase",
+    "term": "not only A but also B",
+    "meaning": "A뿐만 아니라 B도",
+    "note": "A와 B에 같은 품사나 형태를 맞춰 씁니다. 회화에서는 also를 빼기도 합니다. B as well as A와 같은 뜻입니다(as well as는 앱에 저장됨).",
+    "examples": [
+      {
+        "en": "She speaks not only English but also Japanese.",
+        "ko": "그녀는 영어뿐 아니라 일본어도 한다."
+      },
+      {
+        "en": "The storm damaged not only homes but also roads.",
+        "ko": "폭풍은 집뿐 아니라 도로도 파손했다."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "phrase",
+    "term": "a couple of",
+    "meaning": "두어 개의, 몇 개의",
+    "note": "정확히 2개, 또는 2~3개쯤을 막연히 말할 때 씁니다. 회화에서 매우 흔하고, 발음은 '어 커플러'처럼 들립니다. 뒤에 복수 명사가 옵니다. a few(몇 개)와 비슷합니다.",
+    "examples": [
+      {
+        "en": "I'll be there in a couple of minutes.",
+        "ko": "몇 분 안에 갈게."
+      },
+      {
+        "en": "Can I ask you a couple of questions?",
+        "ko": "질문 몇 개 해도 될까요?"
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "phrase",
+    "term": "these days",
+    "meaning": "요즘",
+    "note": "현재의 경향을 말할 때 씁니다. 현재형이나 현재진행형과 함께 씁니다. in those days(그 당시엔), nowadays(요즘, 약간 격식)와 구별하세요.",
+    "examples": [
+      {
+        "en": "Everyone is busy these days.",
+        "ko": "요즘 다들 바빠."
+      },
+      {
+        "en": "What are you up to these days?",
+        "ko": "요즘 뭐 하고 지내?"
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "phrase",
+    "term": "make it",
+    "meaning": "(시간 맞춰) 도착하다, 참석하다; 성공하다",
+    "note": "① 제시간에 가다, 참석하다: Can you make it to the party?(파티 올 수 있어?) ② 성공하다: She made it as an actress.(그녀는 배우로 성공했다) ③ 살아남다: He didn't make it.(그는 살지 못했다)",
+    "examples": [
+      {
+        "en": "Sorry, I can't make it tonight.",
+        "ko": "미안, 오늘 밤엔 못 가."
+      },
+      {
+        "en": "We made it to the airport just in time.",
+        "ko": "우리는 공항에 겨우 시간 맞춰 도착했다."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "phrase",
+    "term": "on second thought",
+    "meaning": "다시 생각해 보니",
+    "note": "방금 한 말이나 결정을 바꿀 때 씁니다. 대화에서 아주 자연스럽습니다. 영국식은 on second thoughts입니다.",
+    "examples": [
+      {
+        "en": "I'll have coffee. On second thought, make it tea.",
+        "ko": "커피 주세요. 아, 다시 생각해 보니 차로 할게요."
+      },
+      {
+        "en": "On second thought, let's stay home.",
+        "ko": "다시 생각해 보니 그냥 집에 있자."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "phrase",
+    "term": "if I were you",
+    "meaning": "내가 너라면",
+    "note": "조언할 때 쓰는 대표 틀입니다. 가정법이라 was 대신 were를 씁니다(회화에서는 was도 씁니다). 뒤에 I'd(I would) + 동사가 옵니다. 같은 뜻으로 If I were in your shoes가 있습니다.",
+    "examples": [
+      {
+        "en": "If I were you, I'd take the job.",
+        "ko": "내가 너라면 그 일 맡겠어."
+      },
+      {
+        "en": "I wouldn't worry about it if I were you.",
+        "ko": "내가 너라면 그거 걱정 안 할 거야."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "phrase",
+    "term": "for the most part",
+    "meaning": "대부분은, 대체로",
+    "note": "전체적으로는 그렇지만 예외가 있다는 뉘앙스입니다. 앱의 by and large, in general과 비슷합니다. 문장 앞이나 중간에 씁니다.",
+    "examples": [
+      {
+        "en": "For the most part, the trip went well.",
+        "ko": "대체로 여행은 잘 됐어."
+      },
+      {
+        "en": "The reviews were positive for the most part.",
+        "ko": "리뷰는 대부분 긍정적이었다."
+      }
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "type": "phrase",
+    "term": "at the moment",
+    "meaning": "지금(은), 현재",
+    "note": "right now보다 살짝 정중해서 업무 전화나 메일에 많이 씁니다(He's not available at the moment). for the moment(당분간)과 구별하세요.",
+    "examples": [
+      {
+        "en": "I'm busy at the moment. Can I call you back?",
+        "ko": "지금 좀 바빠서요. 다시 전화드려도 될까요?"
+      },
+      {
+        "en": "The item is out of stock at the moment.",
+        "ko": "그 제품은 현재 품절입니다."
+      }
+    ],
+    "added": "2026-12-08"
   }
 ]
