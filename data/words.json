@@ -18180,5 +18180,515 @@
       }
     ],
     "added": "2026-12-08"
+  },
+  {
+    "type": "idiom",
+    "term": "a dark horse",
+    "meaning": "다크호스, 예상 밖의 유력 후보",
+    "note": "잘 알려지지 않았는데 뜻밖에 선전하는 사람이나 팀을 말합니다. 선거와 스포츠 뉴스에서 흔합니다. 비슷한 말로 underdog(약자)이 있지만, dark horse는 '정체를 모르는 복병'이라는 느낌이 강합니다.",
+    "examples": [
+      {
+        "en": "She's a dark horse in the Senate race.",
+        "ko": "그녀는 상원 선거의 다크호스다."
+      },
+      {
+        "en": "Nobody expected that team to win. They were the dark horse.",
+        "ko": "아무도 그 팀이 이길 줄 몰랐어. 진짜 다크호스였지."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "idiom",
+    "term": "a wild goose chase",
+    "meaning": "헛수고, 부질없는 추적",
+    "note": "찾을 수 없는 것을 쫓느라 시간을 낭비할 때 씁니다. send someone on a wild goose chase(헛걸음하게 만들다)처럼 씁니다. 캐주얼한 표현입니다.",
+    "examples": [
+      {
+        "en": "Looking for that store was a wild goose chase.",
+        "ko": "그 가게 찾는 건 완전 헛수고였어."
+      },
+      {
+        "en": "The fake tip sent police on a wild goose chase.",
+        "ko": "허위 제보로 경찰이 헛걸음을 했다."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "idiom",
+    "term": "actions speak louder than words",
+    "meaning": "말보다 행동이 중요하다",
+    "note": "속담입니다. 말만 하지 말고 행동으로 보여 달라고 할 때 씁니다. 앱의 put your money where your mouth is와 비슷합니다.",
+    "examples": [
+      {
+        "en": "He keeps promising to change, but actions speak louder than words.",
+        "ko": "그는 계속 바뀌겠다고 약속하지만, 말보다 행동이 중요하지."
+      },
+      {
+        "en": "Actions speak louder than words, so show me.",
+        "ko": "말보다 행동이야. 보여 줘."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "idiom",
+    "term": "all ears",
+    "meaning": "귀를 쫑긋 세우고 듣는",
+    "note": "상대 말을 열심히 듣겠다는 뜻입니다. 주로 I'm all ears.(얼마든지 말해 봐, 듣고 있어)로 씁니다. 캐주얼한 표현입니다.",
+    "examples": [
+      {
+        "en": "You have a better idea? I'm all ears.",
+        "ko": "더 좋은 생각 있어? 얼마든지 말해 봐."
+      },
+      {
+        "en": "The kids were all ears when he told the story.",
+        "ko": "그가 이야기를 하자 아이들은 귀를 쫑긋 세웠다."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "idiom",
+    "term": "at the drop of a hat",
+    "meaning": "당장, 주저 없이",
+    "note": "부탁하면 바로, 망설임 없이 한다는 뜻입니다. 칭찬일 수도 있고, '툭하면 ~한다'는 비판일 수도 있습니다. 캐주얼한 표현입니다.",
+    "examples": [
+      {
+        "en": "He'd help you at the drop of a hat.",
+        "ko": "그는 부탁하면 당장 도와줄 거야."
+      },
+      {
+        "en": "She cancels plans at the drop of a hat.",
+        "ko": "그녀는 툭하면 약속을 취소해."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "idiom",
+    "term": "beat a dead horse",
+    "meaning": "이미 끝난 얘기를 계속하다, 헛수고하다",
+    "note": "이미 결론 났거나 소용없는 이야기를 반복할 때 씁니다. I don't want to beat a dead horse, but ~(같은 얘기 또 해서 미안한데 ~)처럼 씁니다. 캐주얼한 표현입니다.",
+    "examples": [
+      {
+        "en": "I don't want to beat a dead horse, but we need to fix this.",
+        "ko": "같은 얘기 또 해서 미안한데, 이거 고쳐야 해."
+      },
+      {
+        "en": "Stop beating a dead horse. The decision is made.",
+        "ko": "이미 끝난 얘기 그만해. 결정 났어."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "idiom",
+    "term": "get off on the wrong foot",
+    "meaning": "첫 단추를 잘못 끼우다, 시작부터 삐걱하다",
+    "note": "첫 만남이나 관계의 시작이 좋지 않았을 때 씁니다. 반대는 get off on the right foot입니다. 사과할 때 I think we got off on the wrong foot.(우리 시작이 좀 안 좋았던 것 같아요)으로 자주 씁니다.",
+    "examples": [
+      {
+        "en": "I think we got off on the wrong foot. Let's start over.",
+        "ko": "우리 시작이 좀 안 좋았던 것 같아요. 다시 시작해요."
+      },
+      {
+        "en": "The new manager got off on the wrong foot with the team.",
+        "ko": "새 매니저는 팀과 시작부터 삐걱거렸다."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "idiom",
+    "term": "save face",
+    "meaning": "체면을 지키다, 체면치레하다",
+    "note": "망신을 피하고 체면을 유지하려 할 때 씁니다. 정치·외교 뉴스에서 흔합니다(a face-saving deal은 체면을 살려 주는 합의). 반대는 lose face(체면을 잃다)입니다.",
+    "examples": [
+      {
+        "en": "The deal let both sides save face.",
+        "ko": "그 합의로 양측 모두 체면을 지켰다."
+      },
+      {
+        "en": "He resigned to save face.",
+        "ko": "그는 체면을 지키려고 사임했다."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "idiom",
+    "term": "on the tip of my tongue",
+    "meaning": "혀끝에서 맴도는, 생각날 듯 말 듯한",
+    "note": "이름이나 단어가 기억날 듯 말 듯할 때 씁니다. 일상 대화에서 아주 흔합니다.",
+    "examples": [
+      {
+        "en": "His name is on the tip of my tongue.",
+        "ko": "그 사람 이름이 혀끝에서 맴돌아."
+      },
+      {
+        "en": "The word was on the tip of my tongue, but I couldn't say it.",
+        "ko": "그 단어가 생각날 듯 말 듯했는데 말이 안 나왔어."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "idiom",
+    "term": "read between the lines",
+    "meaning": "행간을 읽다, 숨은 뜻을 알아차리다",
+    "note": "겉으로 드러나지 않은 진짜 의도를 파악할 때 씁니다. 뉴스 분석이나 이메일 해석에서 흔합니다.",
+    "examples": [
+      {
+        "en": "If you read between the lines, he's not happy with the deal.",
+        "ko": "행간을 읽어 보면 그는 그 합의에 불만이다."
+      },
+      {
+        "en": "Read between the lines. She wants you to apologize.",
+        "ko": "숨은 뜻을 봐. 그녀는 네가 사과하길 원해."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "word",
+    "term": "shutdown",
+    "meaning": "(명) (정부) 셧다운, 업무 정지; 폐쇄",
+    "note": "미국에서 예산안이 통과되지 않아 연방정부 업무가 일부 멈추는 것을 government shutdown이라고 합니다. avert a shutdown(셧다운을 피하다)처럼 씁니다. 동사구는 shut down입니다(앱에 저장됨).",
+    "examples": [
+      {
+        "en": "A government shutdown is set for Friday unless Congress acts.",
+        "ko": "의회가 조치하지 않으면 금요일에 정부 셧다운이 시작된다."
+      },
+      {
+        "en": "The shutdown left thousands of workers unpaid.",
+        "ko": "셧다운으로 수천 명의 직원이 급여를 받지 못했다."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "word",
+    "term": "stopgap",
+    "meaning": "(형/명) 임시방편(의), 미봉책",
+    "note": "a stopgap funding bill(임시 예산안), a stopgap measure(임시 조치)처럼 씁니다. 근본 해결이 아니라 일단 구멍만 막는다는 뜻입니다. 비슷한 말로 temporary fix, band-aid solution이 있습니다.",
+    "examples": [
+      {
+        "en": "Congress must pass a stopgap funding bill by Friday.",
+        "ko": "의회는 금요일까지 임시 예산안을 통과시켜야 한다."
+      },
+      {
+        "en": "This is only a stopgap solution.",
+        "ko": "이건 임시방편일 뿐이야."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "word",
+    "term": "merger",
+    "meaning": "(명) (기업) 합병",
+    "note": "merger and acquisition(M&A, 인수합병)처럼 씁니다. 동사는 merge(합병하다, 합치다)입니다. call off a merger(합병을 취소하다), a proposed merger(합병 추진안)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "The Tesla-SpaceX merger has been called off.",
+        "ko": "테슬라와 스페이스X의 합병이 무산됐다."
+      },
+      {
+        "en": "The two banks announced a merger.",
+        "ko": "두 은행이 합병을 발표했다."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "word",
+    "term": "militant",
+    "meaning": "(명/형) 무장 세력, 전투원; 과격한",
+    "note": "뉴스에서는 무장 단체 구성원을 말합니다(militants were killed). 형용사로는 '과격한, 투쟁적인'이라는 뜻입니다(militant activists). military(군의)와 철자가 비슷하니 헷갈리지 마세요.",
+    "examples": [
+      {
+        "en": "Pakistan said its airstrikes killed more than three dozen militants.",
+        "ko": "파키스탄은 공습으로 무장 세력 36명 이상을 사살했다고 밝혔다."
+      },
+      {
+        "en": "The group took a militant stance on the issue.",
+        "ko": "그 단체는 그 문제에 과격한 입장을 취했다."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "word",
+    "term": "grapple",
+    "meaning": "(동) (문제와) 씨름하다, 고심하다",
+    "note": "주로 grapple with ~(~와 씨름하다)로 씁니다. 법원, 정부, 기업이 어려운 문제를 다룰 때 뉴스에서 흔합니다. 비슷한 말로 wrestle with, struggle with가 있습니다.",
+    "examples": [
+      {
+        "en": "The Supreme Court is grappling with Arizona's voting laws.",
+        "ko": "대법원이 애리조나 투표법을 놓고 고심하고 있다."
+      },
+      {
+        "en": "Many cities are grappling with high rents.",
+        "ko": "많은 도시가 높은 월세 문제와 씨름하고 있다."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "word",
+    "term": "implication",
+    "meaning": "(명) 영향, 파장; 함축, 암시",
+    "note": "have implications for ~(~에 영향을 미치다)로 자주 씁니다. '함축된 의미'라는 뜻도 있습니다(by implication은 암시적으로). 동사 imply(암시하다)의 명사형입니다.",
+    "examples": [
+      {
+        "en": "The case has major implications for the 2028 election.",
+        "ko": "그 사건은 2028년 선거에 큰 파장을 미친다."
+      },
+      {
+        "en": "Do you understand the implications of this decision?",
+        "ko": "이 결정이 어떤 영향을 미칠지 알아?"
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "word",
+    "term": "avert",
+    "meaning": "(동) (위기를) 피하다, 막다",
+    "note": "avert a shutdown/crisis/war(셧다운/위기/전쟁을 막다)처럼 씁니다. avoid보다 격식 있고, '나쁜 일이 일어나기 전에 막는다'는 느낌입니다. avert one's eyes(시선을 돌리다)라는 뜻도 있습니다.",
+    "examples": [
+      {
+        "en": "Lawmakers are racing to avert a government shutdown.",
+        "ko": "의원들이 정부 셧다운을 막으려고 서두르고 있다."
+      },
+      {
+        "en": "Quick action averted a disaster.",
+        "ko": "신속한 대응으로 참사를 막았다."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "word",
+    "term": "lapse",
+    "meaning": "(동/명) (기한이) 만료되다, 끊기다; 실수, 착오",
+    "note": "뉴스에서는 funding lapses(예산이 끊기다), let a law lapse(법안이 만료되게 두다)처럼 씁니다. 일상에서는 a lapse in judgment(판단 착오), memory lapse(깜빡함)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "Funding will lapse at midnight on Friday.",
+        "ko": "예산은 금요일 자정에 끊긴다."
+      },
+      {
+        "en": "It was a brief lapse in judgment.",
+        "ko": "잠깐의 판단 착오였다."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "word",
+    "term": "showdown",
+    "meaning": "(명) (최후의) 대결, 정면충돌",
+    "note": "갈등이 결판나는 순간을 말합니다. a budget showdown(예산 대결), a showdown with ~처럼 씁니다. 서부극의 결투 장면에서 나온 말입니다. 비슷한 말로 face-off, clash가 있습니다.",
+    "examples": [
+      {
+        "en": "Congress is heading for a budget showdown.",
+        "ko": "의회가 예산을 둘러싼 정면 대결로 치닫고 있다."
+      },
+      {
+        "en": "The final is a showdown between the top two teams.",
+        "ko": "결승은 상위 두 팀의 맞대결이다."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "word",
+    "term": "contender",
+    "meaning": "(명) (유력) 경쟁자, 후보",
+    "note": "선거나 시합에서 우승 가능성이 있는 후보를 말합니다. a top/leading contender(가장 유력한 후보)처럼 씁니다. 동사 contend(경쟁하다)와 같은 계열입니다. front-runner(선두 주자)와 비슷합니다.",
+    "examples": [
+      {
+        "en": "She is now a top contender for the Senate seat.",
+        "ko": "그녀는 이제 그 상원 의석의 유력 후보다."
+      },
+      {
+        "en": "The team is a serious contender for the title.",
+        "ko": "그 팀은 우승의 강력한 후보다."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "phrase",
+    "term": "call off",
+    "meaning": "취소하다, 중단하다",
+    "note": "예정된 행사, 협상, 거래를 취소할 때 씁니다. cancel보다 구어적이고, 뉴스 헤드라인에도 흔합니다. 형태는 call off a deal/strike/wedding이나 call it off입니다.",
+    "examples": [
+      {
+        "en": "The merger was called off.",
+        "ko": "합병이 취소됐다."
+      },
+      {
+        "en": "They called off the wedding at the last minute.",
+        "ko": "그들은 막판에 결혼식을 취소했다."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "phrase",
+    "term": "blow up",
+    "meaning": "폭파하다, 터지다; 화를 내다; (SNS에서) 확 뜨다",
+    "note": "① 폭파하다: blew up a boat(보트를 폭파했다) ② 화를 폭발하다: He blew up at me.(그가 나한테 버럭했다) ③ 갑자기 유명해지다: The video blew up online.(그 영상이 온라인에서 터졌다)",
+    "examples": [
+      {
+        "en": "The military blew up another boat in the Caribbean.",
+        "ko": "미군이 카리브해에서 또 다른 보트를 폭파했다."
+      },
+      {
+        "en": "My phone blew up with messages after the news.",
+        "ko": "그 소식 뒤로 내 폰에 메시지가 폭주했어."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "phrase",
+    "term": "run for",
+    "meaning": "~에 출마하다",
+    "note": "run for office/president/Senate처럼 씁니다. 영국식은 stand for입니다. run against ~(~와 맞붙다), run for reelection(재선에 나서다)도 함께 외우세요.",
+    "examples": [
+      {
+        "en": "She announced she will run for the Senate.",
+        "ko": "그녀는 상원의원에 출마하겠다고 발표했다."
+      },
+      {
+        "en": "He's running for mayor next year.",
+        "ko": "그는 내년 시장 선거에 나간다."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "phrase",
+    "term": "reach a deal",
+    "meaning": "합의에 이르다, 타결하다",
+    "note": "협상 뉴스에서 아주 흔합니다. be close to a deal(합의에 근접하다), strike a deal(합의하다)과 같은 계열입니다.",
+    "examples": [
+      {
+        "en": "Democrats say they're close to reaching a deal with the White House.",
+        "ko": "민주당은 백악관과의 합의에 근접했다고 말한다."
+      },
+      {
+        "en": "The two sides reached a deal after weeks of talks.",
+        "ko": "양측은 수주간 협상 끝에 합의에 이르렀다."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "phrase",
+    "term": "in an effort to",
+    "meaning": "~하기 위해, ~하려는 노력의 일환으로",
+    "note": "목적을 말하는 뉴스·업무용 문장 틀입니다. in a bid to, 앱의 in order to와 비슷하지만 '노력'이라는 뉘앙스가 있습니다.",
+    "examples": [
+      {
+        "en": "The company cut prices in an effort to win back customers.",
+        "ko": "그 회사는 고객을 되찾으려고 가격을 내렸다."
+      },
+      {
+        "en": "In an effort to save money, I started cooking at home.",
+        "ko": "돈을 아끼려고 집에서 요리를 시작했어."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "phrase",
+    "term": "at risk of",
+    "meaning": "~할 위험에 처한",
+    "note": "뒤에 명사나 ~ing가 옵니다. at risk of losing ~(~을 잃을 위험에 처한)처럼 씁니다. be at risk(위험에 처하다)처럼 단독으로도 씁니다. 비슷한 말로 in danger of가 있습니다.",
+    "examples": [
+      {
+        "en": "Thousands of workers are at risk of losing their pay.",
+        "ko": "수천 명의 근로자가 급여를 못 받을 위험에 처해 있다."
+      },
+      {
+        "en": "Children are most at risk.",
+        "ko": "아이들이 가장 위험하다."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "phrase",
+    "term": "once and for all",
+    "meaning": "완전히, 이번에 아주 끝장을 보게",
+    "note": "문제를 영원히 확실하게 해결하겠다고 할 때 씁니다. Let's settle this once and for all.(이번에 확실히 끝내자)처럼 씁니다. 다짐하는 말투입니다.",
+    "examples": [
+      {
+        "en": "Let's settle this once and for all.",
+        "ko": "이번에 확실히 끝내자."
+      },
+      {
+        "en": "The new law aims to end the problem once and for all.",
+        "ko": "새 법은 그 문제를 완전히 뿌리 뽑는 게 목표다."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "phrase",
+    "term": "prior to",
+    "meaning": "~ 이전에",
+    "note": "before의 격식 있는 표현으로, 업무 메일, 공지, 뉴스에서 씁니다. 뒤에는 명사나 ~ing가 옵니다(prior to leaving). 형용사 prior는 '이전의'(prior experience)입니다.",
+    "examples": [
+      {
+        "en": "Please arrive 15 minutes prior to the meeting.",
+        "ko": "회의 15분 전에 도착해 주세요."
+      },
+      {
+        "en": "Prior to joining the company, she worked in Seoul.",
+        "ko": "입사 전에 그녀는 서울에서 일했다."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "phrase",
+    "term": "to be fair",
+    "meaning": "공정하게 말하자면, 솔직히 (상대 입장도) 인정하자면",
+    "note": "비판하다가 상대 사정도 인정해 줄 때 씁니다. 대화에서 매우 흔합니다. 비슷한 말로 in fairness, to be honest(앱에 저장됨)가 있습니다.",
+    "examples": [
+      {
+        "en": "The food was slow, but to be fair, it was really busy.",
+        "ko": "음식이 늦게 나왔는데, 공정하게 말하면 정말 바빴어."
+      },
+      {
+        "en": "To be fair, he did apologize.",
+        "ko": "그래도 그 사람이 사과는 했잖아."
+      }
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "type": "phrase",
+    "term": "as expected",
+    "meaning": "예상대로",
+    "note": "결과가 예상과 같을 때 문장 앞이나 뒤에 씁니다. 반대는 contrary to expectations(예상과 달리)이고, than expected(예상보다)도 자주 씁니다(better than expected).",
+    "examples": [
+      {
+        "en": "As expected, the bill passed the House.",
+        "ko": "예상대로 그 법안은 하원을 통과했다."
+      },
+      {
+        "en": "Sales were better than expected.",
+        "ko": "매출이 예상보다 좋았다."
+      }
+    ],
+    "added": "2026-12-09"
   }
 ]
