@@ -18690,5 +18690,515 @@
       }
     ],
     "added": "2026-12-09"
+  },
+  {
+    "type": "idiom",
+    "term": "start from scratch",
+    "meaning": "처음부터 다시 시작하다, 맨땅에서 시작하다",
+    "note": "아무것도 없는 상태에서 새로 만들거나, 다 엎고 처음부터 다시 할 때 씁니다. 중립적인 표현입니다. 요리에서 from scratch는 '재료부터 직접'이라는 뜻입니다(I made this cake from scratch).",
+    "examples": [
+      {
+        "en": "The file got deleted, so I had to start from scratch.",
+        "ko": "파일이 지워져서 처음부터 다시 해야 했어."
+      },
+      {
+        "en": "She built the company from scratch.",
+        "ko": "그녀는 맨손으로 회사를 일궜다."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "idiom",
+    "term": "sit on the fence",
+    "meaning": "중립을 지키다, 눈치를 보다",
+    "note": "어느 편도 들지 않고 결정을 미룰 때 씁니다. 우유부단하다는 약간 부정적인 뉘앙스가 있습니다. 정치 뉴스에서 흔합니다. 앱의 on the fence(망설이는)와 같은 계열입니다.",
+    "examples": [
+      {
+        "en": "You can't sit on the fence forever. Pick a side.",
+        "ko": "언제까지 눈치만 볼 수는 없어. 편을 골라."
+      },
+      {
+        "en": "Many senators are still sitting on the fence.",
+        "ko": "많은 상원의원이 아직 입장을 정하지 않고 있다."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "idiom",
+    "term": "hit below the belt",
+    "meaning": "비열한 짓을 하다, 반칙하다",
+    "note": "권투에서 벨트 아래를 치는 반칙에서 나왔습니다. 상대의 약점이나 사적인 부분을 건드리는 비겁한 공격을 말합니다. That was a low blow.와 비슷합니다.",
+    "examples": [
+      {
+        "en": "Bringing up his divorce was hitting below the belt.",
+        "ko": "그의 이혼 얘기를 꺼낸 건 너무 비열했어."
+      },
+      {
+        "en": "The ad hit below the belt.",
+        "ko": "그 광고는 비열한 공격이었다."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "idiom",
+    "term": "easier said than done",
+    "meaning": "말이야 쉽지",
+    "note": "말로는 쉽지만 실제로 하기는 어렵다는 뜻입니다. 대화에서 아주 흔합니다. 비슷한 말로 That's easy for you to say.(너야 쉽게 말하지)가 있습니다.",
+    "examples": [
+      {
+        "en": "Just stop worrying? That's easier said than done.",
+        "ko": "걱정하지 말라고? 말이야 쉽지."
+      },
+      {
+        "en": "Saving money is easier said than done.",
+        "ko": "돈 모으는 게 말처럼 쉽지 않아."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "idiom",
+    "term": "great minds think alike",
+    "meaning": "역시 통했네!",
+    "note": "상대와 같은 생각을 했을 때 농담처럼 씁니다. 캐주얼한 표현입니다. 비슷하게 We're on the same wavelength.라고도 합니다.",
+    "examples": [
+      {
+        "en": "You ordered the same thing? Great minds think alike!",
+        "ko": "너도 같은 거 시켰어? 역시 통했네!"
+      },
+      {
+        "en": "I was just about to say that. Great minds think alike.",
+        "ko": "나도 막 그 말 하려던 참이었어. 통했다."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "idiom",
+    "term": "it takes two to tango",
+    "meaning": "손뼉도 마주쳐야 소리가 난다",
+    "note": "문제나 싸움에는 양쪽 모두 책임이 있다는 뜻입니다. 한쪽만 탓할 때 반박하며 씁니다.",
+    "examples": [
+      {
+        "en": "Don't blame only him. It takes two to tango.",
+        "ko": "걔만 탓하지 마. 손뼉도 마주쳐야 소리가 나는 거야."
+      },
+      {
+        "en": "A deal needs both sides. It takes two to tango.",
+        "ko": "합의는 양쪽이 다 필요해. 혼자선 안 돼."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "idiom",
+    "term": "the grass is always greener on the other side",
+    "meaning": "남의 떡이 더 커 보인다",
+    "note": "다른 사람의 상황이 늘 더 좋아 보인다는 뜻입니다. 줄여서 The grass is always greener.라고만 해도 통합니다.",
+    "examples": [
+      {
+        "en": "You want his job? The grass is always greener on the other side.",
+        "ko": "걔 직업이 부러워? 남의 떡이 커 보이는 거야."
+      },
+      {
+        "en": "I moved cities, but the grass isn't always greener.",
+        "ko": "도시를 옮겼는데 꼭 더 낫진 않더라."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "idiom",
+    "term": "better late than never",
+    "meaning": "늦더라도 안 하는 것보단 낫다",
+    "note": "늦게라도 했다는 걸 긍정적으로 말할 때 씁니다. 지각한 사람에게 가볍게 쓰거나 스스로를 위로할 때 씁니다.",
+    "examples": [
+      {
+        "en": "I finally started learning English at 40. Better late than never!",
+        "ko": "마흔에 드디어 영어 공부 시작했어. 늦어도 안 하는 것보단 낫지!"
+      },
+      {
+        "en": "You're here! Better late than never.",
+        "ko": "왔구나! 늦어도 오는 게 어디야."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "idiom",
+    "term": "through thick and thin",
+    "meaning": "좋을 때나 힘들 때나",
+    "note": "어떤 어려움에도 변함없이 함께한다는 뜻입니다. 우정이나 사랑을 말할 때 씁니다. stick together through thick and thin(어떤 상황에서도 함께하다)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "She stood by me through thick and thin.",
+        "ko": "그녀는 좋을 때나 힘들 때나 내 곁을 지켜 줬다."
+      },
+      {
+        "en": "Real friends stay through thick and thin.",
+        "ko": "진짜 친구는 어떤 상황에서도 곁에 있다."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "idiom",
+    "term": "get a second wind",
+    "meaning": "다시 기운을 차리다, 힘이 다시 나다",
+    "note": "지쳤다가 다시 힘이 날 때 씁니다. 운동이나 밤샘 작업에서 흔합니다. 캐주얼한 표현입니다.",
+    "examples": [
+      {
+        "en": "I was tired, but I got a second wind after coffee.",
+        "ko": "지쳤는데 커피 마시고 다시 힘이 났어."
+      },
+      {
+        "en": "The runner got a second wind near the finish line.",
+        "ko": "그 선수는 결승선 근처에서 다시 힘을 냈다."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "word",
+    "term": "far-right",
+    "meaning": "(형/명) 극우(의)",
+    "note": "far-right party(극우 정당)처럼 씁니다. 반대는 far-left(극좌)입니다. right-wing(우익)보다 더 극단적이라는 뜻입니다. 명사로 the far right(극우 세력)라고도 합니다.",
+    "examples": [
+      {
+        "en": "A far-right party is set to run a German state government.",
+        "ko": "극우 정당이 독일의 한 주 정부를 이끌게 될 전망이다."
+      },
+      {
+        "en": "The far right gained ground in the election.",
+        "ko": "극우 세력이 선거에서 세를 넓혔다."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "word",
+    "term": "turning point",
+    "meaning": "(명) 전환점",
+    "note": "역사나 인생의 흐름이 바뀌는 결정적 순간입니다. mark a turning point(전환점이 되다)처럼 씁니다. 비슷한 말로 watershed moment(분수령)가 있습니다.",
+    "examples": [
+      {
+        "en": "The chancellor called the result a turning point.",
+        "ko": "총리는 그 결과를 전환점이라고 불렀다."
+      },
+      {
+        "en": "Moving to Seoul was a turning point in my life.",
+        "ko": "서울로 이사한 게 내 인생의 전환점이었다."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "word",
+    "term": "skyscraper",
+    "meaning": "(명) 초고층 빌딩",
+    "note": "하늘(sky)을 긁는(scrape) 건물이라는 뜻입니다. high-rise(고층 건물)와 비슷하지만 더 높은 빌딩을 가리킵니다.",
+    "examples": [
+      {
+        "en": "A drone struck a major skyscraper in Riyadh.",
+        "ko": "드론이 리야드의 대형 고층 빌딩을 타격했다."
+      },
+      {
+        "en": "New York is famous for its skyscrapers.",
+        "ko": "뉴욕은 고층 빌딩들로 유명하다."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "word",
+    "term": "devastating",
+    "meaning": "(형) 파괴적인, 엄청난 피해를 주는; 충격적인",
+    "note": "devastating response/storm/loss(가공할 대응/파괴적인 폭풍/뼈아픈 손실)처럼 씁니다. 일상에서는 감정적으로 큰 충격을 받았을 때도 씁니다(I was devastated). 동사는 devastate입니다.",
+    "examples": [
+      {
+        "en": "The US threatened Iran with a devastating response.",
+        "ko": "미국은 이란에 가공할 대응을 경고했다."
+      },
+      {
+        "en": "The news was devastating for the family.",
+        "ko": "그 소식은 가족에게 큰 충격이었다."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "word",
+    "term": "retaliation",
+    "meaning": "(명) 보복",
+    "note": "in retaliation for ~(~에 대한 보복으로)로 씁니다. 동사는 retaliate(보복하다)입니다. 비슷한 말로 revenge(복수, 개인적), reprisal(보복 공격)이 있습니다.",
+    "examples": [
+      {
+        "en": "The strike came in retaliation for earlier attacks.",
+        "ko": "그 공격은 앞선 공격에 대한 보복으로 이뤄졌다."
+      },
+      {
+        "en": "Workers feared retaliation for speaking out.",
+        "ko": "직원들은 목소리를 냈다가 보복당할까 두려워했다."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "word",
+    "term": "power outage",
+    "meaning": "(명) 정전",
+    "note": "outage는 서비스나 전기의 중단을 말합니다. widespread power outages(광범위한 정전), an internet outage(인터넷 장애)처럼 씁니다. blackout도 같은 뜻입니다.",
+    "examples": [
+      {
+        "en": "The storm caused widespread power outages.",
+        "ko": "폭풍으로 광범위한 정전이 발생했다."
+      },
+      {
+        "en": "We had a power outage last night.",
+        "ko": "어젯밤에 정전됐어."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "word",
+    "term": "prosecutor",
+    "meaning": "(명) 검사, 검찰",
+    "note": "형사 사건에서 기소하는 쪽입니다. prosecutors charged him with ~(검찰은 그를 ~ 혐의로 기소했다)처럼 씁니다. 동사는 prosecute, 명사는 prosecution(기소, 검찰 측)입니다. 반대편은 defense(변호인 측)입니다.",
+    "examples": [
+      {
+        "en": "British prosecutors announced four new charges.",
+        "ko": "영국 검찰이 4건의 추가 혐의를 발표했다."
+      },
+      {
+        "en": "The prosecutor asked for a ten-year sentence.",
+        "ko": "검사는 징역 10년을 구형했다."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "word",
+    "term": "protest",
+    "meaning": "(명/동) 시위(하다), 항의(하다)",
+    "note": "protests stretch into a ninth day(시위가 9일째 이어지다), protest against ~처럼 씁니다. 명사는 앞에, 동사는 뒤에 강세가 옵니다. 시위대는 protester입니다.",
+    "examples": [
+      {
+        "en": "Protests stretched into a ninth day in Beirut.",
+        "ko": "베이루트에서 시위가 9일째 이어졌다."
+      },
+      {
+        "en": "Students protested against the tuition hike.",
+        "ko": "학생들이 등록금 인상에 항의했다."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "word",
+    "term": "overnight",
+    "meaning": "(부/형) 밤사이에; 하룻밤 사이에, 갑자기",
+    "note": "an overnight storm(밤사이 몰아친 폭풍), stay overnight(하룻밤 묵다)처럼 씁니다. 비유적으로 '하루아침에'라는 뜻도 있습니다(become famous overnight).",
+    "examples": [
+      {
+        "en": "An overnight storm killed at least 11 people.",
+        "ko": "밤사이 몰아친 폭풍으로 최소 11명이 숨졌다."
+      },
+      {
+        "en": "She became famous overnight.",
+        "ko": "그녀는 하루아침에 유명해졌다."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "word",
+    "term": "chancellor",
+    "meaning": "(명) (독일·오스트리아) 총리; (영국) 재무장관; (대학) 총장",
+    "note": "독일 총리는 Chancellor(예: Chancellor Merz)이고, 영국 재무장관은 Chancellor of the Exchequer, 미국 일부 대학의 총장도 chancellor입니다. 나라마다 뜻이 달라 뉴스에서 헷갈리기 쉽습니다.",
+    "examples": [
+      {
+        "en": "Chancellor Merz called it a turning point.",
+        "ko": "메르츠 총리는 그것을 전환점이라고 불렀다."
+      },
+      {
+        "en": "The chancellor will announce the budget next week.",
+        "ko": "(영국) 재무장관이 다음 주 예산안을 발표한다."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "phrase",
+    "term": "stretch into",
+    "meaning": "(기간이) ~까지 이어지다, 길어지다",
+    "note": "시위, 협상, 파업이 계속 이어질 때 씁니다. stretch into a second week(2주째로 접어들다)처럼 씁니다. 비슷한 말로 drag on(질질 끌다)이 있습니다.",
+    "examples": [
+      {
+        "en": "The protests stretched into a ninth day.",
+        "ko": "시위가 9일째로 접어들었다."
+      },
+      {
+        "en": "The meeting stretched into the evening.",
+        "ko": "회의가 저녁까지 길어졌다."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "phrase",
+    "term": "for the first time since",
+    "meaning": "~ 이후 처음으로",
+    "note": "역사적인 사건을 강조할 때 쓰는 뉴스 단골 틀입니다. for the first time in ~ years(~년 만에 처음으로)도 함께 외워 두세요.",
+    "examples": [
+      {
+        "en": "A far-right party will govern a state for the first time since World War II.",
+        "ko": "극우 정당이 2차 대전 이후 처음으로 주 정부를 이끌게 된다."
+      },
+      {
+        "en": "Prices fell for the first time in three years.",
+        "ko": "물가가 3년 만에 처음으로 내렸다."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "phrase",
+    "term": "sounds good",
+    "meaning": "좋아, 그렇게 하자",
+    "note": "상대 제안에 동의할 때 쓰는 가장 흔한 대답입니다. 업무 메일과 메신저에서도 아주 많이 씁니다. 비슷한 말로 Sounds like a plan., Works for me.가 있습니다.",
+    "examples": [
+      {
+        "en": "Lunch at 12? — Sounds good.",
+        "ko": "12시에 점심? — 좋아."
+      },
+      {
+        "en": "Sounds good. I'll send the file tonight.",
+        "ko": "좋습니다. 오늘 밤에 파일 보낼게요."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "phrase",
+    "term": "fair enough",
+    "meaning": "그래, 일리 있네; 그럴 만하네",
+    "note": "상대 의견이나 이유를 받아들일 때 씁니다. 완전히 동의하진 않아도 '납득은 된다'는 느낌입니다. 캐주얼한 표현입니다.",
+    "examples": [
+      {
+        "en": "I can't come because I'm sick. — Fair enough.",
+        "ko": "아파서 못 가. — 그래, 그럴 만하지."
+      },
+      {
+        "en": "Fair enough, but I still think we should try.",
+        "ko": "일리는 있는데, 그래도 해 봐야 한다고 생각해."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "phrase",
+    "term": "my bad",
+    "meaning": "내 잘못이야, 미안",
+    "note": "가벼운 실수를 인정할 때 쓰는 아주 캐주얼한 표현입니다. 공식 자리에서는 I apologize.나 That's my mistake.를 쓰세요.",
+    "examples": [
+      {
+        "en": "Oh, I took your seat. My bad!",
+        "ko": "아, 내가 네 자리에 앉았네. 미안!"
+      },
+      {
+        "en": "My bad, I forgot to call you back.",
+        "ko": "내 실수야, 다시 전화하는 걸 깜빡했어."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "phrase",
+    "term": "no offense",
+    "meaning": "기분 나쁘게 듣지 마, 악의는 없어",
+    "note": "직설적인 말을 하기 전후에 붙여 부드럽게 만듭니다. 대답은 None taken.(기분 안 나빠)입니다. 비슷한 말로 With all due respect(격식)가 있습니다.",
+    "examples": [
+      {
+        "en": "No offense, but your music is too loud.",
+        "ko": "기분 나쁘게 듣지 마, 근데 음악이 너무 시끄러워."
+      },
+      {
+        "en": "No offense intended. — None taken.",
+        "ko": "악의는 없었어. — 괜찮아."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "phrase",
+    "term": "that being said",
+    "meaning": "그렇긴 하지만, 그래도",
+    "note": "앞 내용을 인정한 뒤 반대되는 점을 말할 때 씁니다. Having said that도 같은 뜻입니다. 업무 메일과 발표에서 아주 흔합니다.",
+    "examples": [
+      {
+        "en": "The plan is risky. That being said, it could pay off.",
+        "ko": "그 계획은 위험하다. 그렇긴 하지만 성과가 날 수도 있다."
+      },
+      {
+        "en": "I love my job. That being said, I need a vacation.",
+        "ko": "내 일이 좋긴 한데, 그래도 휴가는 필요해."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "phrase",
+    "term": "not that I know of",
+    "meaning": "내가 알기로는 아니야",
+    "note": "확실하지 않지만 아는 한 없다고 답할 때 씁니다. 질문에 짧게 대답하는 표현입니다. 앱의 as far as I know(내가 알기로는)와 짝으로 외우세요.",
+    "examples": [
+      {
+        "en": "Is the office closed tomorrow? — Not that I know of.",
+        "ko": "내일 사무실 쉬어? — 내가 알기로는 아니야."
+      },
+      {
+        "en": "Did anyone call? — Not that I know of.",
+        "ko": "누구 전화 왔었어? — 내가 알기론 없어."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "phrase",
+    "term": "all in all",
+    "meaning": "전체적으로 보면, 대체로",
+    "note": "여러 가지를 고려한 결론을 말할 때 씁니다. 후기나 요약에서 흔합니다. 비슷한 말로 overall, on the whole이 있습니다.",
+    "examples": [
+      {
+        "en": "All in all, it was a great trip.",
+        "ko": "전체적으로 보면 멋진 여행이었어."
+      },
+      {
+        "en": "All in all, the company had a good year.",
+        "ko": "대체로 그 회사는 좋은 한 해를 보냈다."
+      }
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "type": "phrase",
+    "term": "first and foremost",
+    "meaning": "무엇보다도, 가장 먼저",
+    "note": "가장 중요한 것을 강조할 때 씁니다. 연설, 발표, 공식 글에서 흔합니다. first of all(앱에 저장됨)보다 '가장 중요하다'는 뜻이 강합니다.",
+    "examples": [
+      {
+        "en": "First and foremost, safety comes first.",
+        "ko": "무엇보다도 안전이 최우선이다."
+      },
+      {
+        "en": "She is first and foremost a teacher.",
+        "ko": "그녀는 무엇보다 교사다."
+      }
+    ],
+    "added": "2026-12-10"
   }
 ]
