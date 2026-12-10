@@ -19200,5 +19200,515 @@
       }
     ],
     "added": "2026-12-10"
+  },
+  {
+    "type": "idiom",
+    "term": "every cloud has a silver lining",
+    "meaning": "나쁜 일에도 좋은 면이 있다, 전화위복",
+    "note": "힘든 상황에서 위로하거나 긍정적으로 보자고 할 때 씁니다. 속담입니다. silver lining만 따로 써서 The silver lining is ~(그나마 좋은 점은 ~)라고도 합니다. 앱의 a blessing in disguise와 비슷합니다.",
+    "examples": [
+      {
+        "en": "I lost my job, but every cloud has a silver lining. Now I can study.",
+        "ko": "일자리를 잃었지만 나쁜 일에도 좋은 면이 있지. 이제 공부할 수 있어."
+      },
+      {
+        "en": "The silver lining is that we saved money.",
+        "ko": "그나마 좋은 점은 돈을 아꼈다는 거야."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "idiom",
+    "term": "no pain, no gain",
+    "meaning": "고통 없이는 얻는 것도 없다",
+    "note": "운동이나 공부처럼 노력이 필요한 일에 씁니다. 격려하거나 스스로를 다잡을 때 쓰는 캐주얼한 표현입니다.",
+    "examples": [
+      {
+        "en": "My legs hurt, but no pain, no gain.",
+        "ko": "다리 아프지만, 고생 없이는 얻는 것도 없지."
+      },
+      {
+        "en": "Studying every morning is hard. No pain, no gain!",
+        "ko": "매일 아침 공부하는 거 힘들어. 그래도 노력해야 얻지!"
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "idiom",
+    "term": "practice makes perfect",
+    "meaning": "연습이 완벽을 만든다, 하다 보면 는다",
+    "note": "꾸준히 연습하면 잘하게 된다는 속담입니다. 처음엔 서툰 사람을 격려할 때 씁니다.",
+    "examples": [
+      {
+        "en": "Your English is getting better. Practice makes perfect!",
+        "ko": "영어 실력 늘고 있어. 하다 보면 는다니까!"
+      },
+      {
+        "en": "I burned the first pancake, but practice makes perfect.",
+        "ko": "첫 팬케이크는 태웠지만 연습하면 나아지겠지."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "idiom",
+    "term": "two heads are better than one",
+    "meaning": "혼자보다 둘이 낫다",
+    "note": "혼자 고민하지 말고 같이 생각하자고 할 때 씁니다. 도움을 제안할 때 자연스럽습니다.",
+    "examples": [
+      {
+        "en": "Let me help you with that. Two heads are better than one.",
+        "ko": "내가 도와줄게. 혼자보다 둘이 낫잖아."
+      },
+      {
+        "en": "We solved it together. Two heads are better than one.",
+        "ko": "같이 해결했네. 역시 둘이 낫다."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "idiom",
+    "term": "don't judge a book by its cover",
+    "meaning": "겉모습만 보고 판단하지 마라",
+    "note": "사람이나 물건을 외모나 첫인상으로 판단하지 말라는 속담입니다. You can't judge a book by its cover.라고도 합니다.",
+    "examples": [
+      {
+        "en": "He looks scary, but don't judge a book by its cover. He's really kind.",
+        "ko": "무섭게 생겼지만 겉만 보고 판단하지 마. 정말 착해."
+      },
+      {
+        "en": "The restaurant looked old, but you can't judge a book by its cover.",
+        "ko": "식당이 낡아 보였지만 겉만 보고 알 순 없지."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "idiom",
+    "term": "when in Rome, do as the Romans do",
+    "meaning": "로마에 가면 로마법을 따르라",
+    "note": "다른 나라나 환경에서는 그곳 관습을 따르라는 뜻입니다. 줄여서 When in Rome.이라고만 해도 통합니다.",
+    "examples": [
+      {
+        "en": "Everyone here eats with their hands. When in Rome!",
+        "ko": "여기선 다들 손으로 먹네. 로마에선 로마법이지!"
+      },
+      {
+        "en": "I don't usually tip this much, but when in Rome, do as the Romans do.",
+        "ko": "보통은 팁을 이렇게 많이 안 주는데, 여기 관습을 따라야지."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "idiom",
+    "term": "it's not rocket science",
+    "meaning": "그렇게 어려운 거 아니야",
+    "note": "rocket science는 '아주 어려운 일'의 대명사입니다. 쉽다는 걸 강조할 때 씁니다. 비꼬는 투가 될 수도 있습니다. 비슷하게 It's not brain surgery.라고도 합니다.",
+    "examples": [
+      {
+        "en": "Just follow the steps. It's not rocket science.",
+        "ko": "순서대로만 해. 그렇게 어려운 거 아니야."
+      },
+      {
+        "en": "Saving money isn't rocket science. Spend less than you earn.",
+        "ko": "돈 모으는 건 어려운 게 아니야. 버는 것보다 덜 쓰면 돼."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "idiom",
+    "term": "get the show on the road",
+    "meaning": "시작하다, 출발하다",
+    "note": "준비가 끝났으니 이제 시작하거나 출발하자고 할 때 씁니다. Let's get the show on the road!처럼 쓰는 캐주얼한 표현입니다. 앱의 get the ball rolling과 비슷합니다.",
+    "examples": [
+      {
+        "en": "Everyone's here. Let's get this show on the road!",
+        "ko": "다 왔네. 이제 시작하자!"
+      },
+      {
+        "en": "We need to get the show on the road before it gets dark.",
+        "ko": "어두워지기 전에 출발해야 해."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "idiom",
+    "term": "see the light",
+    "meaning": "깨닫다, 진실을 알게 되다",
+    "note": "잘못된 생각을 버리고 마침내 이해하거나 납득할 때 씁니다. 약간 유머러스한 느낌도 있습니다. 비슷한 말로 come around(생각을 바꾸다)가 있습니다.",
+    "examples": [
+      {
+        "en": "He finally saw the light and started saving money.",
+        "ko": "그는 마침내 깨닫고 저축을 시작했다."
+      },
+      {
+        "en": "You'll see the light once you try it.",
+        "ko": "한번 해 보면 알게 될 거야."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "idiom",
+    "term": "like riding a bike",
+    "meaning": "(한번 배우면) 절대 안 잊어버리는",
+    "note": "오랜만에 해도 금방 다시 할 수 있다는 뜻입니다. It's like riding a bike.(자전거 타기 같은 거야, 몸이 기억해)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "I haven't swum in years, but it's like riding a bike.",
+        "ko": "몇 년 동안 수영 안 했지만, 몸이 기억하더라."
+      },
+      {
+        "en": "Don't worry, driving is like riding a bike.",
+        "ko": "걱정 마, 운전은 한번 배우면 안 잊어버려."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "word",
+    "term": "continuing resolution",
+    "meaning": "(명) (미 의회) 임시 예산안, CR",
+    "note": "정식 예산이 통과되지 않았을 때 기존 수준으로 정부 예산을 연장하는 법안입니다. 뉴스에서는 CR이라고 줄여 씁니다. 앱의 stopgap funding bill과 같은 것입니다.",
+    "examples": [
+      {
+        "en": "The House passed a continuing resolution to avert a shutdown.",
+        "ko": "하원은 셧다운을 막기 위해 임시 예산안을 통과시켰다."
+      },
+      {
+        "en": "The CR would fund the government through March.",
+        "ko": "그 임시 예산안은 3월까지 정부 예산을 지원한다."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "word",
+    "term": "interest rate",
+    "meaning": "(명) 금리, 이자율",
+    "note": "raise/cut interest rates(금리를 인상/인하하다), hold rates steady(금리를 동결하다)처럼 씁니다. 뉴스에서는 rates라고만 해도 금리를 뜻합니다. a quarter-point hike는 0.25%포인트 인상입니다.",
+    "examples": [
+      {
+        "en": "The Fed raised interest rates by a quarter point.",
+        "ko": "연준이 금리를 0.25%포인트 인상했다."
+      },
+      {
+        "en": "High interest rates make loans more expensive.",
+        "ko": "고금리는 대출 비용을 높인다."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "word",
+    "term": "hawkish",
+    "meaning": "(형) 매파적인, 강경한",
+    "note": "통화정책에서는 금리 인상과 긴축을 선호한다는 뜻이고, 외교에서는 강경파를 말합니다. 반대말은 dovish(비둘기파, 완화적인)입니다. 명사형은 hawk(매파)입니다.",
+    "examples": [
+      {
+        "en": "The Fed sounded more hawkish than expected.",
+        "ko": "연준은 예상보다 매파적인 태도를 보였다."
+      },
+      {
+        "en": "He takes a hawkish stance on China.",
+        "ko": "그는 중국에 강경한 입장을 취한다."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "word",
+    "term": "deportation",
+    "meaning": "(명) (국외) 추방, 강제 송환",
+    "note": "동사는 deport(추방하다)입니다. deportation policy(추방 정책), third-country deportations(제3국 추방), face deportation(추방될 처지에 놓이다)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "The Supreme Court heard arguments on third-country deportations.",
+        "ko": "대법원이 제3국 추방 정책에 관한 변론을 들었다."
+      },
+      {
+        "en": "He faces deportation after his visa expired.",
+        "ko": "그는 비자가 만료돼 추방될 처지다."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "word",
+    "term": "accredit",
+    "meaning": "(동) (공식) 인가하다, 인증하다",
+    "note": "기관이나 학교가 기준을 충족했다고 공식 인정할 때 씁니다. accredited schools(인가받은 학교), accreditation(인가)처럼 씁니다. 기자의 '출입 등록'에도 씁니다(accredited journalists).",
+    "examples": [
+      {
+        "en": "The ABA lost its power to accredit law schools.",
+        "ko": "미국변호사협회는 로스쿨 인가 권한을 잃었다."
+      },
+      {
+        "en": "Make sure the university is accredited.",
+        "ko": "그 대학이 정식 인가를 받았는지 확인해."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "word",
+    "term": "strip",
+    "meaning": "(동) 박탈하다, 벗기다; (명) 가늘고 긴 조각, 거리",
+    "note": "strip A of B(A에게서 B를 박탈하다)로 씁니다(strip someone of their title/power). 일상에서는 a strip of paper(종이 한 줄), the Las Vegas Strip(라스베이거스 중심가)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "The department stripped the group of its power to accredit schools.",
+        "ko": "교육부는 그 단체에서 학교 인가 권한을 박탈했다."
+      },
+      {
+        "en": "He was stripped of his medal.",
+        "ko": "그는 메달을 박탈당했다."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "word",
+    "term": "trial",
+    "meaning": "(명) 재판; 시험, 시도",
+    "note": "stand/face trial(재판을 받다), go on trial(재판에 회부되다), a murder trial(살인 사건 재판)처럼 씁니다. 일상에서는 free trial(무료 체험), trial and error(시행착오)로 씁니다.",
+    "examples": [
+      {
+        "en": "A judge allowed him to face a state murder trial.",
+        "ko": "판사는 그가 주 살인 재판을 받도록 허용했다."
+      },
+      {
+        "en": "Sign up for a free 30-day trial.",
+        "ko": "30일 무료 체험에 가입하세요."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "word",
+    "term": "human rights",
+    "meaning": "(명) 인권",
+    "note": "항상 복수형으로 씁니다. human rights groups(인권 단체), human rights abuses/violations(인권 침해)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "She won the Nobel Peace Prize for her human rights work.",
+        "ko": "그녀는 인권 활동으로 노벨 평화상을 받았다."
+      },
+      {
+        "en": "The group reported serious human rights abuses.",
+        "ko": "그 단체는 심각한 인권 침해를 보고했다."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "word",
+    "term": "laureate",
+    "meaning": "(명) 수상자 (특히 노벨상)",
+    "note": "Nobel laureate(노벨상 수상자), poet laureate(계관시인)처럼 씁니다. winner보다 격식 있고 권위 있는 상에 씁니다.",
+    "examples": [
+      {
+        "en": "The Nobel laureate gave a speech in Oslo.",
+        "ko": "노벨상 수상자가 오슬로에서 연설했다."
+      },
+      {
+        "en": "Three Nobel laureates attended the conference.",
+        "ko": "노벨상 수상자 세 명이 학회에 참석했다."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "word",
+    "term": "verdict",
+    "meaning": "(명) (배심원) 평결; 판단, 결론",
+    "note": "reach a verdict(평결에 이르다), a guilty verdict(유죄 평결)처럼 씁니다. 일상에서는 '최종 판단'이라는 뜻입니다(What's the verdict?는 그래서 어때?).",
+    "examples": [
+      {
+        "en": "The jury reached a verdict after two days.",
+        "ko": "배심원단은 이틀 만에 평결을 내렸다."
+      },
+      {
+        "en": "So, what's the verdict on the new café?",
+        "ko": "그래서 새 카페 어때?"
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "phrase",
+    "term": "no worries",
+    "meaning": "괜찮아, 신경 쓰지 마",
+    "note": "사과나 감사에 대한 가볍고 친근한 대답입니다. No problem.과 비슷하고, 호주에서 시작돼 미국에서도 아주 흔합니다.",
+    "examples": [
+      {
+        "en": "Sorry I'm late. — No worries!",
+        "ko": "늦어서 미안. — 괜찮아!"
+      },
+      {
+        "en": "Thanks for the help. — No worries.",
+        "ko": "도와줘서 고마워. — 별말을."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "phrase",
+    "term": "take your time",
+    "meaning": "천천히 해, 서두르지 마",
+    "note": "상대에게 여유를 주는 배려의 말입니다. 업무 메일에서도 There's no rush.(급하지 않아요)와 함께 많이 씁니다.",
+    "examples": [
+      {
+        "en": "Take your time. I'm not in a hurry.",
+        "ko": "천천히 해. 나 안 급해."
+      },
+      {
+        "en": "Please take your time reviewing the document.",
+        "ko": "문서는 천천히 검토하셔도 됩니다."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "phrase",
+    "term": "hang on",
+    "meaning": "잠깐만 기다려; 꽉 잡아",
+    "note": "Hang on a second.(잠깐만)처럼 기다려 달라고 할 때 씁니다. hold on과 비슷하고, '버티다'라는 뜻도 있습니다(hang on to ~는 ~을 꽉 붙잡다, 간직하다).",
+    "examples": [
+      {
+        "en": "Hang on, let me get my wallet.",
+        "ko": "잠깐만, 지갑 좀 챙길게."
+      },
+      {
+        "en": "Hang on to your receipt.",
+        "ko": "영수증 잘 챙겨 둬."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "phrase",
+    "term": "I'll get back to you",
+    "meaning": "나중에 다시 연락할게요",
+    "note": "바로 답을 못 할 때 확인 후 연락하겠다는 업무 단골 표현입니다. I'll get back to you on that.(그건 확인하고 말씀드릴게요)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "Let me check my schedule and I'll get back to you.",
+        "ko": "일정 확인하고 다시 연락드릴게요."
+      },
+      {
+        "en": "I'll get back to you on the price by Friday.",
+        "ko": "가격은 금요일까지 다시 알려 드릴게요."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "phrase",
+    "term": "just in case",
+    "meaning": "혹시 모르니까, 만일에 대비해",
+    "note": "문장 끝에 단독으로 쓰거나, just in case + 문장으로 씁니다. 앱의 in case와 같은 계열이고, just를 붙이면 '혹시 몰라서'라는 느낌이 더 강해집니다.",
+    "examples": [
+      {
+        "en": "Take an umbrella, just in case.",
+        "ko": "혹시 모르니까 우산 챙겨."
+      },
+      {
+        "en": "I saved a copy just in case the file gets lost.",
+        "ko": "파일이 날아갈까 봐 복사본을 저장해 뒀어."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "phrase",
+    "term": "out of curiosity",
+    "meaning": "그냥 궁금해서 그러는데",
+    "note": "민감할 수 있는 질문 앞에 붙여 부드럽게 만듭니다. Just out of curiosity, ~?처럼 씁니다.",
+    "examples": [
+      {
+        "en": "Just out of curiosity, how much did you pay for that?",
+        "ko": "그냥 궁금해서 그러는데, 그거 얼마 주고 샀어?"
+      },
+      {
+        "en": "Out of curiosity, why did you choose this job?",
+        "ko": "궁금해서 그러는데, 이 일은 왜 택했어?"
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "phrase",
+    "term": "heads up",
+    "meaning": "미리 알림, 귀띔",
+    "note": "give someone a heads up(미리 알려 주다), Heads up!(조심해! / 알려 드릴 게 있어요)처럼 씁니다. 업무 메일 제목에 자주 씁니다(Heads up: meeting moved).",
+    "examples": [
+      {
+        "en": "Thanks for the heads up.",
+        "ko": "미리 알려 줘서 고마워."
+      },
+      {
+        "en": "Just a heads up, the office will be closed on Monday.",
+        "ko": "미리 알려 드리면, 월요일에 사무실이 쉽니다."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "phrase",
+    "term": "count me in",
+    "meaning": "나도 끼워 줘, 나도 할래",
+    "note": "제안에 참여하겠다고 할 때 씁니다. 짧게 I'm in.이라고도 합니다. 반대는 count me out(난 빠질래)입니다.",
+    "examples": [
+      {
+        "en": "Going for pizza? Count me in!",
+        "ko": "피자 먹으러 가? 나도 갈래!"
+      },
+      {
+        "en": "A road trip sounds risky. Count me out.",
+        "ko": "자동차 여행은 좀 위험해 보여. 난 빠질게."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "phrase",
+    "term": "on my end",
+    "meaning": "제 쪽에서는, 제 쪽은",
+    "note": "업무나 화상회의에서 내 쪽 상황을 말할 때 씁니다. Everything looks fine on my end.(제 쪽은 문제없어요)처럼 씁니다. 상대 쪽은 on your end라고 합니다.",
+    "examples": [
+      {
+        "en": "The video looks fine on my end.",
+        "ko": "제 쪽에선 영상이 잘 보여요."
+      },
+      {
+        "en": "Is there a problem on your end?",
+        "ko": "그쪽에 문제 있어요?"
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "phrase",
+    "term": "as a backup",
+    "meaning": "만일에 대비해, 예비로",
+    "note": "백업 계획이나 대체품으로 둘 때 씁니다. a backup plan(대비책), Plan B와 같은 맥락입니다.",
+    "examples": [
+      {
+        "en": "Bring a power bank as a backup.",
+        "ko": "예비로 보조배터리 챙겨."
+      },
+      {
+        "en": "We booked a second hotel as a backup.",
+        "ko": "혹시 몰라 호텔을 하나 더 예약해 뒀어."
+      }
+    ],
+    "added": "2026-12-11"
   }
 ]
