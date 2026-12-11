@@ -19815,5 +19815,515 @@
       }
     ],
     "added": "2026-12-11"
+  },
+  {
+    "type": "idiom",
+    "term": "turn over a new leaf",
+    "meaning": "새 사람이 되다, 마음을 새로 먹다",
+    "note": "leaf는 책의 한 장입니다. 나쁜 습관을 버리고 새 출발할 때 씁니다. 새해 결심과 잘 어울립니다. 비슷한 말로 make a fresh start가 있습니다.",
+    "examples": [
+      {
+        "en": "He turned over a new leaf and quit drinking.",
+        "ko": "그는 마음을 새로 먹고 술을 끊었다."
+      },
+      {
+        "en": "This year, I'm turning over a new leaf.",
+        "ko": "올해 나는 새 사람이 될 거야."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "idiom",
+    "term": "bury the hatchet",
+    "meaning": "화해하다, 싸움을 끝내다",
+    "note": "hatchet(손도끼)을 묻는다는 아메리카 원주민 풍습에서 나왔습니다. 오래된 갈등을 끝낼 때 씁니다. 비슷한 말로 make peace, make up이 있습니다.",
+    "examples": [
+      {
+        "en": "The two brothers finally buried the hatchet.",
+        "ko": "두 형제는 마침내 화해했다."
+      },
+      {
+        "en": "It's time to bury the hatchet and move on.",
+        "ko": "이제 싸움을 끝내고 앞으로 나아갈 때야."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "idiom",
+    "term": "clear the air",
+    "meaning": "오해를 풀다, 분위기를 정리하다",
+    "note": "쌓인 오해나 긴장을 솔직한 대화로 풀 때 씁니다. 중립적인 표현이고, 직장과 인간관계에서 흔합니다.",
+    "examples": [
+      {
+        "en": "We need to talk to clear the air.",
+        "ko": "오해를 풀려면 얘기 좀 하자."
+      },
+      {
+        "en": "The meeting helped clear the air between the teams.",
+        "ko": "그 회의로 팀 간의 앙금이 풀렸다."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "idiom",
+    "term": "break new ground",
+    "meaning": "새 지평을 열다, 신기원을 이루다",
+    "note": "전에 없던 새로운 일을 처음 해낼 때 씁니다. 뉴스와 비즈니스에서 흔합니다. 형용사는 groundbreaking(획기적인)입니다.",
+    "examples": [
+      {
+        "en": "The study broke new ground in cancer research.",
+        "ko": "그 연구는 암 연구에 새 지평을 열었다."
+      },
+      {
+        "en": "The film breaks new ground in animation.",
+        "ko": "그 영화는 애니메이션의 새 장을 열었다."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "idiom",
+    "term": "a new chapter",
+    "meaning": "새로운 장(章), 새 출발",
+    "note": "인생이나 나라의 새로운 단계를 말할 때 씁니다. open/begin a new chapter(새로운 장을 열다)처럼 씁니다. 정치인 연설과 졸업, 이직 이야기에 자주 나옵니다.",
+    "examples": [
+      {
+        "en": "The new prime minister promised a new chapter for Israel.",
+        "ko": "새 총리는 이스라엘의 새로운 장을 약속했다."
+      },
+      {
+        "en": "Moving abroad was a new chapter in my life.",
+        "ko": "해외로 이사한 건 내 인생의 새로운 장이었다."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "idiom",
+    "term": "on the mend",
+    "meaning": "회복 중인, 나아지고 있는",
+    "note": "병이나 부상, 관계, 경제가 회복되고 있을 때 씁니다. 캐주얼에서 중립적인 표현입니다. 비슷한 말로 getting better, recovering이 있습니다.",
+    "examples": [
+      {
+        "en": "My dad had surgery, but he's on the mend.",
+        "ko": "아버지가 수술하셨는데 회복 중이셔."
+      },
+      {
+        "en": "The economy is slowly on the mend.",
+        "ko": "경제가 서서히 회복되고 있다."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "idiom",
+    "term": "test the waters",
+    "meaning": "(본격적으로 하기 전에) 반응을 떠보다, 간을 보다",
+    "note": "물에 들어가기 전에 발을 담가 보는 것처럼, 작게 먼저 시도해 볼 때 씁니다. 출마나 사업, 연애에서 흔합니다.",
+    "examples": [
+      {
+        "en": "She's testing the waters before running for office.",
+        "ko": "그녀는 출마 전에 여론을 떠보고 있다."
+      },
+      {
+        "en": "Let's test the waters with a small launch first.",
+        "ko": "먼저 작게 출시해서 반응을 보자."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "idiom",
+    "term": "go all out",
+    "meaning": "전력을 다하다, 아낌없이 하다",
+    "note": "노력이나 돈을 최대한 쏟을 때 씁니다. 캐주얼한 표현입니다. go all out for/against ~처럼 씁니다. 비슷한 말로 give it one's all, go the extra mile(앱에 저장됨)이 있습니다.",
+    "examples": [
+      {
+        "en": "Anwar wants agencies to go all out against drug traffickers.",
+        "ko": "안와르 총리는 당국이 마약 밀매범에 총력을 기울이길 바란다."
+      },
+      {
+        "en": "They went all out for her birthday party.",
+        "ko": "그들은 그녀 생일 파티에 아낌없이 돈을 썼다."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "idiom",
+    "term": "the early bird catches the worm",
+    "meaning": "일찍 일어나는 새가 벌레를 잡는다",
+    "note": "부지런하면 기회를 먼저 잡는다는 속담입니다. 아침형 인간을 early bird라고 하고, early bird discount(조기 할인)도 흔합니다.",
+    "examples": [
+      {
+        "en": "I go to the gym at 6 a.m. The early bird catches the worm!",
+        "ko": "난 6시에 헬스장 가. 일찍 일어나는 새가 벌레를 잡지!"
+      },
+      {
+        "en": "Book early. The early bird catches the worm.",
+        "ko": "일찍 예약해. 먼저 하는 사람이 기회를 잡아."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "idiom",
+    "term": "haste makes waste",
+    "meaning": "서두르면 일을 망친다",
+    "note": "급하게 하면 실수가 생겨 오히려 손해라는 속담입니다. 한국어의 '급할수록 돌아가라'와 비슷합니다.",
+    "examples": [
+      {
+        "en": "Check your work twice. Haste makes waste.",
+        "ko": "두 번 확인해. 급할수록 돌아가라잖아."
+      },
+      {
+        "en": "I rushed the email and made mistakes. Haste makes waste.",
+        "ko": "메일을 급하게 쓰다 실수했어. 서두르면 망친다니까."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "word",
+    "term": "amendment",
+    "meaning": "(명) 수정안, (헌법) 수정 조항",
+    "note": "법안을 고치는 수정안을 말합니다. add/pass an amendment(수정안을 추가/통과시키다)처럼 씁니다. 미국 헌법은 the First Amendment(수정헌법 1조, 표현의 자유)처럼 씁니다. 동사는 amend입니다.",
+    "examples": [
+      {
+        "en": "An amendment to cut off war funding was left out of the bill.",
+        "ko": "전쟁 예산을 끊는 수정안은 법안에서 빠졌다."
+      },
+      {
+        "en": "The First Amendment protects free speech.",
+        "ko": "수정헌법 1조는 표현의 자유를 보장한다."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "word",
+    "term": "top-secret",
+    "meaning": "(형) 극비의, 1급 기밀의",
+    "note": "정부 기밀 등급 중 가장 높은 단계입니다. top-secret intelligence/documents처럼 씁니다. 일상에서는 농담조로 '절대 비밀'이라는 뜻으로도 씁니다.",
+    "examples": [
+      {
+        "en": "The CIA set up a unit to share top-secret intelligence with AI firms.",
+        "ko": "CIA는 AI 기업들과 극비 정보를 공유하는 부서를 만들었다."
+      },
+      {
+        "en": "The recipe is top-secret.",
+        "ko": "그 레시피는 극비야."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "word",
+    "term": "classified",
+    "meaning": "(형) 기밀로 분류된; (명) 안내 광고",
+    "note": "classified documents(기밀 문서), classified information(기밀 정보)처럼 씁니다. 반대는 declassified(기밀 해제된)입니다. 신문의 classifieds는 분류 광고란입니다.",
+    "examples": [
+      {
+        "en": "He was charged with mishandling classified documents.",
+        "ko": "그는 기밀 문서를 잘못 다룬 혐의로 기소됐다."
+      },
+      {
+        "en": "Some of the files remain classified.",
+        "ko": "일부 파일은 여전히 기밀이다."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "word",
+    "term": "enforcement",
+    "meaning": "(명) (법) 집행, 단속",
+    "note": "law enforcement(법 집행 기관, 경찰), enforcement agencies(단속 기관)처럼 씁니다. 동사 enforce는 '집행하다, 강제하다'입니다.",
+    "examples": [
+      {
+        "en": "Enforcement agencies were told to go after drug traffickers.",
+        "ko": "단속 기관들은 마약 밀매범을 추적하라는 지시를 받았다."
+      },
+      {
+        "en": "Law enforcement arrived within minutes.",
+        "ko": "경찰이 몇 분 만에 도착했다."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "word",
+    "term": "trafficker",
+    "meaning": "(명) 밀매범, 인신매매범",
+    "note": "drug/human/arms trafficker(마약/인신/무기 밀매범)처럼 씁니다. 동사와 명사는 traffic(밀매하다), trafficking(밀매)입니다. traffic의 '교통'과는 다른 뜻이니 주의하세요.",
+    "examples": [
+      {
+        "en": "Police arrested a major drug trafficker.",
+        "ko": "경찰이 거물 마약 밀매범을 체포했다."
+      },
+      {
+        "en": "Human trafficking is a serious crime.",
+        "ko": "인신매매는 중대한 범죄다."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "word",
+    "term": "crackdown",
+    "meaning": "(명) 단속, 엄중 탄압",
+    "note": "crackdown on ~(~에 대한 단속), launch a crackdown(단속에 나서다)처럼 씁니다. 동사구는 crack down on ~입니다. 시위 탄압에도 씁니다.",
+    "examples": [
+      {
+        "en": "The government launched a crackdown on drug smuggling.",
+        "ko": "정부는 마약 밀수 단속에 나섰다."
+      },
+      {
+        "en": "Police are cracking down on speeding.",
+        "ko": "경찰이 과속을 집중 단속하고 있다."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "word",
+    "term": "divisive",
+    "meaning": "(형) 분열을 초래하는, 논란이 많은",
+    "note": "사회나 집단을 갈라놓는 사안이나 인물에 씁니다. a divisive issue/figure(논란이 많은 문제/인물)처럼 씁니다. 명사는 division(분열)입니다(heal divisions는 분열을 치유하다).",
+    "examples": [
+      {
+        "en": "He promised to heal the country's divisions after a divisive era.",
+        "ko": "그는 분열의 시대를 지나 나라의 갈등을 치유하겠다고 약속했다."
+      },
+      {
+        "en": "Abortion remains a divisive issue.",
+        "ko": "낙태는 여전히 논란이 많은 문제다."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "word",
+    "term": "longtime",
+    "meaning": "(형) 오랜, 오래된",
+    "note": "longtime leader/friend/fan(오랜 지도자/친구/팬)처럼 명사 앞에 씁니다. long-standing은 '오래 지속된' 문제나 관계에 씁니다. 부사 '오랫동안'은 for a long time으로 띄어 씁니다.",
+    "examples": [
+      {
+        "en": "The vote unseated longtime leader Benjamin Netanyahu.",
+        "ko": "그 표결로 오랜 지도자 베냐민 네타냐후가 물러났다."
+      },
+      {
+        "en": "She's a longtime friend of mine.",
+        "ko": "그녀는 내 오랜 친구다."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "word",
+    "term": "parliament",
+    "meaning": "(명) 의회, 국회",
+    "note": "영국, 이스라엘, 인도네시아 같은 의원내각제 국가의 의회를 말합니다. 미국은 Congress, 이스라엘은 Knesset이라는 고유 이름을 씁니다. a member of parliament(MP, 국회의원)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "Indonesia's parliament picked a new vice president.",
+        "ko": "인도네시아 의회가 새 부통령을 선출했다."
+      },
+      {
+        "en": "The bill was approved by parliament.",
+        "ko": "그 법안은 의회에서 승인됐다."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "word",
+    "term": "heal",
+    "meaning": "(동) 치유하다, 낫다",
+    "note": "상처나 병뿐 아니라 사회적 분열이나 관계를 치유할 때도 씁니다(heal divisions/wounds). Time heals all wounds.(시간이 약이다)라는 표현도 있습니다. 명사는 healing입니다.",
+    "examples": [
+      {
+        "en": "The new leader vowed to heal the nation's divisions.",
+        "ko": "새 지도자는 국가의 분열을 치유하겠다고 다짐했다."
+      },
+      {
+        "en": "The cut healed in a week.",
+        "ko": "베인 상처는 일주일 만에 나았다."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "phrase",
+    "term": "cut off",
+    "meaning": "끊다, 차단하다; (말을) 끊다",
+    "note": "cut off funding/supplies(예산/공급을 끊다), get cut off(전화가 끊기다), cut someone off(말을 자르다, 운전 중 끼어들다)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "The amendment would have cut off funding for the war.",
+        "ko": "그 수정안은 전쟁 예산을 끊었을 것이다."
+      },
+      {
+        "en": "Sorry, we got cut off. Can you repeat that?",
+        "ko": "미안, 전화가 끊겼어. 다시 말해 줄래?"
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "phrase",
+    "term": "take office",
+    "meaning": "취임하다, 공직에 오르다",
+    "note": "선출된 사람이 실제로 직무를 시작할 때 씁니다. 관련 표현으로 be sworn in(선서하고 취임하다), leave office(퇴임하다)가 있습니다.",
+    "examples": [
+      {
+        "en": "Eisenkot took office as prime minister.",
+        "ko": "아이젠코트가 총리에 취임했다."
+      },
+      {
+        "en": "The new mayor takes office in January.",
+        "ko": "새 시장은 1월에 취임한다."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "phrase",
+    "term": "be sworn in",
+    "meaning": "선서하고 취임하다",
+    "note": "취임 선서를 하는 순간을 말합니다. 동사 swear(맹세하다)의 과거분사가 sworn입니다. swearing-in ceremony(취임 선서식)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "The new ministers were sworn in on Thursday.",
+        "ko": "신임 장관들이 목요일 선서하고 취임했다."
+      },
+      {
+        "en": "She will be sworn in as senator next month.",
+        "ko": "그녀는 다음 달 상원의원으로 취임 선서를 한다."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "phrase",
+    "term": "would it be possible to ~?",
+    "meaning": "~할 수 있을까요?",
+    "note": "아주 공손하게 부탁할 때 씁니다. Can I ~?보다 훨씬 정중해서 업무 메일과 고객 응대에 좋습니다.",
+    "examples": [
+      {
+        "en": "Would it be possible to change my reservation?",
+        "ko": "예약을 변경할 수 있을까요?"
+      },
+      {
+        "en": "Would it be possible to get the report by Friday?",
+        "ko": "금요일까지 보고서를 받을 수 있을까요?"
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "phrase",
+    "term": "I'd appreciate it if ~",
+    "meaning": "~해 주시면 감사하겠습니다",
+    "note": "정중한 부탁의 틀입니다. 뒤에 과거형이 와서 I'd appreciate it if you could ~가 됩니다. it을 빼면 틀립니다(I'd appreciate if는 틀린 표현).",
+    "examples": [
+      {
+        "en": "I'd appreciate it if you could reply by Monday.",
+        "ko": "월요일까지 답장 주시면 감사하겠습니다."
+      },
+      {
+        "en": "I'd appreciate it if you kept this between us.",
+        "ko": "이건 우리끼리만 알고 있어 주면 고맙겠어."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "phrase",
+    "term": "please let me know if ~",
+    "meaning": "~하면 알려 주세요",
+    "note": "업무 메일 끝맺음에 단골로 씁니다. Please let me know if you have any questions.(궁금한 점 있으면 알려 주세요)가 대표 문장입니다.",
+    "examples": [
+      {
+        "en": "Please let me know if you have any questions.",
+        "ko": "궁금한 점 있으면 알려 주세요."
+      },
+      {
+        "en": "Please let me know if the time doesn't work for you.",
+        "ko": "그 시간이 안 맞으시면 알려 주세요."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "phrase",
+    "term": "thanks in advance",
+    "meaning": "미리 감사드립니다",
+    "note": "부탁하는 메일 끝에 씁니다. 약간 '당연히 해 줄 거라 믿는다'는 압박으로 들릴 수 있어서, 윗사람에게는 Thank you for your help.가 더 무난합니다.",
+    "examples": [
+      {
+        "en": "Thanks in advance for your help.",
+        "ko": "도와주셔서 미리 감사드립니다."
+      },
+      {
+        "en": "Please review the file. Thanks in advance!",
+        "ko": "파일 검토 부탁드려요. 미리 감사합니다!"
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "phrase",
+    "term": "sorry for the inconvenience",
+    "meaning": "불편을 드려 죄송합니다",
+    "note": "공지, 고객 응대, 업무 메일에서 쓰는 사과 표현입니다. We apologize for any inconvenience.가 더 격식 있는 버전입니다.",
+    "examples": [
+      {
+        "en": "The elevator is out of order. Sorry for the inconvenience.",
+        "ko": "엘리베이터가 고장 났습니다. 불편을 드려 죄송합니다."
+      },
+      {
+        "en": "We apologize for any inconvenience this may cause.",
+        "ko": "이로 인해 불편을 드릴 수 있어 사과드립니다."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "phrase",
+    "term": "I'm calling about ~",
+    "meaning": "~ 때문에 전화드렸어요",
+    "note": "전화 첫마디로 용건을 밝힐 때 씁니다. I'm calling to ~(~하려고 전화했어요)도 같은 틀입니다. 메일에서는 I'm writing about/to ~로 바꿔 씁니다.",
+    "examples": [
+      {
+        "en": "Hi, I'm calling about my order.",
+        "ko": "안녕하세요, 제 주문 건으로 전화드렸어요."
+      },
+      {
+        "en": "I'm calling to confirm my appointment.",
+        "ko": "예약 확인하려고 전화드렸어요."
+      }
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "type": "phrase",
+    "term": "what do you mean by ~?",
+    "meaning": "~가 무슨 뜻이야?",
+    "note": "상대 말이 이해되지 않거나 의도를 확인할 때 씁니다. What do you mean by that?(그게 무슨 말이야?)은 어조에 따라 따지는 말처럼 들릴 수 있습니다.",
+    "examples": [
+      {
+        "en": "What do you mean by 'soon'?",
+        "ko": "'곧'이 언제를 말하는 거야?"
+      },
+      {
+        "en": "What do you mean by that?",
+        "ko": "그게 무슨 말이야?"
+      }
+    ],
+    "added": "2026-12-12"
   }
 ]
