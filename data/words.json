@@ -19710,5 +19710,89 @@
       }
     ],
     "added": "2026-12-11"
+  },
+  {
+    "type": "word",
+    "term": "motionless",
+    "meaning": "(형) 움직이지 않는, 미동도 없는",
+    "note": "motion(움직임)+less. 본문에서는 쓰러진 량의 상태를 묘사한다. 비슷한 표현: still, immobile.",
+    "examples": [
+      {
+        "en": "The deer stood motionless in the headlights.",
+        "ko": "사슴은 자동차 전조등 앞에서 꼼짝도 하지 않고 서 있었다."
+      },
+      {
+        "en": "She sat motionless, staring at the phone.",
+        "ko": "그녀는 전화기를 바라보며 미동도 없이 앉아 있었다."
+      },
+      {
+        "en": "The cat lay motionless in the sun.",
+        "ko": "고양이는 햇볕 아래 꼼짝 않고 누워 있었다."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "phrase",
+    "term": "leave behind",
+    "meaning": "~을 남기고 떠나다(죽다)",
+    "note": "본문에서는 'leaving behind an 11-year-old son'으로 사망 후 유족을 남긴다는 뜻이다. 물건을 두고 가다는 의미로도 쓴다.",
+    "examples": [
+      {
+        "en": "He left behind a wife and two children.",
+        "ko": "그는 아내와 두 자녀를 남기고 세상을 떠났다."
+      },
+      {
+        "en": "Don't leave your umbrella behind.",
+        "ko": "우산을 두고 가지 마."
+      },
+      {
+        "en": "The artist left behind hundreds of paintings.",
+        "ko": "그 화가는 수백 점의 그림을 남겼다."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "phrase",
+    "term": "back aboard",
+    "meaning": "다시 탑승한",
+    "note": "aboard는 기차, 배, 비행기 등에 탄 상태를 뜻한다. 본문에서는 소년들이 다시 열차에 올랐다는 의미이다.",
+    "examples": [
+      {
+        "en": "Once everyone was back aboard, the ship left.",
+        "ko": "모두 다시 탑승하자 배가 출발했다."
+      },
+      {
+        "en": "Welcome aboard!",
+        "ko": "탑승을 환영합니다!"
+      },
+      {
+        "en": "The passengers climbed aboard the train.",
+        "ko": "승객들이 열차에 올라탔다."
+      }
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "type": "word",
+    "term": "platform",
+    "meaning": "(명) (기차역의) 승강장, 플랫폼",
+    "note": "본문에서는 지하철 승강장을 가리킨다. 영국식으로는 기차역 승강장, 또 '발판, 플랫폼 서비스'의 뜻도 있다.",
+    "examples": [
+      {
+        "en": "The train arrives at platform 3.",
+        "ko": "열차가 3번 승강장에 도착한다."
+      },
+      {
+        "en": "We waited on the platform for ten minutes.",
+        "ko": "우리는 승강장에서 10분 동안 기다렸다."
+      },
+      {
+        "en": "Stand behind the yellow line on the platform.",
+        "ko": "승강장에서는 노란 선 뒤에 서세요."
+      }
+    ],
+    "added": "2026-12-11"
   }
 ]
