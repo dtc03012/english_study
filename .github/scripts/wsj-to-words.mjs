@@ -1,5 +1,6 @@
 // Called by .github/workflows/wsj-to-words.yml.
-// Input: TEXT (passage shared from the phone).
+// Input: client_payload.text of the repository_dispatch event (read from the event file,
+// not an env var, because Actions logs show step env values and this repo is public).
 // - Sends the Korean translation to the phone via ntfy (never written to the repo or logs).
 // - Appends new words/idioms/phrases to data/words.json.
 // - Writes the added terms to $GITHUB_OUTPUT as `terms`.
@@ -7,7 +8,8 @@ import fs from "node:fs";
 import Anthropic from "@anthropic-ai/sdk";
 
 const WORDS = "data/words.json";
-const text = (process.env.TEXT || "").trim();
+const event = JSON.parse(fs.readFileSync(process.env.GITHUB_EVENT_PATH, "utf8"));
+const text = (event.client_payload?.text || "").trim();
 
 async function notify(title, message) {
   // ntfy messages are limited to 4096 bytes; split long ones.
