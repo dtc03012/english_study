@@ -28,6 +28,7 @@ async function notify(title, message) {
         topic: process.env.NTFY_TOPIC,
         title: chunks.length > 1 ? `${title} (${i + 1}/${chunks.length})` : title,
         message: chunk.trim(),
+        priority: 4, // high: shows as a heads-up popup over the current screen
       }),
     });
     if (!res.ok) throw new Error(`ntfy failed: ${res.status}`);
