@@ -123,7 +123,10 @@ if (newEntries.length) {
 const terms = newEntries.map((e) => e.term).join(", ");
 fs.appendFileSync(process.env.GITHUB_OUTPUT || "/dev/null", `terms=${terms}\n`);
 
+const list = newEntries
+  .map((e) => `• ${e.term} — ${e.meaning}${e.note ? `\n  ${e.note}` : ""}`)
+  .join("\n");
 await notify(
   "WSJ 해석",
-  `${result.translation.trim()}\n\n📌 저장: ${terms || "(새 표현 없음)"}`,
+  `${result.translation.trim()}\n\n📌 저장한 표현\n${list || "(새 표현 없음)"}`,
 );
