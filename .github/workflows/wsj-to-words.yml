@@ -1,0 +1,58 @@
+# Triggered from the phone (Android "HTTP Shortcuts" share target):
+#   POST /repos/dtc03012/english_study/dispatches
+#   {"event_type": "wsj-share", "client_payload": {"text": "<selected passage>"}}
+# The translation goes to the phone via ntfy only; new words are committed to data/words.json.
+# The repo is public: never print the passage or the translation in the logs.
+name: WSJ share to words
+
+on:
+  repository_dispatch:
+    types: [wsj-share]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: words-json
+  cancel-in-progress: false
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install Anthropic SDK
+        run: npm install --no-save --no-package-lock @anthropic-ai/sdk
+
+      - name: Translate and extract words
+        id: words
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: node .github/scripts/wsj-to-words.mjs
+
+      - name: Commit and push
+        if: steps.words.outputs.terms != ''
+        env:
+          TERMS: ${{ steps.words.outputs.terms }}
+        run: |
+          node -e "JSON.parse(require('fs').readFileSync('data/words.json'))"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/words.json
+          git commit -m "Add: $TERMS"
+          git push
+
+      - name: Notify failure
+        if: failure()
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          curl -s -H "Content-Type: application/json" \
+            -d "{\"topic\":\"$NTFY_TOPIC\",\"title\":\"WSJ 저장 실패\",\"message\":\"GitHub Actions 실행 기록을 확인해 주세요.\"}" \
+            https://ntfy.sh/ > /dev/null
