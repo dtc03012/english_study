@@ -19794,5 +19794,26 @@
       }
     ],
     "added": "2026-12-11"
+  },
+  {
+    "type": "word",
+    "term": "reckoning",
+    "meaning": "(명) 대가를 치르는 때, 심판의 순간, 청산",
+    "note": "제목에서는 어떤 사건 이후 사회가 잘못이나 문제를 직시하고 책임을 져야 하는 순간을 뜻합니다. 'a day of reckoning'(응보의 날)으로도 자주 쓰입니다.",
+    "examples": [
+      {
+        "en": "The scandal led to a long-overdue reckoning within the company.",
+        "ko": "그 스캔들은 회사 내부에서 오래 미뤄진 반성의 계기가 되었다."
+      },
+      {
+        "en": "A day of reckoning is coming for those who ignored the warnings.",
+        "ko": "경고를 무시한 사람들에게 대가를 치를 날이 다가오고 있다."
+      },
+      {
+        "en": "The crisis forced the country into a painful reckoning with its past.",
+        "ko": "그 위기는 나라가 과거를 고통스럽게 직시하도록 만들었다."
+      }
+    ],
+    "added": "2026-12-11"
   }
 ]
