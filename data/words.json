@@ -20325,5 +20325,515 @@
       }
     ],
     "added": "2026-12-12"
+  },
+  {
+    "type": "idiom",
+    "term": "pull no punches",
+    "meaning": "봐주지 않다, 거침없이 말하다",
+    "note": "권투에서 주먹을 아끼지 않는다는 데서 나왔습니다. 비판이나 의견을 돌려 말하지 않고 직설적으로 할 때 씁니다. 비슷한 말로 not mince words가 있습니다.",
+    "examples": [
+      {
+        "en": "The report pulls no punches about the failures.",
+        "ko": "그 보고서는 실패에 대해 거침없이 지적한다."
+      },
+      {
+        "en": "My coach pulls no punches. He tells you exactly what's wrong.",
+        "ko": "우리 코치는 봐주는 게 없어. 뭐가 문제인지 그대로 말해 줘."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "idiom",
+    "term": "roll with the punches",
+    "meaning": "역경에 유연하게 대처하다",
+    "note": "권투에서 주먹의 충격을 몸을 돌려 흘려보내는 데서 나왔습니다. 힘든 상황을 받아들이고 적응한다는 긍정적인 표현입니다.",
+    "examples": [
+      {
+        "en": "You have to roll with the punches when you start a business.",
+        "ko": "창업하면 어려움에 유연하게 대처해야 해."
+      },
+      {
+        "en": "She learned to roll with the punches after moving abroad.",
+        "ko": "그녀는 해외로 이사한 뒤 역경에 적응하는 법을 배웠다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "idiom",
+    "term": "saved by the bell",
+    "meaning": "간신히 위기를 모면하다",
+    "note": "권투에서 라운드 종이 울려 KO를 면하는 데서 나왔습니다. 곤란한 순간이 우연히 끝날 때 농담처럼 씁니다.",
+    "examples": [
+      {
+        "en": "The teacher was about to call on me, but class ended. Saved by the bell!",
+        "ko": "선생님이 날 시키려던 찰나에 수업이 끝났어. 살았다!"
+      },
+      {
+        "en": "My phone rang just as he asked. Saved by the bell.",
+        "ko": "그가 물어보는 순간 전화가 와서 간신히 넘어갔어."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "idiom",
+    "term": "take it on the chin",
+    "meaning": "(패배·비판을) 담담히 받아들이다",
+    "note": "턱으로 펀치를 받아 낸다는 데서 나왔습니다. 불평하지 않고 결과를 받아들일 때 씁니다. 패배나 손실을 크게 당했다는 뜻으로도 씁니다.",
+    "examples": [
+      {
+        "en": "He lost the fight but took it on the chin.",
+        "ko": "그는 경기에서 졌지만 담담히 받아들였다."
+      },
+      {
+        "en": "Investors took it on the chin when the market fell.",
+        "ko": "시장이 하락하자 투자자들이 크게 손해를 봤다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "idiom",
+    "term": "down for the count",
+    "meaning": "완전히 뻗은, 회복 불능인",
+    "note": "권투에서 다운돼 카운트를 세는 상황에서 나왔습니다. 몸살이나 피로로 완전히 뻗었을 때도 캐주얼하게 씁니다.",
+    "examples": [
+      {
+        "en": "I had the flu and was down for the count all weekend.",
+        "ko": "독감으로 주말 내내 뻗어 있었어."
+      },
+      {
+        "en": "Don't count the company down for the count yet.",
+        "ko": "그 회사가 끝났다고 아직 단정하지 마."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "idiom",
+    "term": "in someone's corner",
+    "meaning": "~의 편인, ~를 응원하는",
+    "note": "권투 선수 코너에서 돕는 트레이너에서 나왔습니다. 누군가를 지지하고 돕는다는 따뜻한 표현입니다(I'm in your corner).",
+    "examples": [
+      {
+        "en": "Don't worry. I'm in your corner.",
+        "ko": "걱정 마. 난 네 편이야."
+      },
+      {
+        "en": "It helps to have good friends in your corner.",
+        "ko": "내 편이 되어 주는 좋은 친구들이 있으면 힘이 돼."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "idiom",
+    "term": "ring in the new year",
+    "meaning": "새해를 맞이하다",
+    "note": "종을 울려 새해를 맞는 데서 나왔습니다. 연말 파티나 계획을 말할 때 씁니다. ring out the old year(한 해를 보내다)와 짝을 이룹니다.",
+    "examples": [
+      {
+        "en": "How are you ringing in the new year?",
+        "ko": "새해는 어떻게 맞을 거야?"
+      },
+      {
+        "en": "We rang in the new year with fireworks.",
+        "ko": "우리는 불꽃놀이로 새해를 맞았다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "idiom",
+    "term": "'tis the season",
+    "meaning": "(연말) 그런 시즌이잖아",
+    "note": "'tis는 it is의 옛 표현으로, 캐럴 가사 'Tis the season to be jolly에서 나왔습니다. 연말 분위기나 연말에 흔한 일을 가볍게 말할 때 씁니다.",
+    "examples": [
+      {
+        "en": "Everyone's shopping like crazy. 'Tis the season!",
+        "ko": "다들 미친 듯이 쇼핑하네. 연말이잖아!"
+      },
+      {
+        "en": "'Tis the season for long lines at the post office.",
+        "ko": "우체국에 줄이 긴 계절이 왔네."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "idiom",
+    "term": "Christmas came early",
+    "meaning": "뜻밖의 선물이 일찍 왔다, 횡재했다",
+    "note": "예상 못 한 좋은 일이 생겼을 때 씁니다. Christmas came early this year!처럼 쓰는 캐주얼한 표현입니다.",
+    "examples": [
+      {
+        "en": "I got a bonus today. Christmas came early!",
+        "ko": "오늘 보너스 받았어. 크리스마스 선물이 일찍 왔네!"
+      },
+      {
+        "en": "For fans, Christmas came early with the surprise album.",
+        "ko": "깜짝 앨범 발표로 팬들에게 선물이 일찍 도착했다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "idiom",
+    "term": "hold one's tongue",
+    "meaning": "입을 다물다, 말을 참다",
+    "note": "하고 싶은 말을 참을 때 씁니다. 화가 나거나 비판하고 싶은 상황에서 자주 씁니다. 비슷한 말로 bite one's tongue이 있습니다.",
+    "examples": [
+      {
+        "en": "I wanted to argue, but I held my tongue.",
+        "ko": "따지고 싶었지만 꾹 참았어."
+      },
+      {
+        "en": "Hold your tongue until you know the facts.",
+        "ko": "사실을 알 때까지 말을 아껴."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "prospect",
+    "meaning": "(명) 가망, 전망, 가능성",
+    "note": "the prospect of ~(~할 가능성), job prospects(취업 전망), prospects for peace(평화 가능성)처럼 씁니다. 스포츠에서는 유망주를 말하기도 합니다.",
+    "examples": [
+      {
+        "en": "Leaders welcomed the prospect of a holiday ceasefire.",
+        "ko": "지도자들은 연휴 휴전 가능성을 환영했다."
+      },
+      {
+        "en": "Job prospects for graduates are improving.",
+        "ko": "졸업생들의 취업 전망이 나아지고 있다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "explosives",
+    "meaning": "(명) 폭발물, 화약",
+    "note": "an explosives factory(화약 공장)처럼 주로 복수형으로 씁니다. 형용사 explosive는 '폭발성의'이고, 비유적으로 '격렬한'이라는 뜻도 있습니다(explosive growth는 폭발적인 성장).",
+    "examples": [
+      {
+        "en": "A blast at an explosives factory killed at least 11 people.",
+        "ko": "화약 공장 폭발로 최소 11명이 숨졌다."
+      },
+      {
+        "en": "Police found explosives in the car.",
+        "ko": "경찰이 차량에서 폭발물을 발견했다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "injure",
+    "meaning": "(동) 다치게 하다, 부상을 입히다",
+    "note": "주로 수동태 be injured(부상을 입다)로 씁니다. 명사는 injury, 부상자는 the injured입니다. wound는 무기에 의한 부상, hurt는 일상적인 '다치다'입니다.",
+    "examples": [
+      {
+        "en": "More than 1,700 people were injured in the blast.",
+        "ko": "폭발로 1,700명 이상이 부상을 입었다."
+      },
+      {
+        "en": "He injured his knee playing soccer.",
+        "ko": "그는 축구하다 무릎을 다쳤다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "extend",
+    "meaning": "(동) 연장하다, 늘리다; (손을) 내밀다",
+    "note": "extend funding/a deadline/a visa(예산/마감/비자를 연장하다)처럼 씁니다. 명사는 extension(연장, 내선 번호)입니다. extend an invitation은 '초대하다'라는 뜻입니다.",
+    "examples": [
+      {
+        "en": "The bill extends federal funding through March 19.",
+        "ko": "그 법안은 연방 예산을 3월 19일까지 연장한다."
+      },
+      {
+        "en": "Can I extend my stay for two more nights?",
+        "ko": "숙박을 이틀 더 연장할 수 있을까요?"
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "temporarily",
+    "meaning": "(부) 일시적으로, 잠정적으로",
+    "note": "temporarily block/close/suspend(일시적으로 막다/닫다/중단하다)처럼 씁니다. 형용사는 temporary이고, 반대는 permanently(영구적으로)입니다.",
+    "examples": [
+      {
+        "en": "The Supreme Court temporarily blocked the order.",
+        "ko": "대법원은 그 명령을 일시적으로 막았다."
+      },
+      {
+        "en": "The store is temporarily closed for repairs.",
+        "ko": "그 가게는 수리로 임시 휴업 중이다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "protection",
+    "meaning": "(명) 보호",
+    "note": "deportation protections(추방 보호 조치), consumer protection(소비자 보호), data protection(개인정보 보호)처럼 씁니다. 동사는 protect입니다. 법적 보호 조치를 말할 때는 복수형으로 쓰기도 합니다.",
+    "examples": [
+      {
+        "en": "The ruling affects protections for about 600,000 Venezuelans.",
+        "ko": "그 판결은 베네수엘라인 약 60만 명의 보호 조치에 영향을 준다."
+      },
+      {
+        "en": "Wear gloves for protection.",
+        "ko": "보호를 위해 장갑을 껴."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "restoration",
+    "meaning": "(명) 복구, 회복, 복원",
+    "note": "restoration of power/services/protections(전력/서비스/보호 조치의 복구)처럼 씁니다. 건물이나 미술품의 복원에도 씁니다. 동사는 restore입니다.",
+    "examples": [
+      {
+        "en": "The court blocked the restoration of the program.",
+        "ko": "법원은 그 프로그램의 복원을 막았다."
+      },
+      {
+        "en": "The restoration of the old church took five years.",
+        "ko": "오래된 교회 복원에 5년이 걸렸다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "export license",
+    "meaning": "(명) 수출 허가(증)",
+    "note": "특정 품목을 수출하려면 정부 허가가 필요할 때 씁니다. require an export license(수출 허가를 요구하다)처럼 씁니다. 반도체나 첨단기술 수출 통제 뉴스에 자주 나옵니다. 영국식 철자는 licence입니다.",
+    "examples": [
+      {
+        "en": "Quantum technology will now require an export license.",
+        "ko": "이제 양자 기술 수출에는 허가가 필요하다."
+      },
+      {
+        "en": "The company applied for an export license.",
+        "ko": "그 회사는 수출 허가를 신청했다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "quantum",
+    "meaning": "(형/명) 양자(의)",
+    "note": "quantum computing(양자 컴퓨팅), quantum technology(양자 기술)처럼 첨단기술 뉴스에 자주 나옵니다. a quantum leap은 '비약적 발전'이라는 비유적인 표현입니다.",
+    "examples": [
+      {
+        "en": "The US tightened rules on quantum technology exports.",
+        "ko": "미국은 양자 기술 수출 규제를 강화했다."
+      },
+      {
+        "en": "The new phone is a quantum leap over the old one.",
+        "ko": "새 폰은 이전 모델보다 비약적으로 발전했다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "heavyweight",
+    "meaning": "(명/형) (권투) 헤비급; 거물, 유력자",
+    "note": "권투의 최중량급을 말하고, 비유적으로 업계나 정계의 거물을 뜻합니다(a political heavyweight). 반대는 lightweight(경량급, 하찮은 사람)입니다.",
+    "examples": [
+      {
+        "en": "Joshua beat Fury in a heavyweight bout.",
+        "ko": "조슈아가 헤비급 경기에서 퓨리를 이겼다."
+      },
+      {
+        "en": "She's a heavyweight in the tech industry.",
+        "ko": "그녀는 기술 업계의 거물이다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "sign into law",
+    "meaning": "서명해서 법으로 확정하다",
+    "note": "대통령이 법안에 서명해 발효시킬 때 씁니다. sign a bill into law 형태로 씁니다. 반대는 veto(거부권을 행사하다)입니다.",
+    "examples": [
+      {
+        "en": "Trump signed the funding bill into law.",
+        "ko": "트럼프는 예산 법안에 서명해 법으로 확정했다."
+      },
+      {
+        "en": "The governor signed the bill into law on Friday.",
+        "ko": "주지사는 금요일 법안에 서명했다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "happy holidays",
+    "meaning": "즐거운 연휴 보내세요",
+    "note": "미국에서 종교와 상관없이 연말 인사로 쓰는 표현입니다. Merry Christmas보다 중립적이라 업무 메일에서 많이 씁니다. Season's greetings는 카드에 쓰는 격식 있는 인사입니다.",
+    "examples": [
+      {
+        "en": "Happy holidays! See you next year.",
+        "ko": "즐거운 연휴 보내! 내년에 봐."
+      },
+      {
+        "en": "Wishing you and your family happy holidays.",
+        "ko": "당신과 가족 모두 즐거운 연휴 보내시길 바랍니다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "get together",
+    "meaning": "모이다, 만나다",
+    "note": "친구나 가족이 모일 때 씁니다. 명사 get-together는 '모임'입니다(a holiday get-together는 연말 모임). 비슷한 말로 hang out(놀다)이 있습니다.",
+    "examples": [
+      {
+        "en": "Let's get together before the holidays.",
+        "ko": "연휴 전에 한번 모이자."
+      },
+      {
+        "en": "We're having a small get-together on Saturday.",
+        "ko": "토요일에 작은 모임이 있어."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "catch up",
+    "meaning": "밀린 얘기를 나누다; 따라잡다",
+    "note": "① 오랜만에 만나 근황을 나눌 때: Let's catch up over coffee.(커피 마시면서 밀린 얘기 하자) ② 밀린 일이나 진도를 따라잡을 때: catch up on work/sleep(밀린 일을 하다/밀린 잠을 자다)",
+    "examples": [
+      {
+        "en": "Let's grab coffee and catch up.",
+        "ko": "커피 한잔하면서 밀린 얘기 하자."
+      },
+      {
+        "en": "I need to catch up on sleep this weekend.",
+        "ko": "이번 주말엔 밀린 잠 좀 자야겠어."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "what are you up to?",
+    "meaning": "뭐 해?, 요즘 뭐 하고 지내?",
+    "note": "지금 뭐 하는지, 또는 요즘 근황을 가볍게 물을 때 씁니다. 대답은 Not much.(별거 안 해)가 흔합니다. What are you up to this weekend?(주말에 뭐 해?)처럼도 씁니다.",
+    "examples": [
+      {
+        "en": "Hey, what are you up to?",
+        "ko": "야, 뭐 해?"
+      },
+      {
+        "en": "What are you up to this weekend?",
+        "ko": "이번 주말에 뭐 해?"
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "have a good one",
+    "meaning": "좋은 하루 보내",
+    "note": "헤어질 때 가볍게 하는 인사입니다. one은 day, weekend, holiday 등을 두루 가리킵니다. 가게 직원과 손님 사이에서도 아주 흔합니다.",
+    "examples": [
+      {
+        "en": "Thanks! Have a good one.",
+        "ko": "고마워요! 좋은 하루 보내세요."
+      },
+      {
+        "en": "See you Monday. Have a good one!",
+        "ko": "월요일에 봐. 잘 지내!"
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "talk to you later",
+    "meaning": "나중에 얘기해, 또 연락해",
+    "note": "통화나 메시지를 끝낼 때 씁니다. 줄여서 TTYL이라고 씁니다. 비슷한 말로 Catch you later., Talk soon.이 있습니다.",
+    "examples": [
+      {
+        "en": "I have to go. Talk to you later!",
+        "ko": "나 가 봐야 해. 나중에 얘기해!"
+      },
+      {
+        "en": "OK, talk to you later. Bye!",
+        "ko": "그래, 또 연락해. 안녕!"
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "make plans",
+    "meaning": "계획을 세우다, 약속을 잡다",
+    "note": "make plans for ~ / make plans with ~(~와 약속을 잡다)처럼 씁니다. 반대로 cancel plans(약속을 취소하다)가 있습니다. I already have plans.(이미 약속 있어)도 자주 씁니다.",
+    "examples": [
+      {
+        "en": "Have you made plans for New Year's Eve?",
+        "ko": "연말 계획 세웠어?"
+      },
+      {
+        "en": "Sorry, I already have plans tonight.",
+        "ko": "미안, 오늘 밤엔 이미 약속 있어."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "is it okay if ~?",
+    "meaning": "~해도 될까요?",
+    "note": "허락을 구하는 쉬운 틀입니다. 뒤에 현재형 문장이 옵니다. Do you mind if ~?보다 직접적이고, Would it be okay if I ~?(과거형)로 쓰면 더 공손합니다.",
+    "examples": [
+      {
+        "en": "Is it okay if I bring a friend?",
+        "ko": "친구 데려가도 돼?"
+      },
+      {
+        "en": "Would it be okay if I left a little early?",
+        "ko": "조금 일찍 가도 괜찮을까요?"
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "I was hoping ~",
+    "meaning": "~하면 좋겠다 싶어서요, ~해 주실 수 있을까 해서요",
+    "note": "부탁을 부드럽게 꺼낼 때 씁니다. 과거 진행형이라 더 공손합니다. I was hoping you could ~ / I was hoping to ~처럼 씁니다.",
+    "examples": [
+      {
+        "en": "I was hoping you could help me move this weekend.",
+        "ko": "이번 주말에 이사 좀 도와줄 수 있을까 해서."
+      },
+      {
+        "en": "I was hoping to leave early today.",
+        "ko": "오늘 좀 일찍 가 볼 수 있을까 해서요."
+      }
+    ],
+    "added": "2026-12-13"
   }
 ]
