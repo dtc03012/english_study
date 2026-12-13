@@ -20835,5 +20835,89 @@
       }
     ],
     "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "lethal",
+    "meaning": "(형) 치명적인, 목숨을 앗아갈 수 있는",
+    "note": "fatal보다 '죽음을 초래할 수 있는'이라는 뜻이 강하다. 본문에서는 치명적인 공격(lethal attack)을 가리킨다. deadly와 비슷하다.",
+    "examples": [
+      {
+        "en": "The police were allowed to use lethal force only as a last resort.",
+        "ko": "경찰은 최후의 수단으로만 치명적인 무력을 사용할 수 있었다."
+      },
+      {
+        "en": "A lethal dose of this drug is surprisingly small.",
+        "ko": "이 약의 치사량은 놀라울 정도로 적다."
+      },
+      {
+        "en": "The snake's venom is lethal to humans.",
+        "ko": "그 뱀의 독은 인간에게 치명적이다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "transfix",
+    "meaning": "(동) 넋을 잃게 만들다, 꼼짝 못 하게 사로잡다",
+    "note": "충격이나 놀라움, 매혹으로 사람을 얼어붙게 한다는 뜻이다. 본문에서는 사건이 도시 전체의 관심을 사로잡았다는 뜻으로 쓰였고, 주로 수동태(be transfixed by)로 쓴다.",
+    "examples": [
+      {
+        "en": "The audience was transfixed by her performance.",
+        "ko": "관객은 그녀의 공연에 넋을 잃었다."
+      },
+      {
+        "en": "He stood transfixed as the car sped toward him.",
+        "ko": "그는 차가 자기 쪽으로 돌진해 오는 것을 보며 얼어붙은 채 서 있었다."
+      },
+      {
+        "en": "The trial has transfixed the whole country.",
+        "ko": "그 재판은 전 국민의 이목을 사로잡았다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "idiom",
+    "term": "play out",
+    "meaning": "(어떤 일이) 전개되다, 벌어지다",
+    "note": "사건이나 상황이 진행되어 결말에 이르는 과정을 말한다. 본문에서는 공격이 아주 짧은 시간에 벌어졌다는 뜻이다. unfold와 비슷하다.",
+    "examples": [
+      {
+        "en": "We'll have to wait and see how the negotiations play out.",
+        "ko": "협상이 어떻게 전개될지 지켜봐야 한다."
+      },
+      {
+        "en": "The same drama plays out every election year.",
+        "ko": "같은 드라마가 선거가 있는 해마다 되풀이된다."
+      },
+      {
+        "en": "The argument played out in front of the entire office.",
+        "ko": "그 언쟁은 사무실 전체가 보는 앞에서 벌어졌다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "in the time it took (someone/something) to ~",
+    "meaning": "~하는 데 걸린 시간 안에",
+    "note": "어떤 일이 아주 빨리 일어났음을 강조하는 표현이다. 본문에서는 문이 열리고 닫히는 짧은 순간에 사건이 벌어졌다는 뜻이다.",
+    "examples": [
+      {
+        "en": "In the time it took me to make coffee, the deal fell apart.",
+        "ko": "내가 커피를 타는 사이에 거래가 무산됐다."
+      },
+      {
+        "en": "The photo went viral in the time it took to eat lunch.",
+        "ko": "그 사진은 점심을 먹는 동안 입소문이 났다."
+      },
+      {
+        "en": "In the time it took to read the email, the price had changed.",
+        "ko": "그 이메일을 읽는 사이에 가격이 바뀌었다."
+      }
+    ],
+    "added": "2026-12-13"
   }
 ]
