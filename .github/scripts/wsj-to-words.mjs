@@ -184,7 +184,7 @@ const schema = {
 const system = `You help a Korean learner read Wall Street Journal articles.
 Given a passage (as text, or as a screenshot of the WSJ app: read only the article text and ignore menus, ads, and other UI), return "paragraphs": one item per paragraph of the passage, in order. For each paragraph:
 1. "translation": a natural Korean translation of that paragraph, sentence by sentence (each English sentence on its own line followed by its Korean translation on the next line, blank line between pairs).
-2. "entries": every idiom, phrasal verb, or useful expression used in that paragraph that fits this level, chosen for a learner between beginner and intermediate level (about CEFR A2-B1): common, reusable expressions they probably don't know yet. Prefer idioms/phrasal verbs/collocations over single words. Skip trivial words (e.g. "go", "big"), rare or advanced vocabulary, jargon, proper nouns, anything in the already-saved list, and anything already listed for an earlier paragraph. Can be empty.
+2. "entries": every idiom, phrasal verb, or useful expression used in that paragraph that fits this level, chosen for a learner between beginner and intermediate level (about CEFR A2-B1): common, reusable expressions they probably don't know yet. Prefer idioms/phrasal verbs/collocations over single words. Skip trivial words (e.g. "go", "big"), rare or advanced vocabulary, jargon, proper nouns, and anything already listed for an earlier paragraph. Include expressions even if the learner may already have saved them. Can be empty.
 ${ENTRY_RULES}
    - In "note", also mention how it is used in this passage.`;
 
@@ -198,8 +198,8 @@ const response = await client.beta.messages.create({
   messages: [{
     role: "user",
     content: image
-      ? [image, { type: "text", text: `Already saved (skip these): ${[...existing].join(", ")}\n\nThe passage is the article text in this screenshot.` }]
-      : `Already saved (skip these): ${[...existing].join(", ")}\n\n<passage>\n${text}\n</passage>`,
+      ? [image, { type: "text", text: "The passage is the article text in this screenshot." }]
+      : `<passage>\n${text}\n</passage>`,
   }],
 });
 
@@ -212,16 +212,19 @@ const result = JSON.parse(response.content.find((b) => b.type === "text").text);
 const newEntries = [];
 const sections = [];
 for (const p of result.paragraphs) {
-  const kept = [];
+  const shown = [];
   for (const e of p.entries) {
     const key = e.term.trim().toLowerCase();
-    if (!key || existing.has(key) || e.examples.length !== 3) continue;
-    existing.add(key);
-    const entry = toEntry(e);
-    newEntries.push(entry);
-    kept.push(entry);
+    if (!key) continue;
+    // Show every expression; save only new, well-formed ones.
+    const isNew = !existing.has(key) && e.examples.length === 3;
+    if (isNew) {
+      existing.add(key);
+      newEntries.push(toEntry(e));
+    }
+    shown.push({ ...e, tag: isNew ? "" : " (저장됨)" });
   }
-  const list = kept.map((e) => `• ${e.term} — ${e.meaning}${e.note ? `\n  ${e.note}` : ""}`).join("\n");
+  const list = shown.map((e) => `• ${e.term.trim()}${e.tag} — ${e.meaning}${e.note ? `\n  ${e.note}` : ""}`).join("\n");
   sections.push(p.translation.trim() + (list ? `\n\n📌 표현\n${list}` : ""));
 }
 
