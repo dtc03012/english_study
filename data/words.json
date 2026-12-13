@@ -21381,5 +21381,89 @@
       }
     ],
     "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "outperform",
+    "meaning": "(동) ~보다 실적이 좋다, 능가하다",
+    "note": "기사 제목에서는 가치주가 고성장 기업보다 수익률이 더 좋다는 뜻으로 쓰였습니다. beat와 비슷합니다.",
+    "examples": [
+      {
+        "en": "Our team outperformed all the others this year.",
+        "ko": "우리 팀은 올해 다른 모든 팀보다 좋은 성과를 냈다."
+      },
+      {
+        "en": "Small companies sometimes outperform big ones.",
+        "ko": "작은 회사들이 가끔 큰 회사들보다 더 좋은 성과를 낸다."
+      },
+      {
+        "en": "She outperformed everyone in the exam.",
+        "ko": "그녀는 시험에서 모두를 능가했다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "idiom",
+    "term": "pile into",
+    "meaning": "~로 우르르 몰려들다",
+    "note": "여기서는 투자자들이 특정 주식에 한꺼번에 돈을 넣는다는 뜻입니다. 원래는 많은 사람이 차 등에 빽빽이 올라타는 의미입니다.",
+    "examples": [
+      {
+        "en": "Everyone piled into the small car.",
+        "ko": "모두가 그 작은 차에 우르르 올라탔다."
+      },
+      {
+        "en": "Fans piled into the stadium early.",
+        "ko": "팬들이 일찍부터 경기장으로 몰려들었다."
+      },
+      {
+        "en": "Investors piled into gold last year.",
+        "ko": "작년에 투자자들이 금으로 몰려들었다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "unravel",
+    "meaning": "(동) 풀리다, 무너지기 시작하다",
+    "note": "여기서는 AI 관련 투자 흐름이 흔들리며 무너진다는 뜻입니다. 계획이나 상황이 와해될 때 씁니다.",
+    "examples": [
+      {
+        "en": "Their plan began to unravel quickly.",
+        "ko": "그들의 계획은 빠르게 무너지기 시작했다."
+      },
+      {
+        "en": "The sweater started to unravel.",
+        "ko": "스웨터가 풀리기 시작했다."
+      },
+      {
+        "en": "The story unraveled when he lied.",
+        "ko": "그가 거짓말을 하자 이야기가 무너졌다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "stalwart",
+    "meaning": "(명) 변함없이 믿을 만한 구성원, 핵심 기업",
+    "note": "여기서는 오래된 전통 산업의 든든한 대기업을 가리킵니다.",
+    "examples": [
+      {
+        "en": "He is a stalwart of the local club.",
+        "ko": "그는 그 지역 클럽의 든든한 일원이다."
+      },
+      {
+        "en": "The bank is a stalwart of the industry.",
+        "ko": "그 은행은 업계의 믿음직한 대표 주자다."
+      },
+      {
+        "en": "She remained a party stalwart for decades.",
+        "ko": "그녀는 수십 년간 당의 충실한 핵심 인물이었다."
+      }
+    ],
+    "added": "2026-12-13"
   }
 ]
