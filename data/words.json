@@ -21465,5 +21465,215 @@
       }
     ],
     "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "carnage",
+    "meaning": "(명) 대학살, 참사 (시장에서는 대폭락)",
+    "note": "원래 '대학살'이라는 뜻이지만 기사에서는 AI 주식의 급락 상황을 비유적으로 표현했습니다.",
+    "examples": [
+      {
+        "en": "The stock market carnage wiped out my savings.",
+        "ko": "주식시장의 대폭락으로 내 저축이 날아갔다."
+      },
+      {
+        "en": "The accident left carnage on the highway.",
+        "ko": "그 사고로 고속도로가 아수라장이 되었다."
+      },
+      {
+        "en": "Investors watched the carnage in disbelief.",
+        "ko": "투자자들은 믿기지 않는 듯 참사를 지켜봤다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "profit off",
+    "meaning": "~로 이익을 얻다",
+    "note": "기사에서는 AI 주식 폭락 덕분에 가치주가 수익을 낸다는 뜻입니다. profit from과 비슷합니다.",
+    "examples": [
+      {
+        "en": "Some people profit off other people's mistakes.",
+        "ko": "어떤 사람들은 다른 사람의 실수로 이익을 본다."
+      },
+      {
+        "en": "The company profited off the new trend.",
+        "ko": "그 회사는 새 트렌드로 이익을 얻었다."
+      },
+      {
+        "en": "He tried to profit off his fame.",
+        "ko": "그는 자신의 명성으로 돈을 벌려고 했다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "undervalued",
+    "meaning": "(형) 저평가된",
+    "note": "실제 가치보다 낮게 평가된 것을 말합니다. 기사에서는 가치주의 특징을 설명합니다.",
+    "examples": [
+      {
+        "en": "I think this player is undervalued.",
+        "ko": "이 선수는 저평가되어 있다고 생각한다."
+      },
+      {
+        "en": "Many teachers feel undervalued.",
+        "ko": "많은 교사들이 제대로 인정받지 못한다고 느낀다."
+      },
+      {
+        "en": "The house was undervalued by the bank.",
+        "ko": "그 집은 은행에서 저평가되었다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "outstrip",
+    "meaning": "(동) 능가하다, 앞지르다",
+    "note": "기사에서는 가치지수가 성장지수를 앞섰다는 뜻입니다. outperform과 비슷합니다.",
+    "examples": [
+      {
+        "en": "Demand has outstripped supply.",
+        "ko": "수요가 공급을 넘어섰다."
+      },
+      {
+        "en": "She outstripped all her classmates.",
+        "ko": "그녀는 모든 반 친구들을 앞질렀다."
+      },
+      {
+        "en": "Sales outstripped our expectations.",
+        "ko": "매출이 우리 기대를 넘어섰다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "by the widest margin",
+    "meaning": "가장 큰 격차로",
+    "note": "margin은 차이/격차입니다. 기사에서는 2000년 이후 가장 큰 차이로 앞선다는 뜻입니다.",
+    "examples": [
+      {
+        "en": "She won by the widest margin in history.",
+        "ko": "그녀는 역대 가장 큰 표차로 이겼다."
+      },
+      {
+        "en": "Our team lost by a narrow margin.",
+        "ko": "우리 팀은 근소한 차이로 졌다."
+      },
+      {
+        "en": "The bill passed by a wide margin.",
+        "ko": "그 법안은 큰 표차로 통과됐다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "seek protection from",
+    "meaning": "~로부터 보호를 구하다",
+    "note": "기사에서는 투자자들이 AI 주식 폭락의 위험에서 벗어나려는 상황입니다.",
+    "examples": [
+      {
+        "en": "They sought protection from the storm.",
+        "ko": "그들은 폭풍을 피할 곳을 찾았다."
+      },
+      {
+        "en": "Animals seek protection from the heat.",
+        "ko": "동물들은 더위를 피할 곳을 찾는다."
+      },
+      {
+        "en": "He sought protection from creditors.",
+        "ko": "그는 채권자로부터 보호를 구했다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "so-called",
+    "meaning": "(형) 이른바, 소위",
+    "note": "기사에서는 '이른바 실물경제 기업'이라는 뜻입니다. 때로 의심을 담아 쓰기도 합니다.",
+    "examples": [
+      {
+        "en": "The so-called experts were wrong.",
+        "ko": "이른바 전문가들이 틀렸다."
+      },
+      {
+        "en": "This is the so-called golden rule.",
+        "ko": "이것이 이른바 황금률이다."
+      },
+      {
+        "en": "His so-called friends left him.",
+        "ko": "그의 소위 친구들은 그를 떠났다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "be dominated by",
+    "meaning": "~가 지배하다, 주도하다",
+    "note": "기사에서는 가치지수가 실물경제 기업들로 채워져 있다는 뜻입니다.",
+    "examples": [
+      {
+        "en": "The market is dominated by a few big firms.",
+        "ko": "시장은 몇몇 대기업이 지배한다."
+      },
+      {
+        "en": "The meeting was dominated by one person.",
+        "ko": "회의는 한 사람이 주도했다."
+      },
+      {
+        "en": "The news was dominated by the storm.",
+        "ko": "뉴스는 폭풍 소식으로 가득했다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "alternative",
+    "meaning": "(명) 대안",
+    "note": "기사에서는 비싼 성장주의 대안으로 가치주를 말합니다. alternative to ~ 형태로 씁니다.",
+    "examples": [
+      {
+        "en": "Is there an alternative to this plan?",
+        "ko": "이 계획의 대안이 있나요?"
+      },
+      {
+        "en": "Biking is a cheap alternative to driving.",
+        "ko": "자전거는 운전의 값싼 대안이다."
+      },
+      {
+        "en": "We have no alternative.",
+        "ko": "우리에겐 대안이 없다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "advocate for",
+    "meaning": "~을 옹호하다, 지지하다",
+    "note": "기사에서는 버핏이 가치주의 장기 성과를 옹호했다는 뜻입니다.",
+    "examples": [
+      {
+        "en": "She advocates for children's rights.",
+        "ko": "그녀는 아동 권리를 옹호한다."
+      },
+      {
+        "en": "They advocate for cleaner energy.",
+        "ko": "그들은 더 깨끗한 에너지를 지지한다."
+      },
+      {
+        "en": "He advocated for a shorter workweek.",
+        "ko": "그는 주당 근무시간 단축을 지지했다."
+      }
+    ],
+    "added": "2026-12-13"
   }
 ]
