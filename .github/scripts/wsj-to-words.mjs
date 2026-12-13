@@ -68,32 +68,41 @@ if (!text) {
 const words = JSON.parse(fs.readFileSync(WORDS, "utf8"));
 const existing = new Set(words.map((w) => w.term.toLowerCase()));
 
-const schema = {
+const entrySchema = {
   type: "object",
   additionalProperties: false,
-  required: ["translation", "entries"],
+  required: ["type", "term", "meaning", "note", "examples"],
   properties: {
-    translation: { type: "string" },
-    entries: {
+    type: { type: "string", enum: ["word", "idiom", "phrase"] },
+    term: { type: "string" },
+    meaning: { type: "string" },
+    note: { type: "string" },
+    examples: {
       type: "array",
       items: {
         type: "object",
         additionalProperties: false,
-        required: ["type", "term", "meaning", "note", "examples"],
+        required: ["en", "ko"],
+        properties: { en: { type: "string" }, ko: { type: "string" } },
+      },
+    },
+  },
+};
+
+const schema = {
+  type: "object",
+  additionalProperties: false,
+  required: ["paragraphs"],
+  properties: {
+    paragraphs: {
+      type: "array",
+      items: {
+        type: "object",
+        additionalProperties: false,
+        required: ["translation", "entries"],
         properties: {
-          type: { type: "string", enum: ["word", "idiom", "phrase"] },
-          term: { type: "string" },
-          meaning: { type: "string" },
-          note: { type: "string" },
-          examples: {
-            type: "array",
-            items: {
-              type: "object",
-              additionalProperties: false,
-              required: ["en", "ko"],
-              properties: { en: { type: "string" }, ko: { type: "string" } },
-            },
-          },
+          translation: { type: "string" },
+          entries: { type: "array", items: entrySchema },
         },
       },
     },
@@ -101,9 +110,9 @@ const schema = {
 };
 
 const system = `You help a Korean learner read Wall Street Journal articles.
-Given a passage (as text, or as a screenshot of the WSJ app: read only the article text and ignore menus, ads, and other UI), return:
-1. "translation": a natural Korean translation of the passage, sentence by sentence (each English sentence on its own line followed by its Korean translation on the next line, blank line between pairs).
-2. "entries": up to 8 words, idioms/phrasal verbs, or useful phrases from the passage worth studying for an intermediate learner. Skip very basic words and anything in the already-saved list.
+Given a passage (as text, or as a screenshot of the WSJ app: read only the article text and ignore menus, ads, and other UI), return "paragraphs": one item per paragraph of the passage, in order. For each paragraph:
+1. "translation": a natural Korean translation of that paragraph, sentence by sentence (each English sentence on its own line followed by its Korean translation on the next line, blank line between pairs).
+2. "entries": up to 3 words, idioms/phrasal verbs, or useful phrases used in that paragraph worth studying for an intermediate learner (can be empty). Skip very basic words, anything in the already-saved list, and anything already listed for an earlier paragraph.
    - type: "word", "idiom" (idioms and phrasal verbs), or "phrase" (useful collocations/sentence patterns that are not idioms).
    - term: base/dictionary form (e.g. "rein in", not "reined in").
    - meaning: Korean meaning; for words start with the part of speech, e.g. "(형)", "(동)", "(명)".
@@ -134,15 +143,22 @@ const result = JSON.parse(response.content.find((b) => b.type === "text").text);
 
 const added = new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Seoul" }); // YYYY-MM-DD
 const newEntries = [];
-for (const e of result.entries) {
-  const key = e.term.trim().toLowerCase();
-  if (!key || existing.has(key) || e.examples.length !== 3) continue;
-  existing.add(key);
-  const entry = { type: e.type, term: e.term.trim(), meaning: e.meaning };
-  if (e.note) entry.note = e.note;
-  entry.examples = e.examples;
-  entry.added = added;
-  newEntries.push(entry);
+const sections = [];
+for (const p of result.paragraphs) {
+  const kept = [];
+  for (const e of p.entries) {
+    const key = e.term.trim().toLowerCase();
+    if (!key || existing.has(key) || e.examples.length !== 3) continue;
+    existing.add(key);
+    const entry = { type: e.type, term: e.term.trim(), meaning: e.meaning };
+    if (e.note) entry.note = e.note;
+    entry.examples = e.examples;
+    entry.added = added;
+    newEntries.push(entry);
+    kept.push(entry);
+  }
+  const list = kept.map((e) => `• ${e.term} — ${e.meaning}${e.note ? `\n  ${e.note}` : ""}`).join("\n");
+  sections.push(p.translation.trim() + (list ? `\n\n📌 표현\n${list}` : ""));
 }
 
 if (newEntries.length) {
@@ -151,10 +167,4 @@ if (newEntries.length) {
 const terms = newEntries.map((e) => e.term).join(", ");
 fs.appendFileSync(process.env.GITHUB_OUTPUT || "/dev/null", `terms=${terms}\n`);
 
-const list = newEntries
-  .map((e) => `• ${e.term} — ${e.meaning}${e.note ? `\n  ${e.note}` : ""}`)
-  .join("\n");
-await notify(
-  "WSJ 해석",
-  `${result.translation.trim()}\n\n📌 저장한 표현\n${list || "(새 표현 없음)"}`,
-);
+await notify("WSJ 해석", sections.join("\n\n━━━━━━━━\n\n"));
