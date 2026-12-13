@@ -21864,5 +21864,131 @@
       }
     ],
     "added": "2026-12-13"
+  },
+  {
+    "type": "idiom",
+    "term": "seek shelter from",
+    "meaning": "~로부터 피난처를 찾다",
+    "note": "비유적으로 위험을 피할 안전한 곳을 찾는 뜻. 여기서는 투자자들이 AI 급락 위험을 피해 가치주로 몰린다는 의미.",
+    "examples": [
+      {
+        "en": "We sought shelter from the rain under a tree.",
+        "ko": "우리는 나무 아래에서 비를 피했다."
+      },
+      {
+        "en": "Many people seek shelter from the heat in malls.",
+        "ko": "많은 사람들이 더위를 피해 쇼핑몰로 간다."
+      },
+      {
+        "en": "Investors often seek shelter from market swings in bonds.",
+        "ko": "투자자들은 흔히 시장 변동을 피해 채권으로 피신한다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "holdings",
+    "meaning": "(명) 보유 자산, 보유 지분",
+    "note": "주로 복수형. 여기서는 버크셔가 가진 사업·투자 자산을 가리킴.",
+    "examples": [
+      {
+        "en": "The fund's largest holdings are in technology.",
+        "ko": "그 펀드의 최대 보유 자산은 기술주다."
+      },
+      {
+        "en": "She sold most of her holdings last year.",
+        "ko": "그녀는 작년에 보유 자산 대부분을 팔았다."
+      },
+      {
+        "en": "The company has holdings in several countries.",
+        "ko": "그 회사는 여러 나라에 자산을 보유하고 있다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "contribute to",
+    "meaning": "~에 기여하다, ~의 원인이 되다",
+    "note": "좋은 일과 나쁜 일 모두에 쓰임. 여기서는 시장 역학이 가치주 상승에 일조했다는 뜻.",
+    "examples": [
+      {
+        "en": "Stress can contribute to health problems.",
+        "ko": "스트레스는 건강 문제의 원인이 될 수 있다."
+      },
+      {
+        "en": "Everyone contributed to the project's success.",
+        "ko": "모두가 프로젝트 성공에 기여했다."
+      },
+      {
+        "en": "Lower prices contributed to higher sales.",
+        "ko": "가격 인하가 매출 증가에 기여했다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "sit alongside",
+    "meaning": "~와 나란히 놓이다",
+    "note": "서로 다른 것이 함께 존재함을 나타냄. 여기서는 기술주가 전통 산업주와 같은 범주에 속한다는 의미.",
+    "examples": [
+      {
+        "en": "Modern shops sit alongside old temples here.",
+        "ko": "여기서는 현대적인 가게가 오래된 사찰과 나란히 있다."
+      },
+      {
+        "en": "Her photo sits alongside her father's on the shelf.",
+        "ko": "그녀의 사진이 선반 위 아버지 사진 옆에 놓여 있다."
+      },
+      {
+        "en": "Cheap brands sit alongside luxury ones in the store.",
+        "ko": "그 매장에는 저가 브랜드가 명품 브랜드와 나란히 진열돼 있다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "bulletproof",
+    "meaning": "(형) 방탄의, 절대 실패하지 않는",
+    "note": "비유적으로 '결점 없는, 무너지지 않는'의 뜻. 여기서는 가치주 랠리도 안전하지 않다는 의미.",
+    "examples": [
+      {
+        "en": "No plan is completely bulletproof.",
+        "ko": "어떤 계획도 완벽히 안전하지는 않다."
+      },
+      {
+        "en": "The police wore bulletproof vests.",
+        "ko": "경찰은 방탄조끼를 입었다."
+      },
+      {
+        "en": "His excuse wasn't bulletproof.",
+        "ko": "그의 변명은 빈틈이 없지 않았다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "leave A with B",
+    "meaning": "A에게 B를 남기다",
+    "note": "어떤 사건의 결과 상태를 나타냄. 여기서는 매도세가 S&P 500에 상승 종목 29개만 남겼다는 뜻.",
+    "examples": [
+      {
+        "en": "The storm left us with no power.",
+        "ko": "폭풍으로 우리는 전기가 끊겼다."
+      },
+      {
+        "en": "The trip left me with great memories.",
+        "ko": "그 여행은 나에게 좋은 추억을 남겼다."
+      },
+      {
+        "en": "The deal left the firm with huge debts.",
+        "ko": "그 거래로 회사에는 막대한 빚이 남았다."
+      }
+    ],
+    "added": "2026-12-13"
   }
 ]
