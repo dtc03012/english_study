@@ -1,6 +1,8 @@
 // Called by .github/workflows/wsj-to-words.yml.
 // Input: client_payload.text of the repository_dispatch event (read from the event file,
 // not an env var, because Actions logs show step env values and this repo is public).
+// With no text, the latest screenshot uploaded to the ntfy topic "<NTFY_TOPIC>-inbox"
+// in the last 10 minutes is used instead.
 // - Sends the Korean translation to the phone via ntfy (never written to the repo or logs).
 // - Appends new words/idioms/phrases to data/words.json.
 // - Writes the added terms to $GITHUB_OUTPUT as `terms`.
@@ -35,9 +37,32 @@ async function notify(title, message) {
   }
 }
 
-if (!text || /^https?:\/\/\S+$/.test(text)) {
+if (/^https?:\/\/\S+$/.test(text)) {
   await notify("WSJ 해석 실패", "본문이 없어요. 링크가 아니라 기사 문단을 선택해서 공유해 주세요.");
   process.exit(0);
+}
+
+// Screenshot mode: find the newest image attachment in the inbox topic.
+let image = null;
+if (!text) {
+  const res = await fetch(`https://ntfy.sh/${process.env.NTFY_TOPIC}-inbox/json?poll=1&since=10m`);
+  if (!res.ok) throw new Error(`ntfy inbox failed: ${res.status}`);
+  const att = (await res.text()).split("\n").filter(Boolean).map((l) => JSON.parse(l))
+    .filter((m) => m.event === "message" && m.attachment?.type?.startsWith("image/")
+      && m.attachment.url.startsWith("https://ntfy.sh/file/"))
+    .at(-1)?.attachment;
+  if (!att) {
+    await notify("WSJ 해석 실패", "최근 10분 안에 올라온 스크린샷이 없어요.");
+    process.exit(0);
+  }
+  const img = await fetch(att.url);
+  if (!img.ok) throw new Error(`screenshot download failed: ${img.status}`);
+  const data = Buffer.from(await img.arrayBuffer()).toString("base64");
+  if (data.length > 5 * 1024 * 1024) {
+    await notify("WSJ 해석 실패", "스크린샷이 너무 커요 (5MB 초과).");
+    process.exit(0);
+  }
+  image = { type: "image", source: { type: "base64", media_type: att.type, data } };
 }
 
 const words = JSON.parse(fs.readFileSync(WORDS, "utf8"));
@@ -76,7 +101,7 @@ const schema = {
 };
 
 const system = `You help a Korean learner read Wall Street Journal articles.
-Given a passage, return:
+Given a passage (as text, or as a screenshot of the WSJ app: read only the article text and ignore menus, ads, and other UI), return:
 1. "translation": a natural Korean translation of the passage, sentence by sentence (each English sentence on its own line followed by its Korean translation on the next line, blank line between pairs).
 2. "entries": up to 8 words, idioms/phrasal verbs, or useful phrases from the passage worth studying for an intermediate learner. Skip very basic words and anything in the already-saved list.
    - type: "word", "idiom" (idioms and phrasal verbs), or "phrase" (useful collocations/sentence patterns that are not idioms).
@@ -95,7 +120,9 @@ const response = await client.beta.messages.create({
   system,
   messages: [{
     role: "user",
-    content: `Already saved (skip these): ${[...existing].join(", ")}\n\n<passage>\n${text}\n</passage>`,
+    content: image
+      ? [image, { type: "text", text: `Already saved (skip these): ${[...existing].join(", ")}\n\nThe passage is the article text in this screenshot.` }]
+      : `Already saved (skip these): ${[...existing].join(", ")}\n\n<passage>\n${text}\n</passage>`,
   }],
 });
 
