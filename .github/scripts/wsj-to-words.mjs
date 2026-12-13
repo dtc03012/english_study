@@ -49,14 +49,19 @@ let image = null;
 if (!text && !word) {
   const res = await fetch(`https://ntfy.sh/${process.env.NTFY_TOPIC}-inbox/json?poll=1&since=10m`);
   if (!res.ok) throw new Error(`ntfy inbox failed: ${res.status}`);
-  const att = (await res.text()).split("\n").filter(Boolean).map((l) => JSON.parse(l))
-    .filter((m) => m.event === "message" && m.attachment?.type?.startsWith("image/")
-      && m.attachment.url.startsWith("https://ntfy.sh/file/"))
-    .at(-1)?.attachment;
-  if (!att) {
+  const msgs = (await res.text()).split("\n").filter(Boolean).map((l) => JSON.parse(l))
+    .filter((m) => m.event === "message");
+  const latest = msgs.filter((m) => m.attachment?.type?.startsWith("image/")
+    && m.attachment.url.startsWith("https://ntfy.sh/file/")).at(-1);
+  if (!latest) {
     await notify("WSJ 해석 실패", "최근 10분 안에 올라온 스크린샷이 없어요.");
     process.exit(0);
   }
+  // The phone can fire twice for one screenshot; skip an image an earlier run already took.
+  if (msgs.some((m) => m.message === `done:${latest.id}`)) process.exit(0);
+  const done = await fetch(`https://ntfy.sh/${process.env.NTFY_TOPIC}-inbox`, { method: "POST", body: `done:${latest.id}` });
+  if (!done.ok) throw new Error(`ntfy inbox mark failed: ${done.status}`);
+  const att = latest.attachment;
   const img = await fetch(att.url);
   if (!img.ok) throw new Error(`screenshot download failed: ${img.status}`);
   const data = Buffer.from(await img.arrayBuffer()).toString("base64");
@@ -184,10 +189,11 @@ const schema = {
 const system = `You help a Korean learner read Wall Street Journal articles.
 Given a passage (as text, or as a screenshot of the WSJ app: read only the article text and ignore menus, ads, and other UI), return "paragraphs": one item per paragraph of the passage, in order. For each paragraph:
 1. "translation": a natural Korean translation of that paragraph, sentence by sentence (each English sentence on its own line followed by its Korean translation on the next line, blank line between pairs).
-2. "entries": every idiom, phrasal verb, or useful expression used in that paragraph that fits this level, chosen for a learner between beginner and intermediate level (about CEFR A2-B1): common, reusable expressions they probably don't know yet. Prefer idioms/phrasal verbs/collocations over single words. Skip trivial words (e.g. "go", "big"), rare or advanced vocabulary, jargon, proper nouns, and anything already listed for an earlier paragraph. Include expressions even if the learner may already have saved them. Can be empty.
+2. "entries": every idiom, phrasal verb, or useful expression used in that paragraph that fits this level, chosen for a learner between beginner and intermediate level (about CEFR A2-B1): common, reusable expressions they probably don't know yet. Prefer idioms/phrasal verbs/collocations over single words. Skip trivial words (e.g. "go", "big"), rare or advanced vocabulary, jargon, proper nouns, and anything already listed for an earlier paragraph. Include expressions even if they are in the already-saved list; if an expression is in that list (even in a different form, e.g. \"refer to as\" vs \"refer to A as B\"), use the saved term exactly as written there. Can be empty.
 ${ENTRY_RULES}
    - In "note", also mention how it is used in this passage.`;
 
+const savedList = `Already saved: ${words.map((w) => w.term).join(" | ")}`;
 const response = await client.beta.messages.create({
   model: "claude-sonnet-5-5",
   max_tokens: 16000,
@@ -198,8 +204,8 @@ const response = await client.beta.messages.create({
   messages: [{
     role: "user",
     content: image
-      ? [image, { type: "text", text: "The passage is the article text in this screenshot." }]
-      : `<passage>\n${text}\n</passage>`,
+      ? [image, { type: "text", text: `${savedList}\n\nThe passage is the article text in this screenshot.` }]
+      : `${savedList}\n\n<passage>\n${text}\n</passage>`,
   }],
 });
 
