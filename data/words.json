@@ -21213,5 +21213,152 @@
       }
     ],
     "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "close ties to",
+    "meaning": "~와의 긴밀한 관계",
+    "note": "본문에서는 러시아와의 긴밀한 관계를 뜻함. 'ties with'도 가능.",
+    "examples": [
+      {
+        "en": "The company has close ties to local farmers.",
+        "ko": "그 회사는 지역 농부들과 긴밀한 관계를 맺고 있다."
+      },
+      {
+        "en": "She has close ties to her hometown.",
+        "ko": "그녀는 고향과 깊은 유대가 있다."
+      },
+      {
+        "en": "The two countries have close ties.",
+        "ko": "두 나라는 긴밀한 관계다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "refer to A as B",
+    "meaning": "A를 B라고 부르다",
+    "note": "본문에서는 EU를 '기술관료적'이라 부른다는 의미.",
+    "examples": [
+      {
+        "en": "People refer to him as the king of pop.",
+        "ko": "사람들은 그를 팝의 황제라고 부른다."
+      },
+      {
+        "en": "I often refer to this app as my second brain.",
+        "ko": "나는 이 앱을 내 두 번째 뇌라고 부르곤 한다."
+      },
+      {
+        "en": "They refer to the area as Little Italy.",
+        "ko": "그들은 그 지역을 리틀 이탈리아라고 부른다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "on someone's part",
+    "meaning": "~의 쪽에서, ~의 입장에서",
+    "note": "본문에서는 르펜 쪽에서의 실용주의 변화를 의미.",
+    "examples": [
+      {
+        "en": "There was a misunderstanding on my part.",
+        "ko": "제 쪽에서 오해가 있었어요."
+      },
+      {
+        "en": "It was a mistake on their part.",
+        "ko": "그건 그들의 실수였다."
+      },
+      {
+        "en": "It takes patience on your part.",
+        "ko": "당신 쪽의 인내가 필요하다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "point to",
+    "meaning": "~을 (증거로) 가리키다, 언급하다",
+    "note": "본문에서는 르펜의 로마 방문을 근거로 든다는 뜻.",
+    "examples": [
+      {
+        "en": "Experts point to rising costs as the cause.",
+        "ko": "전문가들은 비용 상승을 원인으로 꼽는다."
+      },
+      {
+        "en": "She pointed to the map.",
+        "ko": "그녀는 지도를 가리켰다."
+      },
+      {
+        "en": "All signs point to a win.",
+        "ko": "모든 징후가 승리를 가리킨다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "idiom",
+    "term": "face a crisis",
+    "meaning": "위기에 직면하다",
+    "note": "본문에서는 유럽이 역사적 위기에 직면했다는 뜻.",
+    "examples": [
+      {
+        "en": "The company is facing a financial crisis.",
+        "ko": "그 회사는 재정 위기에 직면해 있다."
+      },
+      {
+        "en": "We face a tough choice.",
+        "ko": "우리는 어려운 선택에 직면해 있다."
+      },
+      {
+        "en": "Many towns face a water shortage.",
+        "ko": "많은 마을이 물 부족에 직면해 있다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "guardian",
+    "meaning": "(명) 수호자, 보호자",
+    "note": "본문에서는 가치의 수호자라는 비유적 의미.",
+    "examples": [
+      {
+        "en": "She is the guardian of her younger brother.",
+        "ko": "그녀는 남동생의 보호자다."
+      },
+      {
+        "en": "Teachers are guardians of knowledge.",
+        "ko": "교사는 지식의 수호자다."
+      },
+      {
+        "en": "The dog acts as a guardian of the house.",
+        "ko": "그 개는 집의 수호자 역할을 한다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "illuminate",
+    "meaning": "(동) 밝히다, 비추다",
+    "note": "본문에서는 가치가 세상을 비춘다는 비유. 설명하다는 뜻도 있음.",
+    "examples": [
+      {
+        "en": "Candles illuminated the room.",
+        "ko": "촛불이 방을 밝혔다."
+      },
+      {
+        "en": "The study illuminates the problem.",
+        "ko": "그 연구는 문제를 분명히 보여준다."
+      },
+      {
+        "en": "Lights illuminate the bridge at night.",
+        "ko": "밤에는 조명이 다리를 비춘다."
+      }
+    ],
+    "added": "2026-12-13"
   }
 ]
