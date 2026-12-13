@@ -22368,5 +22368,515 @@
       }
     ],
     "added": "2026-12-13"
+  },
+  {
+    "type": "idiom",
+    "term": "a house of cards",
+    "meaning": "사상누각, 언제 무너질지 모르는 구조",
+    "note": "카드로 쌓은 집처럼 기반이 약해 쉽게 무너지는 계획, 조직, 정부를 말합니다. 뉴스에서 연정이나 금융 구조를 비판할 때 씁니다.",
+    "examples": [
+      {
+        "en": "The coalition turned out to be a house of cards.",
+        "ko": "그 연정은 사상누각이었던 것으로 드러났다."
+      },
+      {
+        "en": "His business was a house of cards built on debt.",
+        "ko": "그의 사업은 빚 위에 쌓은 사상누각이었다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "idiom",
+    "term": "fall apart at the seams",
+    "meaning": "산산이 무너지다, 엉망이 되다",
+    "note": "옷의 솔기가 터지는 데서 나왔습니다. 계획, 관계, 조직이 완전히 무너질 때 씁니다. come apart at the seams라고도 합니다.",
+    "examples": [
+      {
+        "en": "The government fell apart at the seams over the budget.",
+        "ko": "정부는 예산 문제로 산산이 무너졌다."
+      },
+      {
+        "en": "I felt like my life was falling apart at the seams.",
+        "ko": "내 삶이 산산조각 나는 것 같았어."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "idiom",
+    "term": "the buck stops here",
+    "meaning": "최종 책임은 내가 진다",
+    "note": "트루먼 대통령의 좌우명으로 유명합니다. 책임을 남에게 넘기지 않겠다는 리더의 말입니다. 앱의 pass the buck(책임을 떠넘기다)과 반대되는 표현입니다.",
+    "examples": [
+      {
+        "en": "As the manager, the buck stops with me.",
+        "ko": "관리자로서 최종 책임은 내게 있다."
+      },
+      {
+        "en": "'The buck stops here,' the CEO said after the mistake.",
+        "ko": "실수 이후 CEO는 '책임은 내가 진다'고 말했다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "idiom",
+    "term": "the final nail in the coffin",
+    "meaning": "결정타, 마지막 일격",
+    "note": "관에 박는 마지막 못처럼, 이미 기울던 일을 완전히 끝장내는 사건을 말합니다. 뉴스와 비즈니스에서 흔합니다.",
+    "examples": [
+      {
+        "en": "The budget fight was the final nail in the coffin for the government.",
+        "ko": "예산 싸움이 그 정부에 결정타가 됐다."
+      },
+      {
+        "en": "Losing their biggest client was the final nail in the coffin.",
+        "ko": "최대 고객을 잃은 게 마지막 일격이었다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "idiom",
+    "term": "a done deal",
+    "meaning": "확정된 일, 이미 끝난 일",
+    "note": "더 이상 바뀌지 않는 결정이나 합의를 말합니다. It's not a done deal yet.(아직 확정된 건 아니야)처럼 부정형으로도 자주 씁니다.",
+    "examples": [
+      {
+        "en": "The merger is a done deal.",
+        "ko": "그 합병은 확정됐다."
+      },
+      {
+        "en": "Don't celebrate yet. It's not a done deal.",
+        "ko": "아직 축하하지 마. 확정된 거 아니야."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "idiom",
+    "term": "cross the finish line",
+    "meaning": "결승선을 통과하다, 끝까지 해내다",
+    "note": "경주에서 나온 말로, 프로젝트나 협상, 법안을 마무리할 때 씁니다. get something across the finish line(~을 끝까지 마무리하다)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "Congress finally got the bill across the finish line.",
+        "ko": "의회는 마침내 그 법안을 마무리했다."
+      },
+      {
+        "en": "We're almost there. Let's cross the finish line together.",
+        "ko": "거의 다 왔어. 같이 끝까지 가자."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "idiom",
+    "term": "in the black",
+    "meaning": "흑자인",
+    "note": "장부에 흑자를 검은 잉크로 적던 데서 나왔습니다. 반대는 in the red(적자인)입니다(앱에 저장됨). 회사나 개인의 재정 상태를 말할 때 씁니다.",
+    "examples": [
+      {
+        "en": "The company is finally back in the black.",
+        "ko": "그 회사는 마침내 흑자로 돌아섰다."
+      },
+      {
+        "en": "We ended the year in the black.",
+        "ko": "우리는 흑자로 한 해를 마감했다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "idiom",
+    "term": "tighten one's belt",
+    "meaning": "허리띠를 졸라매다, 긴축하다",
+    "note": "돈을 아끼고 지출을 줄일 때 씁니다. 한국어 표현과 거의 같습니다. 정부 긴축이나 가계 절약 모두에 씁니다. 비슷한 말로 cut back이 있습니다.",
+    "examples": [
+      {
+        "en": "Families are tightening their belts as prices rise.",
+        "ko": "물가가 오르면서 가정들이 허리띠를 졸라매고 있다."
+      },
+      {
+        "en": "The government asked ministries to tighten their belts.",
+        "ko": "정부는 부처들에 긴축을 요구했다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "idiom",
+    "term": "go down in flames",
+    "meaning": "처참하게 실패하다",
+    "note": "불길에 휩싸여 추락하는 데서 나왔습니다. 계획이나 법안, 사업이 크게 실패할 때 씁니다. 캐주얼에서 중립적인 표현입니다.",
+    "examples": [
+      {
+        "en": "The proposal went down in flames.",
+        "ko": "그 제안은 처참하게 실패했다."
+      },
+      {
+        "en": "His comeback attempt went down in flames.",
+        "ko": "그의 재기 시도는 완전히 실패했다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "idiom",
+    "term": "throw caution to the wind",
+    "meaning": "위험을 무릅쓰다, 과감히 하다",
+    "note": "조심성을 바람에 날려 버린다는 뜻입니다. 위험을 감수하고 대담하게 행동할 때 씁니다. 긍정적일 수도, 무모하다는 뜻일 수도 있습니다.",
+    "examples": [
+      {
+        "en": "I threw caution to the wind and booked the trip.",
+        "ko": "과감하게 그 여행을 예약해 버렸어."
+      },
+      {
+        "en": "Investors threw caution to the wind during the boom.",
+        "ko": "호황기에 투자자들은 위험을 무릅쓰고 뛰어들었다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "word",
+    "term": "collapse",
+    "meaning": "(동/명) 붕괴(하다), 무너지다",
+    "note": "정부(the government collapsed), 건물, 시장, 협상이 무너질 때 씁니다. 사람이 쓰러질 때도 씁니다(He collapsed on stage).",
+    "examples": [
+      {
+        "en": "The Belgian government collapsed over a budget dispute.",
+        "ko": "벨기에 정부가 예산 갈등으로 붕괴했다."
+      },
+      {
+        "en": "The runner collapsed after the race.",
+        "ko": "그 주자는 경주 후 쓰러졌다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "word",
+    "term": "caretaker",
+    "meaning": "(형/명) 과도(정부)의, 임시의; 관리인",
+    "note": "caretaker government(과도 정부, 임시 내각)는 새 정부가 들어설 때까지 업무만 관리하는 정부입니다. 일상에서는 관리인이나 돌보는 사람을 말합니다.",
+    "examples": [
+      {
+        "en": "The government will remain in caretaker status.",
+        "ko": "정부는 과도 정부 상태로 남는다."
+      },
+      {
+        "en": "She's the caretaker for her elderly mother.",
+        "ko": "그녀는 노모를 돌보고 있다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "word",
+    "term": "cost-cutting",
+    "meaning": "(형/명) 비용 절감(의)",
+    "note": "cost-cutting measures/budget(비용 절감 조치/긴축 예산)처럼 씁니다. 동사구는 cut costs입니다. 비슷한 말로 austerity(긴축)가 있습니다.",
+    "examples": [
+      {
+        "en": "The coalition could not agree on a cost-cutting budget.",
+        "ko": "연정은 긴축 예산에 합의하지 못했다."
+      },
+      {
+        "en": "The company announced cost-cutting measures.",
+        "ko": "그 회사는 비용 절감 조치를 발표했다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "word",
+    "term": "resignation",
+    "meaning": "(명) 사임, 사직; 체념",
+    "note": "accept/hand in one's resignation(사임을 수리하다/사표를 내다)처럼 씁니다. 동사는 resign입니다. with resignation은 '체념하며'라는 뜻입니다.",
+    "examples": [
+      {
+        "en": "The king accepted the prime minister's resignation.",
+        "ko": "국왕은 총리의 사임을 수리했다."
+      },
+      {
+        "en": "She handed in her resignation on Friday.",
+        "ko": "그녀는 금요일에 사표를 냈다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "word",
+    "term": "runoff",
+    "meaning": "(명) 결선 투표",
+    "note": "1차 투표에서 과반이 안 나왔을 때 상위 후보끼리 다시 치르는 선거입니다. a runoff election, win a runoff처럼 씁니다.",
+    "examples": [
+      {
+        "en": "Republicans won both seats in the Louisiana runoffs.",
+        "ko": "공화당이 루이지애나 결선 투표에서 두 석을 모두 차지했다."
+      },
+      {
+        "en": "The race is headed to a runoff.",
+        "ko": "그 선거는 결선 투표로 간다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "word",
+    "term": "casualties",
+    "meaning": "(명) 사상자",
+    "note": "죽거나 다친 사람을 모두 포함합니다. mass casualties(대규모 사상자), heavy casualties(많은 사상자)처럼 씁니다. 단수 casualty는 '희생자, 피해자'이고, 비유적으로 '희생된 것'도 뜻합니다.",
+    "examples": [
+      {
+        "en": "Blasts at the factory caused mass casualties.",
+        "ko": "공장 폭발로 대규모 사상자가 발생했다."
+      },
+      {
+        "en": "Small businesses were a casualty of the crisis.",
+        "ko": "소상공인들이 그 위기의 희생양이었다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "word",
+    "term": "hospitalize",
+    "meaning": "(동) 입원시키다",
+    "note": "주로 수동태 be hospitalized(입원하다)로 씁니다. 명사는 hospitalization입니다. 일상에서는 be in the hospital(입원 중이다)도 흔합니다.",
+    "examples": [
+      {
+        "en": "The boxer was hospitalized with a suspected broken jaw.",
+        "ko": "그 복서는 턱뼈 골절이 의심돼 입원했다."
+      },
+      {
+        "en": "She was hospitalized for three days.",
+        "ko": "그녀는 사흘간 입원했다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "word",
+    "term": "midterms",
+    "meaning": "(명) (미국) 중간선거; 중간고사",
+    "note": "미국 대통령 임기 중간에 치르는 의회 선거입니다(midterm elections). 학교에서는 중간고사라는 뜻이고, 기말고사는 finals입니다.",
+    "examples": [
+      {
+        "en": "The runoffs closed out the 2026 midterms.",
+        "ko": "결선 투표로 2026년 중간선거가 마무리됐다."
+      },
+      {
+        "en": "I have midterms next week.",
+        "ko": "다음 주에 중간고사 있어."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "word",
+    "term": "sever",
+    "meaning": "(동) 끊다, 단절하다",
+    "note": "관계나 연결을 끊을 때 쓰는 격식 있는 말입니다. sever ties/connections(관계/연결을 끊다)처럼 씁니다. 명사형 severance pay는 퇴직금입니다.",
+    "examples": [
+      {
+        "en": "The agency severed some state computer connections amid cyberattacks.",
+        "ko": "그 기관은 사이버 공격 속에 일부 주 컴퓨터 연결을 끊었다."
+      },
+      {
+        "en": "The two countries severed diplomatic ties.",
+        "ko": "두 나라는 외교 관계를 단절했다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "word",
+    "term": "unsettled",
+    "meaning": "(형) 확정되지 않은, 불안정한; 불안한",
+    "note": "숫자나 문제가 아직 정해지지 않았을 때 씁니다(The death toll remains unsettled). 날씨나 마음이 불안할 때도 씁니다(I feel unsettled).",
+    "examples": [
+      {
+        "en": "The exact death toll remains unsettled.",
+        "ko": "정확한 사망자 수는 아직 확정되지 않았다."
+      },
+      {
+        "en": "The news left me feeling unsettled.",
+        "ko": "그 소식에 마음이 불안해졌다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "phrase",
+    "term": "close out",
+    "meaning": "마무리하다, 끝내다",
+    "note": "행사나 기간, 시즌을 마무리할 때 씁니다. close out the year/season(한 해/시즌을 마무리하다)처럼 씁니다. 금융에서는 '포지션을 청산하다'라는 뜻입니다.",
+    "examples": [
+      {
+        "en": "The runoffs closed out the midterm elections.",
+        "ko": "결선 투표로 중간선거가 마무리됐다."
+      },
+      {
+        "en": "Let's close out the year with a team dinner.",
+        "ko": "팀 회식으로 한 해를 마무리하자."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "phrase",
+    "term": "fail to agree on",
+    "meaning": "~에 합의하지 못하다",
+    "note": "fail to + 동사는 '~하지 못하다'라는 뉴스 단골 틀입니다. fail to reach a deal(합의에 이르지 못하다), fail to show up(나타나지 않다)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "The parties failed to agree on a budget.",
+        "ko": "정당들은 예산에 합의하지 못했다."
+      },
+      {
+        "en": "He failed to show up for the meeting.",
+        "ko": "그는 회의에 나타나지 않았다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "phrase",
+    "term": "remain in place",
+    "meaning": "그대로 유지되다, 계속 시행되다",
+    "note": "규칙, 제재, 조치가 계속 유지될 때 씁니다. 업무와 뉴스에서 흔합니다. 비슷한 말로 stay in effect가 있습니다.",
+    "examples": [
+      {
+        "en": "The sanctions will remain in place.",
+        "ko": "제재는 그대로 유지된다."
+      },
+      {
+        "en": "The old rules remain in place until March.",
+        "ko": "기존 규칙은 3월까지 유지된다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "phrase",
+    "term": "in a statement",
+    "meaning": "성명에서, 발표문에서",
+    "note": "기사에서 공식 발표를 인용할 때 씁니다. said in a statement(성명에서 밝혔다), issue a statement(성명을 내다)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "The company said in a statement that it would cooperate.",
+        "ko": "회사는 성명에서 협조하겠다고 밝혔다."
+      },
+      {
+        "en": "The White House issued a statement on Sunday.",
+        "ko": "백악관이 일요일 성명을 냈다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "phrase",
+    "term": "according to sources",
+    "meaning": "소식통에 따르면",
+    "note": "정보원을 밝히지 않고 보도할 때 씁니다. sources familiar with the matter(사안을 잘 아는 소식통)도 흔합니다. 앱의 according to와 같은 계열입니다.",
+    "examples": [
+      {
+        "en": "According to sources, the deal could be announced next week.",
+        "ko": "소식통에 따르면 그 거래는 다음 주 발표될 수 있다."
+      },
+      {
+        "en": "People familiar with the matter said talks had stalled.",
+        "ko": "사안을 잘 아는 사람들은 협상이 교착됐다고 말했다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "phrase",
+    "term": "on condition of anonymity",
+    "meaning": "익명을 조건으로",
+    "note": "기사에서 이름을 밝히지 않는 조건으로 말한 취재원을 소개할 때 씁니다. spoke on condition of anonymity(익명을 조건으로 말했다)처럼 씁니다.",
+    "examples": [
+      {
+        "en": "An official spoke on condition of anonymity.",
+        "ko": "한 관리는 익명을 조건으로 말했다."
+      },
+      {
+        "en": "He agreed to talk on condition of anonymity.",
+        "ko": "그는 익명을 조건으로 인터뷰에 응했다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "phrase",
+    "term": "declined to comment",
+    "meaning": "논평을 거부했다",
+    "note": "기사에서 당사자가 답하지 않았을 때 쓰는 단골 문장입니다. did not respond to a request for comment(논평 요청에 응답하지 않았다)도 흔합니다.",
+    "examples": [
+      {
+        "en": "A spokesperson declined to comment.",
+        "ko": "대변인은 논평을 거부했다."
+      },
+      {
+        "en": "The company did not respond to a request for comment.",
+        "ko": "회사는 논평 요청에 응답하지 않았다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "phrase",
+    "term": "it remains unclear",
+    "meaning": "아직 불분명하다",
+    "note": "It remains unclear whether/how/when ~ 형태의 뉴스 단골 틀입니다. It's not yet clear ~도 같은 뜻입니다.",
+    "examples": [
+      {
+        "en": "It remains unclear when the new government will be formed.",
+        "ko": "새 정부가 언제 구성될지는 아직 불분명하다."
+      },
+      {
+        "en": "It remains unclear how many people were hurt.",
+        "ko": "몇 명이 다쳤는지는 아직 불분명하다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "phrase",
+    "term": "take place",
+    "meaning": "열리다, 일어나다",
+    "note": "행사나 사건이 열리거나 일어날 때 씁니다. 수동태로 쓰지 않습니다(was taken place는 틀림). happen은 우연한 일, take place는 예정된 행사에 더 자연스럽습니다.",
+    "examples": [
+      {
+        "en": "The summit will take place in Miami.",
+        "ko": "정상회의는 마이애미에서 열린다."
+      },
+      {
+        "en": "The wedding took place last Saturday.",
+        "ko": "결혼식은 지난 토요일에 열렸다."
+      }
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "type": "phrase",
+    "term": "at the time of writing",
+    "meaning": "이 글을 쓰는 시점에서",
+    "note": "기사나 보고서에서 정보가 바뀔 수 있음을 밝힐 때 씁니다. as of this writing도 같은 뜻입니다. 앱의 as of와 연결해서 외우세요.",
+    "examples": [
+      {
+        "en": "At the time of writing, no one had claimed responsibility.",
+        "ko": "이 글을 쓰는 시점까지 아무도 책임을 주장하지 않았다."
+      },
+      {
+        "en": "The price was $50 at the time of writing.",
+        "ko": "작성 시점 기준 가격은 50달러였다."
+      }
+    ],
+    "added": "2026-12-14"
   }
 ]
