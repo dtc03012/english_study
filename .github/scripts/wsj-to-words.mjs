@@ -1,6 +1,7 @@
 // Called by .github/workflows/wsj-to-words.yml.
 // Input: client_payload.text of the repository_dispatch event (read from the event file,
 // not an env var, because Actions logs show step env values and this repo is public).
+// With client_payload.word, looks up the typed words/idioms (comma or newline separated) instead.
 // With no text, the latest screenshot uploaded to the ntfy topic "<NTFY_TOPIC>-inbox"
 // in the last 10 minutes is used instead.
 // - Sends the Korean translation to the phone via ntfy (never written to the repo or logs).
@@ -12,6 +13,7 @@ import Anthropic from "@anthropic-ai/sdk";
 const WORDS = "data/words.json";
 const event = JSON.parse(fs.readFileSync(process.env.GITHUB_EVENT_PATH, "utf8"));
 const text = (event.client_payload?.text || "").trim();
+const word = (event.client_payload?.word || "").trim();
 
 async function notify(title, message) {
   // ntfy messages are limited to 4096 bytes; split long ones.
@@ -44,7 +46,7 @@ if (/^https?:\/\/\S+$/.test(text)) {
 
 // Screenshot mode: find the newest image attachment in the inbox topic.
 let image = null;
-if (!text) {
+if (!text && !word) {
   const res = await fetch(`https://ntfy.sh/${process.env.NTFY_TOPIC}-inbox/json?poll=1&since=10m`);
   if (!res.ok) throw new Error(`ntfy inbox failed: ${res.status}`);
   const att = (await res.text()).split("\n").filter(Boolean).map((l) => JSON.parse(l))
@@ -89,6 +91,76 @@ const entrySchema = {
   },
 };
 
+const ENTRY_RULES = `   - type: "word", "idiom" (idioms and phrasal verbs), or "phrase" (useful collocations/sentence patterns that are not idioms).
+   - term: base/dictionary form (e.g. "rein in", not "reined in").
+   - meaning: Korean meaning; for words start with the part of speech, e.g. "(형)", "(동)", "(명)".
+   - note: short Korean note on nuance, usage, or a similar expression.
+   - examples: exactly 3 natural, everyday English sentences (not copied from the article), each with a Korean translation.`;
+
+const added = new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Seoul" }); // YYYY-MM-DD
+const toEntry = (e) => ({
+  type: e.type,
+  term: e.term.trim(),
+  meaning: e.meaning,
+  ...(e.note ? { note: e.note } : {}),
+  examples: e.examples,
+  added,
+});
+const saveAndOutput = (newEntries) => {
+  if (newEntries.length) {
+    fs.writeFileSync(WORDS, JSON.stringify([...words, ...newEntries], null, 2) + "\n");
+  }
+  const terms = newEntries.map((e) => e.term).join(", ");
+  fs.appendFileSync(process.env.GITHUB_OUTPUT || "/dev/null", `terms=${terms}\n`);
+};
+const client = new Anthropic();
+
+// Word mode: the user typed words/idioms to look up.
+if (word) {
+  const asked = [...new Set(word.split(/[,\n]/).map((t) => t.trim()).filter(Boolean))];
+  const find = (t) => words.find((w) => w.term.toLowerCase() === t.trim().toLowerCase());
+  const saved = asked.map(find).filter(Boolean);
+  const toAsk = asked.filter((t) => !find(t));
+  const newEntries = [];
+  if (toAsk.length) {
+    const r = await client.beta.messages.create({
+      model: "claude-sonnet-5-5",
+      max_tokens: 16000,
+      betas: ["server-side-fallback-2026-07-01"],
+      fallbacks: "default",
+      output_config: {
+        effort: "low",
+        format: {
+          type: "json_schema",
+          schema: {
+            type: "object",
+            additionalProperties: false,
+            required: ["entries"],
+            properties: { entries: { type: "array", items: entrySchema } },
+          },
+        },
+      },
+      system: `You help a Korean learner study English. For each English word or idiom the user sends (one per line; fix obvious typos), return one item in "entries":\n${ENTRY_RULES}`,
+      messages: [{ role: "user", content: toAsk.join("\n") }],
+    });
+    if (r.stop_reason !== "end_turn") {
+      await notify("단어 검색 실패", `Claude 응답이 끝나지 않았어요 (stop_reason: ${r.stop_reason}).`);
+      process.exit(1);
+    }
+    for (const e of JSON.parse(r.content.find((b) => b.type === "text").text).entries) {
+      const old = find(e.term);
+      if (old) { if (!saved.includes(old)) saved.push(old); continue; }
+      if (!e.term.trim() || e.examples.length !== 3 || newEntries.some((n) => n.term.toLowerCase() === e.term.trim().toLowerCase())) continue;
+      newEntries.push(toEntry(e));
+    }
+  }
+  saveAndOutput(newEntries);
+  const fmt = (e, tag) => `• ${e.term}${tag} — ${e.meaning}${e.note ? `\n  ${e.note}` : ""}\n`
+    + e.examples.map((x) => `  - ${x.en}\n    ${x.ko}`).join("\n");
+  await notify("단어 검색", [...newEntries.map((e) => fmt(e, "")), ...saved.map((e) => fmt(e, " (이미 저장됨)"))].join("\n\n") || "결과가 없어요.");
+  process.exit(0);
+}
+
 const schema = {
   type: "object",
   additionalProperties: false,
@@ -113,13 +185,9 @@ const system = `You help a Korean learner read Wall Street Journal articles.
 Given a passage (as text, or as a screenshot of the WSJ app: read only the article text and ignore menus, ads, and other UI), return "paragraphs": one item per paragraph of the passage, in order. For each paragraph:
 1. "translation": a natural Korean translation of that paragraph, sentence by sentence (each English sentence on its own line followed by its Korean translation on the next line, blank line between pairs).
 2. "entries": up to 3 words, idioms/phrasal verbs, or useful phrases used in that paragraph worth studying for an intermediate learner (can be empty). Skip very basic words, anything in the already-saved list, and anything already listed for an earlier paragraph.
-   - type: "word", "idiom" (idioms and phrasal verbs), or "phrase" (useful collocations/sentence patterns that are not idioms).
-   - term: base/dictionary form (e.g. "rein in", not "reined in").
-   - meaning: Korean meaning; for words start with the part of speech, e.g. "(형)", "(동)", "(명)".
-   - note: short Korean note on nuance, usage, or a similar expression; mention how it is used in this passage.
-   - examples: exactly 3 natural, everyday English sentences (not copied from the article), each with a Korean translation.`;
+${ENTRY_RULES}
+   - In "note", also mention how it is used in this passage.`;
 
-const client = new Anthropic();
 const response = await client.beta.messages.create({
   model: "claude-sonnet-5-5",
   max_tokens: 16000,
@@ -141,7 +209,6 @@ if (response.stop_reason !== "end_turn") {
 }
 const result = JSON.parse(response.content.find((b) => b.type === "text").text);
 
-const added = new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Seoul" }); // YYYY-MM-DD
 const newEntries = [];
 const sections = [];
 for (const p of result.paragraphs) {
@@ -150,10 +217,7 @@ for (const p of result.paragraphs) {
     const key = e.term.trim().toLowerCase();
     if (!key || existing.has(key) || e.examples.length !== 3) continue;
     existing.add(key);
-    const entry = { type: e.type, term: e.term.trim(), meaning: e.meaning };
-    if (e.note) entry.note = e.note;
-    entry.examples = e.examples;
-    entry.added = added;
+    const entry = toEntry(e);
     newEntries.push(entry);
     kept.push(entry);
   }
@@ -161,10 +225,6 @@ for (const p of result.paragraphs) {
   sections.push(p.translation.trim() + (list ? `\n\n📌 표현\n${list}` : ""));
 }
 
-if (newEntries.length) {
-  fs.writeFileSync(WORDS, JSON.stringify([...words, ...newEntries], null, 2) + "\n");
-}
-const terms = newEntries.map((e) => e.term).join(", ");
-fs.appendFileSync(process.env.GITHUB_OUTPUT || "/dev/null", `terms=${terms}\n`);
+saveAndOutput(newEntries);
 
 await notify("WSJ 해석", sections.join("\n\n━━━━━━━━\n\n"));
