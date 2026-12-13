@@ -21675,5 +21675,194 @@
       }
     ],
     "added": "2026-12-13"
+  },
+  {
+    "type": "idiom",
+    "term": "when the rubber meets the road",
+    "meaning": "실제로 시험대에 오르는 순간, 본격적으로 실행에 옮길 때",
+    "note": "계획이 실제로 검증되는 순간을 뜻함. 본문에서는 AI 투자가 실제 자금 조달 단계에 이른 때를 가리킴.",
+    "examples": [
+      {
+        "en": "When the rubber meets the road, we will see if the plan works.",
+        "ko": "실제로 시험대에 오르면 그 계획이 통하는지 알게 될 것이다."
+      },
+      {
+        "en": "Talk is easy, but when the rubber meets the road, many people quit.",
+        "ko": "말은 쉽지만 막상 실행 단계가 되면 많은 사람이 포기한다."
+      },
+      {
+        "en": "The new rules are fine on paper, but the rubber meets the road next week.",
+        "ko": "새 규칙은 서류상으론 좋지만 다음 주에 진짜 시험대에 오른다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "profitability",
+    "meaning": "(명) 수익성",
+    "note": "profit(이익)에서 나온 말. 본문에서는 AI 사업의 수익성이 부족했다는 의미.",
+    "examples": [
+      {
+        "en": "The company is working to improve its profitability.",
+        "ko": "그 회사는 수익성을 높이려고 노력 중이다."
+      },
+      {
+        "en": "Low prices hurt the shop's profitability.",
+        "ko": "낮은 가격이 가게의 수익성을 해쳤다."
+      },
+      {
+        "en": "Investors care about long-term profitability.",
+        "ko": "투자자들은 장기적인 수익성을 중시한다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "flood A with B",
+    "meaning": "A에 B를 쏟아붓다, 쇄도하게 하다",
+    "note": "주로 문의, 요청 등이 몰릴 때 사용. 본문에서는 투자자들의 문의가 몰렸다는 의미.",
+    "examples": [
+      {
+        "en": "Fans flooded the singer with messages.",
+        "ko": "팬들이 가수에게 메시지를 쏟아냈다."
+      },
+      {
+        "en": "The office was flooded with calls after the ad.",
+        "ko": "광고 후 사무실에 전화가 쇄도했다."
+      },
+      {
+        "en": "They flooded the market with cheap phones.",
+        "ko": "그들은 시장에 저가 휴대폰을 쏟아냈다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "sky-high",
+    "meaning": "(형) 하늘 높은 줄 모르는, 매우 높은",
+    "note": "가격, 기대 등이 매우 높을 때 사용. 본문에서는 실적 기대치가 매우 높다는 뜻.",
+    "examples": [
+      {
+        "en": "Rents in the city are sky-high.",
+        "ko": "그 도시의 월세는 매우 비싸다."
+      },
+      {
+        "en": "She had sky-high hopes for the trip.",
+        "ko": "그녀는 여행에 대한 기대가 아주 컸다."
+      },
+      {
+        "en": "Prices went sky-high last year.",
+        "ko": "작년에 가격이 치솟았다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "idiom",
+    "term": "run into",
+    "meaning": "~에 부딪히다, 맞닥뜨리다",
+    "note": "문제나 어려움을 만날 때 자주 씀. 우연히 만나다는 뜻도 있음. 본문에서는 증설이 시장 압박에 부딪힌다는 의미.",
+    "examples": [
+      {
+        "en": "We ran into trouble on the way.",
+        "ko": "우리는 가는 길에 문제에 부딪혔다."
+      },
+      {
+        "en": "I ran into my old teacher yesterday.",
+        "ko": "어제 옛 선생님을 우연히 만났다."
+      },
+      {
+        "en": "The project ran into delays.",
+        "ko": "프로젝트가 지연에 부딪혔다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "idiom",
+    "term": "in the early innings",
+    "meaning": "초기 단계에 있는",
+    "note": "야구 이닝에서 유래. 일이 아직 한참 남았다는 뜻. 본문에서는 AI 거품 조정이 아직 초반이라는 의미.",
+    "examples": [
+      {
+        "en": "Our project is still in the early innings.",
+        "ko": "우리 프로젝트는 아직 초기 단계다."
+      },
+      {
+        "en": "The recovery is only in the early innings.",
+        "ko": "회복은 이제 막 시작 단계다."
+      },
+      {
+        "en": "We are in the early innings of this trend.",
+        "ko": "우리는 이 흐름의 초입에 있다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "benefit from",
+    "meaning": "~로부터 이득을 보다",
+    "note": "상황이나 변화에서 이익을 얻을 때 사용. 본문에서는 AI 매도세로 가치주가 수혜를 입었다는 의미.",
+    "examples": [
+      {
+        "en": "Students benefit from small classes.",
+        "ko": "학생들은 소규모 수업에서 도움을 얻는다."
+      },
+      {
+        "en": "Many people benefited from the new law.",
+        "ko": "많은 사람이 새 법으로 혜택을 봤다."
+      },
+      {
+        "en": "You will benefit from some rest.",
+        "ko": "좀 쉬면 도움이 될 것이다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "bruising",
+    "meaning": "(형) 혹독한, 타격이 큰",
+    "note": "원래 멍들게 하는 뜻에서 힘든 경쟁이나 손실을 묘사. 본문에서는 AI 주식의 큰 손실을 가리킴.",
+    "examples": [
+      {
+        "en": "It was a bruising defeat for the team.",
+        "ko": "그 팀에게는 뼈아픈 패배였다."
+      },
+      {
+        "en": "They had a bruising debate.",
+        "ko": "그들은 격렬한 토론을 했다."
+      },
+      {
+        "en": "The company survived a bruising year.",
+        "ko": "그 회사는 혹독한 한 해를 버텼다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "sprawling",
+    "meaning": "(형) 넓게 퍼진, 방대한",
+    "note": "도시, 사업 등이 넓고 무질서하게 퍼진 모습. 본문에서는 버크셔의 방대한 보유 자산을 묘사.",
+    "examples": [
+      {
+        "en": "They live in a sprawling suburb.",
+        "ko": "그들은 넓게 뻗은 교외에 산다."
+      },
+      {
+        "en": "The company has a sprawling network of stores.",
+        "ko": "그 회사는 방대한 매장망을 갖고 있다."
+      },
+      {
+        "en": "It is a sprawling novel with many characters.",
+        "ko": "등장인물이 많은 방대한 소설이다."
+      }
+    ],
+    "added": "2026-12-13"
   }
 ]
