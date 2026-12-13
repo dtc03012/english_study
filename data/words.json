@@ -21990,5 +21990,110 @@
       }
     ],
     "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "moreover",
+    "meaning": "(부) 게다가, 더욱이",
+    "note": "앞의 내용에 추가 정보를 덧붙일 때 쓰는 격식 있는 연결어. 여기서는 가치주가 더 이상 싸지 않다는 추가 논점을 소개한다. 비슷한 표현: besides, in addition.",
+    "examples": [
+      {
+        "en": "The hotel is cheap. Moreover, it's close to the station.",
+        "ko": "그 호텔은 싸다. 게다가 역에서 가깝다."
+      },
+      {
+        "en": "He is smart. Moreover, he works very hard.",
+        "ko": "그는 똑똑하다. 게다가 매우 열심히 일한다."
+      },
+      {
+        "en": "The plan is risky. Moreover, it costs too much.",
+        "ko": "그 계획은 위험하다. 게다가 비용도 너무 많이 든다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "trade at",
+    "meaning": "(동) ~의 가격/배수로 거래되다",
+    "note": "주식이 특정 가격이나 가치 수준에서 거래된다는 뜻. 여기서는 예상 이익의 17.9배에 거래된다는 의미로 쓰였다.",
+    "examples": [
+      {
+        "en": "The stock is trading at $50 a share.",
+        "ko": "그 주식은 주당 50달러에 거래되고 있다."
+      },
+      {
+        "en": "Shares traded at a lower price yesterday.",
+        "ko": "주가는 어제 더 낮은 가격에 거래되었다."
+      },
+      {
+        "en": "The company trades at ten times its earnings.",
+        "ko": "그 회사는 이익의 10배에 거래된다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "idiom",
+    "term": "pat oneself on the back",
+    "meaning": "스스로를 칭찬하다, 자축하다",
+    "note": "성과를 스스로 대견해할 때 쓴다. 여기서는 성급히 자축하기엔 이르다는 맥락이다. 비슷한 표현: congratulate oneself.",
+    "examples": [
+      {
+        "en": "You should pat yourself on the back for finishing the project.",
+        "ko": "프로젝트를 끝낸 것을 스스로 칭찬해도 돼."
+      },
+      {
+        "en": "She patted herself on the back after the exam.",
+        "ko": "그녀는 시험 후 스스로를 대견해했다."
+      },
+      {
+        "en": "Don't pat yourself on the back yet; there's more work to do.",
+        "ko": "아직 자축하지 마. 할 일이 더 남았어."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "crow",
+    "meaning": "(동) 자랑하며 떠벌리다",
+    "note": "원래 수탉이 우는 것을 뜻하며, 성공을 득의양양하게 자랑한다는 의미로 쓰인다. 여기서는 우쭐대며 자랑하기엔 이르다는 뜻이다.",
+    "examples": [
+      {
+        "en": "He crowed about his win all day.",
+        "ko": "그는 하루 종일 승리를 자랑했다."
+      },
+      {
+        "en": "She didn't want to crow about her success.",
+        "ko": "그녀는 성공을 떠벌리고 싶지 않았다."
+      },
+      {
+        "en": "The team crowed after beating their rivals.",
+        "ko": "그 팀은 라이벌을 이긴 후 의기양양했다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "too soon to ~",
+    "meaning": "~하기에는 너무 이르다",
+    "note": "결론이나 행동을 하기엔 아직 시기상조라는 뜻. 여기서는 자축하기엔 이르다는 의미다.",
+    "examples": [
+      {
+        "en": "It's too soon to say if the plan works.",
+        "ko": "그 계획이 효과가 있는지 말하기엔 너무 이르다."
+      },
+      {
+        "en": "It's too soon to celebrate.",
+        "ko": "축하하기엔 너무 이르다."
+      },
+      {
+        "en": "It's too soon to make a decision.",
+        "ko": "결정을 내리기엔 너무 이르다."
+      }
+    ],
+    "added": "2026-12-13"
   }
 ]
