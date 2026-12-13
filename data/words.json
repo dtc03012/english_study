@@ -21087,5 +21087,131 @@
       }
     ],
     "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "hostile",
+    "meaning": "(형) 적대적인, 반대하는",
+    "note": "hostile to ~ 형태로 '~에 적대적인'. 본문에서는 정당이 NATO에 적대적이라는 뜻으로 쓰였다.",
+    "examples": [
+      {
+        "en": "The crowd was hostile to the new policy.",
+        "ko": "군중은 새 정책에 적대적이었다."
+      },
+      {
+        "en": "She gave me a hostile look.",
+        "ko": "그녀는 나를 적대적인 눈으로 쳐다봤다."
+      },
+      {
+        "en": "Some animals become hostile when they feel threatened.",
+        "ko": "일부 동물은 위협을 느끼면 공격적으로 변한다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "lament",
+    "meaning": "(동) 한탄하다, 애석해하다",
+    "note": "무언가를 잃거나 나빠진 것을 슬퍼하거나 불평할 때 쓰는 격식 있는 단어.",
+    "examples": [
+      {
+        "en": "Many people lament the decline of local newspapers.",
+        "ko": "많은 사람이 지역 신문의 쇠퇴를 한탄한다."
+      },
+      {
+        "en": "He lamented his lack of time to travel.",
+        "ko": "그는 여행할 시간이 없는 것을 한탄했다."
+      },
+      {
+        "en": "Critics lament that the film is too long.",
+        "ko": "비평가들은 그 영화가 너무 길다고 아쉬워한다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "sovereignty",
+    "meaning": "(명) 주권",
+    "note": "국가가 스스로를 통치하는 권한. 본문에서는 EU에 주권을 넘겨주는 문제를 말한다.",
+    "examples": [
+      {
+        "en": "The island fought to defend its sovereignty.",
+        "ko": "그 섬은 주권을 지키기 위해 싸웠다."
+      },
+      {
+        "en": "Giving up sovereignty is a sensitive issue.",
+        "ko": "주권을 포기하는 것은 민감한 문제다."
+      },
+      {
+        "en": "They declared sovereignty over the territory.",
+        "ko": "그들은 그 영토에 대한 주권을 선언했다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "soften",
+    "meaning": "(동) 누그러뜨리다, 부드럽게 하다",
+    "note": "입장·태도를 덜 강경하게 만든다는 뜻. 본문에서는 입장을 완화한다는 의미.",
+    "examples": [
+      {
+        "en": "The company softened its stance on remote work.",
+        "ko": "회사는 원격 근무에 대한 입장을 누그러뜨렸다."
+      },
+      {
+        "en": "Add butter to soften the mixture.",
+        "ko": "버터를 넣어 반죽을 부드럽게 하세요."
+      },
+      {
+        "en": "Time softened his anger.",
+        "ko": "시간이 그의 분노를 누그러뜨렸다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "undoubtedly",
+    "meaning": "(부) 의심할 여지 없이, 틀림없이",
+    "note": "강한 확신을 나타내는 부사. 'There will undoubtedly be ~'처럼 문장 중간에도 쓴다.",
+    "examples": [
+      {
+        "en": "She is undoubtedly the best player on the team.",
+        "ko": "그녀는 의심할 여지 없이 팀 최고의 선수다."
+      },
+      {
+        "en": "This will undoubtedly cause problems.",
+        "ko": "이것은 틀림없이 문제를 일으킬 것이다."
+      },
+      {
+        "en": "He was undoubtedly tired after the trip.",
+        "ko": "그는 여행 후 분명 피곤했을 것이다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "idiom",
+    "term": "pin the blame on",
+    "meaning": "~에게 책임을 돌리다, 탓을 씌우다",
+    "note": "종종 근거가 약한 상태에서 특정인에게 잘못을 떠넘길 때 쓴다. 본문은 분사구문 pinning ~ on migrants.",
+    "examples": [
+      {
+        "en": "Don't try to pin the blame on me.",
+        "ko": "나한테 책임을 떠넘기려 하지 마."
+      },
+      {
+        "en": "They pinned the failure on poor weather.",
+        "ko": "그들은 실패를 나쁜 날씨 탓으로 돌렸다."
+      },
+      {
+        "en": "The manager pinned the mistake on a new employee.",
+        "ko": "매니저는 실수를 신입 직원에게 뒤집어씌웠다."
+      }
+    ],
+    "added": "2026-12-13"
   }
 ]
