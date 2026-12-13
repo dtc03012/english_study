@@ -20919,5 +20919,173 @@
       }
     ],
     "added": "2026-12-13"
+  },
+  {
+    "type": "phrase",
+    "term": "turn out to be",
+    "meaning": "결국 ~으로 드러나다, ~인 것으로 밝혀지다",
+    "note": "예상과 다른 결과나 나중에 알게 된 사실을 말할 때 씀. 본문에서는 르펜이 결국 멜로니 같은 사람이 될지를 묻는 표현.",
+    "examples": [
+      {
+        "en": "The rumor turned out to be false.",
+        "ko": "그 소문은 거짓으로 드러났다."
+      },
+      {
+        "en": "The movie turned out to be much better than I expected.",
+        "ko": "그 영화는 내 예상보다 훨씬 좋았다."
+      },
+      {
+        "en": "He turned out to be a great teacher.",
+        "ko": "그는 알고 보니 훌륭한 선생님이었다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "shed",
+    "meaning": "(동) (생각·습관·이미지 등을) 버리다, 벗어던지다",
+    "note": "원래 허물·잎·무게를 '벗다, 떨어내다'는 뜻. 본문에서는 극단적 견해를 버렸다는 의미. 활용: shed-shed-shed.",
+    "examples": [
+      {
+        "en": "She wants to shed a few pounds before summer.",
+        "ko": "그녀는 여름 전에 몇 파운드를 빼고 싶어 한다."
+      },
+      {
+        "en": "The company is trying to shed its old image.",
+        "ko": "그 회사는 낡은 이미지를 벗으려 노력 중이다."
+      },
+      {
+        "en": "Snakes shed their skin as they grow.",
+        "ko": "뱀은 자라면서 허물을 벗는다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "idiom",
+    "term": "come to power",
+    "meaning": "집권하다, 권력을 잡다",
+    "note": "정치 기사에서 자주 쓰임. take power와 비슷하며 본문에서는 멜로니가 집권을 준비한 맥락.",
+    "examples": [
+      {
+        "en": "The party came to power in 2010.",
+        "ko": "그 정당은 2010년에 집권했다."
+      },
+      {
+        "en": "Many changes followed when he came to power.",
+        "ko": "그가 집권하자 많은 변화가 뒤따랐다."
+      },
+      {
+        "en": "She came to power after a landslide victory.",
+        "ko": "그녀는 압승 후 권력을 잡았다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "pragmatism",
+    "meaning": "(명) 실용주의",
+    "note": "이념보다 현실적 결과를 중시하는 태도. 형용사는 pragmatic. 본문에서는 멜로니의 통치 방식을 묘사.",
+    "examples": [
+      {
+        "en": "His pragmatism helped the team solve the problem quickly.",
+        "ko": "그의 실용주의 덕분에 팀은 문제를 빠르게 해결했다."
+      },
+      {
+        "en": "The leader is known for political pragmatism.",
+        "ko": "그 지도자는 정치적 실용주의로 알려져 있다."
+      },
+      {
+        "en": "A bit of pragmatism is needed in negotiations.",
+        "ko": "협상에서는 약간의 실용적 태도가 필요하다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "align",
+    "meaning": "(동) 일치시키다, 나란히 하다; 보조를 맞추다",
+    "note": "align with: ~와 일치하다. 본문에서는 멜로니의 입장이 유럽 동료들과 가깝게 일치한다는 뜻.",
+    "examples": [
+      {
+        "en": "Our goals align with the company's mission.",
+        "ko": "우리의 목표는 회사의 사명과 일치한다."
+      },
+      {
+        "en": "He aligned himself with the reformers.",
+        "ko": "그는 개혁파와 뜻을 같이했다."
+      },
+      {
+        "en": "Please align the text to the left.",
+        "ko": "글을 왼쪽으로 정렬해 주세요."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "coin",
+    "meaning": "(동) (새로운 말·표현을) 만들어 내다, 처음 쓰다",
+    "note": "원래 '동전'이지만 동사로는 신조어를 만든다는 뜻. 본문에서는 프랑스인들이 신조어를 만들었다는 의미.",
+    "examples": [
+      {
+        "en": "Who coined the term 'social media'?",
+        "ko": "'소셜 미디어'라는 용어는 누가 만들었나?"
+      },
+      {
+        "en": "The phrase was coined in the 1960s.",
+        "ko": "그 표현은 1960년대에 만들어졌다."
+      },
+      {
+        "en": "She coined a catchy slogan for the campaign.",
+        "ko": "그녀는 캠페인을 위해 기억에 남는 슬로건을 만들었다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "rivalrous",
+    "meaning": "(형) 경쟁적인, 라이벌 관계의",
+    "note": "명사 rivalry(경쟁 관계)에서 파생. 격식 있는 글에서 쓰임.",
+    "examples": [
+      {
+        "en": "The two brothers had a rivalrous relationship.",
+        "ko": "두 형제는 경쟁적인 관계였다."
+      },
+      {
+        "en": "The rivalrous teams fought for the title.",
+        "ko": "라이벌 팀들이 우승을 두고 다퉜다."
+      },
+      {
+        "en": "A rivalrous atmosphere filled the office.",
+        "ko": "사무실에 경쟁적인 분위기가 감돌았다."
+      }
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "type": "word",
+    "term": "fractious",
+    "meaning": "(형) 걸핏하면 싸우는, 불화가 잦은, 다루기 힘든",
+    "note": "집단·관계가 분열되고 다툼이 잦은 상태를 묘사. 본문에서는 두 사람의 불화가 잦은 관계를 의미.",
+    "examples": [
+      {
+        "en": "The fractious coalition finally collapsed.",
+        "ko": "불화가 잦던 연립정부가 결국 무너졌다."
+      },
+      {
+        "en": "He is a fractious child who hates being told what to do.",
+        "ko": "그는 시키는 걸 싫어하는 다루기 힘든 아이다."
+      },
+      {
+        "en": "The meeting was fractious from the start.",
+        "ko": "회의는 처음부터 다툼이 잦았다."
+      }
+    ],
+    "added": "2026-12-13"
   }
 ]
