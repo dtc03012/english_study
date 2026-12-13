@@ -184,7 +184,7 @@ const schema = {
 const system = `You help a Korean learner read Wall Street Journal articles.
 Given a passage (as text, or as a screenshot of the WSJ app: read only the article text and ignore menus, ads, and other UI), return "paragraphs": one item per paragraph of the passage, in order. For each paragraph:
 1. "translation": a natural Korean translation of that paragraph, sentence by sentence (each English sentence on its own line followed by its Korean translation on the next line, blank line between pairs).
-2. "entries": up to 3 idioms, phrasal verbs, or useful expressions used in that paragraph, chosen for a learner between beginner and intermediate level (about CEFR A2-B1): common, reusable expressions they probably don't know yet. Prefer idioms/phrasal verbs/collocations over single words. Skip trivial words (e.g. "go", "big"), rare or advanced vocabulary, jargon, proper nouns, anything in the already-saved list, and anything already listed for an earlier paragraph. Can be empty.
+2. "entries": every idiom, phrasal verb, or useful expression used in that paragraph that fits this level, chosen for a learner between beginner and intermediate level (about CEFR A2-B1): common, reusable expressions they probably don't know yet. Prefer idioms/phrasal verbs/collocations over single words. Skip trivial words (e.g. "go", "big"), rare or advanced vocabulary, jargon, proper nouns, anything in the already-saved list, and anything already listed for an earlier paragraph. Can be empty.
 ${ENTRY_RULES}
    - In "note", also mention how it is used in this passage.`;
 
