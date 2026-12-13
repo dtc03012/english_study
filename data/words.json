@@ -21444,5 +21444,26 @@
       }
     ],
     "added": "2026-12-13"
+  },
+  {
+    "type": "idiom",
+    "term": "refer to ... as",
+    "meaning": "~를 …라고 부르다",
+    "note": "어떤 대상을 특정 이름으로 칭할 때 사용. 여기서는 EU를 '기술관료적'이라 부른다는 뜻.",
+    "examples": [
+      {
+        "en": "People refer to him as the king of pop.",
+        "ko": "사람들은 그를 팝의 황제라고 부른다."
+      },
+      {
+        "en": "She refers to her car as her baby.",
+        "ko": "그녀는 자기 차를 자기 아기라고 부른다."
+      },
+      {
+        "en": "We refer to this method as the basic approach.",
+        "ko": "우리는 이 방법을 기본 접근법이라고 부른다."
+      }
+    ],
+    "added": "2026-12-13"
   }
 ]
