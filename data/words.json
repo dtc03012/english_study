@@ -22878,5 +22878,515 @@
       }
     ],
     "added": "2026-12-14"
+  },
+  {
+    "type": "idiom",
+    "term": "hit the hay",
+    "meaning": "자러 가다, 잠자리에 들다",
+    "note": "'hit the sack'과 같은 뜻. 피곤해서 이제 자야겠다고 할 때 아주 흔히 씀.",
+    "examples": [
+      {
+        "en": "I'm exhausted. I'm going to hit the hay.",
+        "ko": "너무 피곤해. 이제 자러 갈래."
+      },
+      {
+        "en": "We hit the hay early because we had a flight at six.",
+        "ko": "6시 비행기라서 일찍 잤어."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "idiom",
+    "term": "cry over spilled milk",
+    "meaning": "이미 지난 일을 후회하다",
+    "note": "주로 'There's no use crying over spilled milk'(엎질러진 물이다) 형태로 씀.",
+    "examples": [
+      {
+        "en": "You lost the bet, but there's no use crying over spilled milk.",
+        "ko": "내기에 졌지만 이미 지난 일 후회해봤자 소용없어."
+      },
+      {
+        "en": "Don't cry over spilled milk. Just try again next time.",
+        "ko": "지난 일로 속상해하지 마. 다음에 다시 해봐."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "idiom",
+    "term": "know the ropes",
+    "meaning": "요령을 잘 알다, 일에 훤하다",
+    "note": "반대로 신입에게 요령을 가르쳐줄 땐 'show someone the ropes'.",
+    "examples": [
+      {
+        "en": "Ask Jenny. She really knows the ropes around here.",
+        "ko": "제니한테 물어봐. 여기 일은 걔가 훤해."
+      },
+      {
+        "en": "It took me a few months to know the ropes.",
+        "ko": "일에 익숙해지는 데 몇 달 걸렸어."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "idiom",
+    "term": "beat the clock",
+    "meaning": "시간 안에 해내다",
+    "note": "마감 전에 아슬아슬하게 끝낼 때. 'race against the clock'(시간과의 싸움)과 함께 알아두면 좋음.",
+    "examples": [
+      {
+        "en": "We beat the clock and submitted the report at 4:59.",
+        "ko": "시간 안에 해내서 4시 59분에 보고서를 냈어."
+      },
+      {
+        "en": "She ran to the station to beat the clock.",
+        "ko": "시간 맞추려고 역까지 뛰어갔어."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "idiom",
+    "term": "make a scene",
+    "meaning": "(사람들 앞에서) 소란을 피우다",
+    "note": "공공장소에서 화내거나 울며 난리 칠 때. 'Don't make a scene'은 '여기서 이러지 마'.",
+    "examples": [
+      {
+        "en": "Please don't make a scene in the restaurant.",
+        "ko": "식당에서 소란 피우지 마."
+      },
+      {
+        "en": "He made a scene when they lost his luggage.",
+        "ko": "짐을 잃어버리자 그는 난리를 쳤어."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "idiom",
+    "term": "grab a bite",
+    "meaning": "간단히 먹다, 요기하다",
+    "note": "'grab a bite (to eat)'. 가볍게 뭐 좀 먹자고 할 때 일상적으로 씀.",
+    "examples": [
+      {
+        "en": "Do you want to grab a bite after work?",
+        "ko": "퇴근하고 간단히 뭐 먹을래?"
+      },
+      {
+        "en": "Let's grab a bite before the movie.",
+        "ko": "영화 보기 전에 요기 좀 하자."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "idiom",
+    "term": "go for broke",
+    "meaning": "모든 걸 걸고 해보다",
+    "note": "실패 위험을 감수하고 전력을 다할 때. 'go all in'과 비슷.",
+    "examples": [
+      {
+        "en": "It's the last game, so we're going for broke.",
+        "ko": "마지막 경기라 모든 걸 걸고 할 거야."
+      },
+      {
+        "en": "She went for broke and quit her job to start a bakery.",
+        "ko": "그녀는 다 걸고 회사를 그만두고 빵집을 열었어."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "idiom",
+    "term": "lay it on thick",
+    "meaning": "과장하다, 너무 띄워주다",
+    "note": "칭찬·사과·감정을 지나치게 부풀릴 때. 비꼬는 느낌이 있음.",
+    "examples": [
+      {
+        "en": "Okay, you're laying it on a bit thick now.",
+        "ko": "좀 너무 띄워주는 거 아냐?"
+      },
+      {
+        "en": "He laid it on thick when he apologized to his boss.",
+        "ko": "그는 상사에게 과하게 사과했어."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "idiom",
+    "term": "out of one's league",
+    "meaning": "(수준이 높아) 넘보기 힘든, 감당하기 벅찬",
+    "note": "주로 연애 상대가 나보다 훨씬 나을 때 쓰지만, 일이나 경쟁에도 씀.",
+    "examples": [
+      {
+        "en": "I think she's way out of my league.",
+        "ko": "그녀는 내가 넘볼 수준이 아닌 것 같아."
+      },
+      {
+        "en": "This project is out of my league, honestly.",
+        "ko": "솔직히 이 프로젝트는 나한테 벅차."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "idiom",
+    "term": "run around in circles",
+    "meaning": "제자리만 맴돌다, 헛수고하다",
+    "note": "바쁘게 움직이는데 진전이 없을 때. 'go around in circles'도 같은 뜻.",
+    "examples": [
+      {
+        "en": "We've been running around in circles all morning.",
+        "ko": "오전 내내 제자리만 맴돌았어."
+      },
+      {
+        "en": "Let's stop running around in circles and make a decision.",
+        "ko": "그만 헛돌고 결정하자."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "word",
+    "term": "sabotage",
+    "meaning": "(명/동) 고의적 파괴(공작), 방해하다",
+    "note": "세르비아 폭발물 공장 폭발 사고에서 당국이 '사보타주 가능성'을 조사 중이라는 보도. 일상에선 '남의 일을 방해하다'에도 씀.",
+    "examples": [
+      {
+        "en": "Investigators are looking into possible sabotage at the factory.",
+        "ko": "수사관들이 공장의 고의적 파괴 가능성을 조사하고 있다."
+      },
+      {
+        "en": "Stop sabotaging your own diet with late-night snacks.",
+        "ko": "야식으로 다이어트를 스스로 망치지 마."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "word",
+    "term": "inquiry",
+    "meaning": "(명) (공식) 조사, 문의",
+    "note": "이스라엘 정부가 10월 7일 보안 실패에 대한 공식 조사위원회(official inquiry)를 승인. 일상에선 '문의'(customer inquiry).",
+    "examples": [
+      {
+        "en": "The government approved an official inquiry into the security failures.",
+        "ko": "정부는 보안 실패에 대한 공식 조사를 승인했다."
+      },
+      {
+        "en": "Thank you for your inquiry. We'll get back to you soon.",
+        "ko": "문의해 주셔서 감사합니다. 곧 답변드리겠습니다."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "word",
+    "term": "finalize",
+    "meaning": "(동) 마무리하다, 최종 확정하다",
+    "note": "인도·캐나다가 무역협정을 최종 타결했다는 보도(⚠️ 단일 출처). 'finalize a deal/plan/details'.",
+    "examples": [
+      {
+        "en": "The two countries finalized a trade deal this week.",
+        "ko": "두 나라는 이번 주 무역협정을 최종 확정했다."
+      },
+      {
+        "en": "Let's finalize the details tomorrow.",
+        "ko": "세부 사항은 내일 확정하자."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "word",
+    "term": "dispute",
+    "meaning": "(동/명) 이의를 제기하다, 반박하다; 분쟁",
+    "note": "호르무즈 해협 유조선 피해 척수에 대해 미국이 더 높은 수치를 반박. 'trade dispute'(무역 분쟁)도 자주 나옴.",
+    "examples": [
+      {
+        "en": "U.S. officials disputed the number of tankers that were hit.",
+        "ko": "미국 관리들은 피격된 유조선 수에 이의를 제기했다."
+      },
+      {
+        "en": "Nobody disputes that she's the best player on the team.",
+        "ko": "그녀가 팀 최고의 선수라는 데 아무도 이의가 없다."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "word",
+    "term": "naval mine",
+    "meaning": "(명) 기뢰",
+    "note": "바다에 설치하는 폭발물. 이란 혁명수비대가 호르무즈 해협에서 유조선 3척이 기뢰에 걸렸다고 주장. 'mine' 단독으로도 '지뢰/기뢰'.",
+    "examples": [
+      {
+        "en": "Three tankers reportedly struck naval mines in the strait.",
+        "ko": "유조선 세 척이 해협에서 기뢰에 부딪혔다고 한다."
+      },
+      {
+        "en": "Clearing naval mines can take weeks.",
+        "ko": "기뢰를 제거하는 데 몇 주가 걸릴 수 있다."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "word",
+    "term": "epicenter",
+    "meaning": "(명) 진앙; (사건의) 중심지",
+    "note": "중국 북서부 규모 5.8 지진 보도에서 쓰임. 비유적으로 'the epicenter of the crisis'(위기의 진원지).",
+    "examples": [
+      {
+        "en": "The epicenter was about 30 miles from the city.",
+        "ko": "진앙은 도시에서 약 30마일 떨어져 있었다."
+      },
+      {
+        "en": "New York became the epicenter of the outbreak.",
+        "ko": "뉴욕은 감염 확산의 중심지가 되었다."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "word",
+    "term": "tremor",
+    "meaning": "(명) 떨림, 미진",
+    "note": "작은 지진(미진)이나 손 떨림. 큰 지진 뒤 '여진'은 aftershock.",
+    "examples": [
+      {
+        "en": "Residents felt strong tremors for nearly a minute.",
+        "ko": "주민들은 거의 1분간 강한 진동을 느꼈다."
+      },
+      {
+        "en": "There was a slight tremor in his voice.",
+        "ko": "그의 목소리가 살짝 떨렸다."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "word",
+    "term": "inaugurate",
+    "meaning": "(동) 취임시키다, 개시하다",
+    "note": "LA 시장 취임 보도와 관련(뉴스에선 'was sworn in'). 명사 inauguration(취임식).",
+    "examples": [
+      {
+        "en": "The new mayor was inaugurated on Sunday.",
+        "ko": "새 시장이 일요일에 취임했다."
+      },
+      {
+        "en": "The city inaugurated a new subway line last year.",
+        "ko": "시는 작년에 새 지하철 노선을 개통했다."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "word",
+    "term": "glitch",
+    "meaning": "(명) (기계·시스템의) 작은 결함, 오류",
+    "note": "마이크로소프트 장애로 인디고 항공 287편이 결항된 보도와 관련. 'technical glitch'가 단골 표현.",
+    "examples": [
+      {
+        "en": "A technical glitch forced the airline to cancel flights.",
+        "ko": "기술적 오류로 항공사가 항공편을 취소해야 했다."
+      },
+      {
+        "en": "Sorry, there was a glitch with the app.",
+        "ko": "죄송해요, 앱에 오류가 있었어요."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "word",
+    "term": "cancellation",
+    "meaning": "(명) 취소, 결항",
+    "note": "항공편 결항 뉴스에 자주 등장. 'flight cancellations', 'cancellation fee'(취소 수수료).",
+    "examples": [
+      {
+        "en": "Flight cancellations left thousands of passengers stranded.",
+        "ko": "항공편 결항으로 수천 명의 승객이 발이 묶였다."
+      },
+      {
+        "en": "Is there a cancellation fee if I change my booking?",
+        "ko": "예약을 바꾸면 취소 수수료가 있나요?"
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "phrase",
+    "term": "day by day",
+    "meaning": "하루하루, 나날이",
+    "note": "'Take it day by day'(하루하루 버텨보자/서두르지 말자)도 흔함.",
+    "examples": [
+      {
+        "en": "He's getting better day by day.",
+        "ko": "그는 나날이 좋아지고 있어."
+      },
+      {
+        "en": "Let's just take it day by day.",
+        "ko": "그냥 하루하루 해나가자."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "phrase",
+    "term": "one by one",
+    "meaning": "하나씩, 한 명씩",
+    "note": "순서대로 차례차례 할 때.",
+    "examples": [
+      {
+        "en": "Let's go through the problems one by one.",
+        "ko": "문제를 하나씩 살펴보자."
+      },
+      {
+        "en": "The guests left one by one.",
+        "ko": "손님들이 한 명씩 떠났다."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "phrase",
+    "term": "as of now",
+    "meaning": "현재로서는, 지금부터",
+    "note": "'지금 시점 기준으로는'(바뀔 수 있음)이라는 뉘앙스. 'as of right now'도 씀.",
+    "examples": [
+      {
+        "en": "As of now, the meeting is still on.",
+        "ko": "현재로서는 회의는 그대로 진행돼."
+      },
+      {
+        "en": "As of now, we have no plans to move.",
+        "ko": "지금으로선 이사 계획은 없어."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "phrase",
+    "term": "do you mind if ~?",
+    "meaning": "~해도 될까요?",
+    "note": "정중하게 허락을 구하는 표현. 대답 주의: 'No, go ahead'(안 꺼려요 → 해도 돼요).",
+    "examples": [
+      {
+        "en": "Do you mind if I open the window?",
+        "ko": "창문 좀 열어도 될까요?"
+      },
+      {
+        "en": "Do you mind if I sit here? — No, go ahead.",
+        "ko": "여기 앉아도 될까요? — 그럼요, 앉으세요."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "phrase",
+    "term": "sort of",
+    "meaning": "어느 정도, 약간, 그런 셈",
+    "note": "'kind of'와 같은 뜻으로 말을 부드럽게 흐릴 때. 'Sort of.'는 '뭐, 그런 셈이지' 대답으로도 씀.",
+    "examples": [
+      {
+        "en": "I'm sort of tired, but I can still go.",
+        "ko": "좀 피곤하긴 한데 그래도 갈 수 있어."
+      },
+      {
+        "en": "Did you finish it? — Sort of.",
+        "ko": "다 끝냈어? — 뭐, 대충."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "phrase",
+    "term": "on time",
+    "meaning": "제시간에, 정각에",
+    "note": "'in time'은 '늦지 않게(여유 있게)', 'on time'은 '정해진 시간에 딱'.",
+    "examples": [
+      {
+        "en": "The train arrived on time.",
+        "ko": "기차가 제시간에 도착했어."
+      },
+      {
+        "en": "Please try to be on time tomorrow.",
+        "ko": "내일은 제시간에 와 줘."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "phrase",
+    "term": "I'd rather not",
+    "meaning": "별로 그러고 싶지 않아",
+    "note": "'No'보다 부드럽게 거절. 'I'd rather not + 동사원형' 형태로도 씀.",
+    "examples": [
+      {
+        "en": "Do you want to talk about it? — I'd rather not.",
+        "ko": "그 얘기 하고 싶어? — 별로 안 하고 싶어."
+      },
+      {
+        "en": "I'd rather not drive in this snow.",
+        "ko": "이 눈 속에선 운전 안 하고 싶어."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "phrase",
+    "term": "it's time to ~",
+    "meaning": "~할 시간이다, 이제 ~할 때다",
+    "note": "'It's time for + 명사'도 같은 뜻. 'It's about time'은 '진작 했어야지'.",
+    "examples": [
+      {
+        "en": "It's time to go home.",
+        "ko": "이제 집에 갈 시간이야."
+      },
+      {
+        "en": "Maybe it's time to look for a new job.",
+        "ko": "이제 새 직장을 찾아볼 때인 것 같아."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "phrase",
+    "term": "on and off",
+    "meaning": "하다 말다, 간헐적으로",
+    "note": "'off and on'도 같은 뜻. 비, 연애, 습관 등이 끊겼다 이어졌다 할 때.",
+    "examples": [
+      {
+        "en": "It rained on and off all day.",
+        "ko": "하루 종일 비가 오다 말다 했어."
+      },
+      {
+        "en": "I've been studying Spanish on and off for years.",
+        "ko": "몇 년째 스페인어를 했다 말았다 하고 있어."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "phrase",
+    "term": "by the end of ~",
+    "meaning": "~말까지, ~가 끝날 때까지",
+    "note": "마감 시한을 말할 때. 'by the end of the day/week/month'.",
+    "examples": [
+      {
+        "en": "I'll send it to you by the end of the day.",
+        "ko": "오늘 중으로 보내 드릴게요."
+      },
+      {
+        "en": "We need to finish this by the end of the month.",
+        "ko": "이번 달 말까지 이걸 끝내야 해."
+      }
+    ],
+    "added": "2026-12-15"
   }
 ]
