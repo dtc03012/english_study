@@ -24228,5 +24228,515 @@
       }
     ],
     "added": "2026-12-16"
+  },
+  {
+    "type": "idiom",
+    "term": "put a sock in it",
+    "meaning": "입 좀 다물어, 조용히 해",
+    "note": "친한 사이에서 반농담으로 쓰는 무례한 표현. 윗사람에겐 쓰지 말 것. 'zip it', 'pipe down'과 비슷.",
+    "examples": [
+      {
+        "en": "Oh, put a sock in it! I've heard enough.",
+        "ko": "아, 입 좀 다물어! 들을 만큼 들었어."
+      },
+      {
+        "en": "Can you put a sock in it? I'm trying to study.",
+        "ko": "좀 조용히 해 줄래? 공부하는 중이야."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "idiom",
+    "term": "take a hike",
+    "meaning": "꺼져, 저리 가",
+    "note": "상대에게 꺼지라고 하는 거친 표현. 원래 뜻 '하이킹하다'와 문맥으로 구분.",
+    "examples": [
+      {
+        "en": "He kept bothering her, so she told him to take a hike.",
+        "ko": "그가 계속 귀찮게 해서 그녀는 꺼지라고 했어."
+      },
+      {
+        "en": "If you don't like it, take a hike.",
+        "ko": "마음에 안 들면 가버려."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "idiom",
+    "term": "eat like a bird",
+    "meaning": "아주 조금 먹다",
+    "note": "반대로 많이 먹는 건 'eat like a horse'.",
+    "examples": [
+      {
+        "en": "She eats like a bird, but she's always full of energy.",
+        "ko": "그녀는 새 모이만큼 먹는데 늘 기운이 넘쳐."
+      },
+      {
+        "en": "My son eats like a bird when he's sick.",
+        "ko": "아들은 아프면 거의 안 먹어."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "idiom",
+    "term": "have a chip on one's shoulder",
+    "meaning": "불만을 품고 시비조이다, 열등감이 있다",
+    "note": "과거 일로 억울함·열등감이 있어 쉽게 발끈하는 태도.",
+    "examples": [
+      {
+        "en": "He has a chip on his shoulder because he didn't go to college.",
+        "ko": "그는 대학을 못 간 것 때문에 열등감이 있어."
+      },
+      {
+        "en": "Why do you always have a chip on your shoulder?",
+        "ko": "너는 왜 늘 시비조야?"
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "idiom",
+    "term": "kick the bucket",
+    "meaning": "죽다 (속어)",
+    "note": "가볍고 익살스러운 말투라 실제 조문 상황에선 쓰면 안 됨. 'bucket list'(죽기 전에 할 일 목록)가 여기서 나옴.",
+    "examples": [
+      {
+        "en": "I want to see the pyramids before I kick the bucket.",
+        "ko": "죽기 전에 피라미드를 보고 싶어."
+      },
+      {
+        "en": "My old laptop finally kicked the bucket.",
+        "ko": "내 낡은 노트북이 드디어 사망했어."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "idiom",
+    "term": "out of sight, out of mind",
+    "meaning": "눈에서 멀어지면 마음에서도 멀어진다",
+    "note": "속담. 안 보이면 잊게 된다는 뜻으로 물건, 사람, 일 모두에 씀.",
+    "examples": [
+      {
+        "en": "I put the snacks in the cupboard. Out of sight, out of mind.",
+        "ko": "간식을 찬장에 넣었어. 안 보이면 안 먹게 되니까."
+      },
+      {
+        "en": "After he moved away, it was out of sight, out of mind.",
+        "ko": "그가 이사 가고 나서는 자연스럽게 멀어졌어."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "idiom",
+    "term": "bite the hand that feeds you",
+    "meaning": "은혜를 원수로 갚다",
+    "note": "도와주거나 먹여 살려주는 사람을 배신·비난할 때.",
+    "examples": [
+      {
+        "en": "Criticizing your biggest client is biting the hand that feeds you.",
+        "ko": "가장 큰 고객을 비난하는 건 은혜를 원수로 갚는 거야."
+      },
+      {
+        "en": "Don't bite the hand that feeds you.",
+        "ko": "도와준 사람 뒤통수치지 마."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "idiom",
+    "term": "curiosity killed the cat",
+    "meaning": "호기심이 지나치면 화를 부른다",
+    "note": "남의 일을 너무 캐묻지 말라고 할 때. 대답으로 'Satisfaction brought it back'이라고 받아치기도 함.",
+    "examples": [
+      {
+        "en": "Don't open that box. Curiosity killed the cat.",
+        "ko": "그 상자 열지 마. 호기심이 화를 불러."
+      },
+      {
+        "en": "I asked what was in the letter, and she just said, 'Curiosity killed the cat.'",
+        "ko": "편지에 뭐라고 써 있냐고 물었더니 '너무 알려고 하지 마'라고만 했어."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "idiom",
+    "term": "ignorance is bliss",
+    "meaning": "모르는 게 약이다",
+    "note": "나쁜 소식이나 불편한 진실은 모르는 편이 마음 편할 때.",
+    "examples": [
+      {
+        "en": "I don't want to know the price. Ignorance is bliss.",
+        "ko": "가격 알고 싶지 않아. 모르는 게 약이야."
+      },
+      {
+        "en": "Sometimes ignorance is bliss when it comes to office gossip.",
+        "ko": "회사 뒷담화는 가끔 모르는 게 약이야."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "idiom",
+    "term": "over the long haul",
+    "meaning": "장기적으로 (보면)",
+    "note": "'in the long run'과 비슷. 'for the long haul'은 '오래 버틸 각오로'.",
+    "examples": [
+      {
+        "en": "Over the long haul, saving a little every month really adds up.",
+        "ko": "장기적으로 보면 매달 조금씩 모은 게 크게 쌓여."
+      },
+      {
+        "en": "We're in this for the long haul.",
+        "ko": "우리는 오래 갈 각오로 하고 있어."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "clash",
+    "meaning": "(동/명) 충돌하다, 대립하다; 충돌",
+    "note": "G20 참가국들이 우크라이나 문제로 충돌. 'clash over ~'(~을 두고 충돌), 'clash with ~'. 색이 안 어울릴 때도 씀.",
+    "examples": [
+      {
+        "en": "Leaders clashed over Ukraine at the summit.",
+        "ko": "정상회의에서 정상들이 우크라이나 문제로 충돌했다."
+      },
+      {
+        "en": "Your tie clashes with your shirt.",
+        "ko": "넥타이가 셔츠랑 안 어울려."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "bilateral",
+    "meaning": "(형) 양자의, 쌍방의",
+    "note": "두 나라 간의. 'bilateral trade deal/talks'. 여러 나라 간은 multilateral.",
+    "examples": [
+      {
+        "en": "The president signed bilateral trade deals with India and Vietnam.",
+        "ko": "대통령은 인도, 베트남과 양자 무역협정에 서명했다."
+      },
+      {
+        "en": "The two sides held bilateral talks on the sidelines of the summit.",
+        "ko": "양측은 정상회의 중 따로 양자 회담을 가졌다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "scam",
+    "meaning": "(명/동) 사기(치다)",
+    "note": "말레이시아 금 투자 사기로 27명 체포. 'investment scam', 'phone scam', 'scammer'(사기꾼).",
+    "examples": [
+      {
+        "en": "Police arrested 27 people over a gold investment scam.",
+        "ko": "경찰은 금 투자 사기와 관련해 27명을 체포했다."
+      },
+      {
+        "en": "That email is obviously a scam.",
+        "ko": "그 이메일은 딱 봐도 사기야."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "arrest",
+    "meaning": "(동/명) 체포하다; 체포",
+    "note": "'be arrested for/over ~'(~로 체포되다), 'under arrest'(체포된 상태).",
+    "examples": [
+      {
+        "en": "Several suspects were arrested in connection with the scheme.",
+        "ko": "그 사기와 관련해 용의자 여러 명이 체포됐다."
+      },
+      {
+        "en": "You're under arrest.",
+        "ko": "당신을 체포합니다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "fraud",
+    "meaning": "(명) 사기(죄), 사기꾼",
+    "note": "scam보다 법적·격식 있는 말. 'tax fraud', 'commit fraud', 'fraud charges'.",
+    "examples": [
+      {
+        "en": "He was charged with fraud after the investment collapsed.",
+        "ko": "투자가 무너진 뒤 그는 사기 혐의로 기소됐다."
+      },
+      {
+        "en": "The bank flagged the payment as possible fraud.",
+        "ko": "은행은 그 결제를 사기 의심 건으로 표시했다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "decline",
+    "meaning": "(동) (정중히) 거절하다; 감소하다",
+    "note": "푸틴이 트럼프의 대면 참석 초청을 거절. 'decline an invitation'. 뉴스에선 '감소하다'(sales declined) 뜻으로도 자주 나옴.",
+    "examples": [
+      {
+        "en": "He declined an invitation to attend the summit in person.",
+        "ko": "그는 정상회의 대면 참석 초청을 거절했다."
+      },
+      {
+        "en": "Home sales declined for the third straight month.",
+        "ko": "주택 판매가 3개월 연속 감소했다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "virtually",
+    "meaning": "(부) 화상으로, 온라인으로; 사실상",
+    "note": "'join virtually'(화상으로 참석하다). '거의, 사실상'(virtually impossible) 뜻도 매우 흔함.",
+    "examples": [
+      {
+        "en": "Putin joined the meeting virtually.",
+        "ko": "푸틴은 화상으로 회의에 참여했다."
+      },
+      {
+        "en": "It's virtually impossible to get tickets now.",
+        "ko": "지금 표 구하는 건 사실상 불가능해."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "uphold",
+    "meaning": "(동) (판결·법을) 유지하다, 지지하다",
+    "note": "대법원이 텍사스 십계명 교실 게시 요구를 허용한 보도 맥락. 'uphold a ruling/law', 'uphold values'.",
+    "examples": [
+      {
+        "en": "The court upheld the state law.",
+        "ko": "법원은 그 주 법을 유지(지지)했다."
+      },
+      {
+        "en": "We must uphold the highest standards.",
+        "ko": "우리는 최고 수준의 기준을 지켜야 한다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "explosion",
+    "meaning": "(명) 폭발, 급증",
+    "note": "가나 제마 유조차 폭발 사고 보도. 'population explosion'(인구 급증)처럼 비유적으로도 씀. 동사 explode.",
+    "examples": [
+      {
+        "en": "Residents are still recovering from the tanker explosion.",
+        "ko": "주민들은 아직 유조차 폭발 사고에서 회복 중이다."
+      },
+      {
+        "en": "The app saw an explosion in new users.",
+        "ko": "그 앱은 신규 사용자가 폭발적으로 늘었다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "participant",
+    "meaning": "(명) 참가자",
+    "note": "'summit participants', 'study participants'. 동사 participate in.",
+    "examples": [
+      {
+        "en": "Participants clashed over how to end the war.",
+        "ko": "참가자들은 전쟁을 끝낼 방법을 두고 대립했다."
+      },
+      {
+        "en": "All participants will receive a certificate.",
+        "ko": "모든 참가자는 수료증을 받습니다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "phrase",
+    "term": "in person",
+    "meaning": "직접, 대면으로",
+    "note": "'online/virtually'의 반대. 'meet in person', 'in-person meeting'(형용사형은 하이픈).",
+    "examples": [
+      {
+        "en": "It's nice to finally meet you in person.",
+        "ko": "드디어 직접 뵙네요."
+      },
+      {
+        "en": "Is the interview online or in person?",
+        "ko": "면접은 온라인이야, 대면이야?"
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "phrase",
+    "term": "I'm on it",
+    "meaning": "제가 할게요, 바로 처리할게요",
+    "note": "부탁받은 일을 곧바로 맡겠다는 짧은 대답. 업무에서 아주 흔함.",
+    "examples": [
+      {
+        "en": "Can someone call the client? — I'm on it.",
+        "ko": "누가 고객한테 전화 좀 해 줄래? — 제가 할게요."
+      },
+      {
+        "en": "Don't worry about the report. I'm on it.",
+        "ko": "보고서는 걱정 마. 내가 처리하고 있어."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "phrase",
+    "term": "what's the point (of ~ing)?",
+    "meaning": "(~해봤자) 무슨 소용이야?",
+    "note": "허무함이나 의미 없음을 말할 때. 'There's no point in ~ing'와 같은 맥락.",
+    "examples": [
+      {
+        "en": "What's the point of arguing? He won't listen.",
+        "ko": "말다툼해서 뭐 해? 걔는 안 들어."
+      },
+      {
+        "en": "What's the point of cleaning if it gets messy again?",
+        "ko": "다시 어질러질 텐데 치워서 뭐 해?"
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "phrase",
+    "term": "it doesn't matter",
+    "meaning": "상관없어, 중요하지 않아",
+    "note": "선택을 맡길 때나 사과를 받아줄 때. 'It doesn't matter to me'로도 씀.",
+    "examples": [
+      {
+        "en": "Pizza or pasta? — It doesn't matter. You choose.",
+        "ko": "피자 아니면 파스타? — 상관없어. 네가 골라."
+      },
+      {
+        "en": "It doesn't matter who started it.",
+        "ko": "누가 먼저 시작했는지는 중요하지 않아."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "phrase",
+    "term": "I'm good",
+    "meaning": "괜찮아요(사양할게요), 잘 지내요",
+    "note": "권유를 거절할 때 'No, thanks'처럼 씀. 안부 대답으로도 씀.",
+    "examples": [
+      {
+        "en": "Want some more coffee? — I'm good, thanks.",
+        "ko": "커피 더 드릴까요? — 괜찮아요, 고마워요."
+      },
+      {
+        "en": "How are you? — I'm good. You?",
+        "ko": "잘 지내? — 잘 지내. 너는?"
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "phrase",
+    "term": "having said that",
+    "meaning": "그렇긴 하지만, 그런데도",
+    "note": "앞 말을 인정한 뒤 반대 의견을 덧붙일 때. 'That said'와 같고 'however'보다 말투가 자연스러움.",
+    "examples": [
+      {
+        "en": "The hotel is expensive. Having said that, the service is amazing.",
+        "ko": "호텔은 비싸. 그렇긴 해도 서비스는 끝내줘."
+      },
+      {
+        "en": "I don't love my job. Having said that, I've learned a lot.",
+        "ko": "일이 아주 좋은 건 아니야. 그래도 많이 배웠어."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "phrase",
+    "term": "for instance",
+    "meaning": "예를 들어",
+    "note": "'for example'과 같은 뜻. 문장 앞, 중간, 끝 어디에나 씀.",
+    "examples": [
+      {
+        "en": "Some fruits, for instance bananas, are high in potassium.",
+        "ko": "어떤 과일들, 예를 들어 바나나는 칼륨이 많아."
+      },
+      {
+        "en": "You could try a new hobby. Painting, for instance.",
+        "ko": "새 취미를 해 봐도 돼. 예를 들어 그림."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "phrase",
+    "term": "I'm in",
+    "meaning": "나도 낄게, 나도 할래",
+    "note": "계획이나 제안에 참여하겠다는 대답. 빠질 땐 'I'm out'. 'Count me in'과 같음.",
+    "examples": [
+      {
+        "en": "We're going bowling tonight. — I'm in!",
+        "ko": "오늘 밤 볼링 치러 가. — 나도 갈래!"
+      },
+      {
+        "en": "If you're ordering pizza, I'm in.",
+        "ko": "피자 시킬 거면 나도 낄게."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "phrase",
+    "term": "could you please ~?",
+    "meaning": "~해 주시겠어요?",
+    "note": "정중한 부탁의 기본 틀. 더 공손하게는 'Would you mind ~ing?'.",
+    "examples": [
+      {
+        "en": "Could you please send me the file again?",
+        "ko": "파일 다시 보내 주시겠어요?"
+      },
+      {
+        "en": "Could you please keep it down?",
+        "ko": "좀 조용히 해 주시겠어요?"
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "phrase",
+    "term": "I'm looking for ~",
+    "meaning": "~을 찾고 있어요",
+    "note": "가게, 길 찾기, 구직 등에서 자주 씀. 'I'm looking forward to ~'(기대하다)와 헷갈리지 말 것.",
+    "examples": [
+      {
+        "en": "Excuse me, I'm looking for the restroom.",
+        "ko": "실례합니다, 화장실 찾고 있어요."
+      },
+      {
+        "en": "I'm looking for a gift for my mom.",
+        "ko": "엄마 선물을 찾고 있어요."
+      }
+    ],
+    "added": "2026-12-16"
   }
 ]
