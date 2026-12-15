@@ -23829,5 +23829,152 @@
       }
     ],
     "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "defray",
+    "meaning": "(동) (비용을) 부담하다, 대다",
+    "note": "격식 있는 표현으로 cover the cost와 비슷합니다. 여기서는 맥도날드가 개선 비용 일부를 부담한다는 뜻입니다.",
+    "examples": [
+      {
+        "en": "The company will defray the cost of your travel.",
+        "ko": "회사가 당신의 출장 비용을 부담할 것이다."
+      },
+      {
+        "en": "Donations helped defray the expenses of the event.",
+        "ko": "기부금이 행사 비용을 충당하는 데 도움이 되었다."
+      },
+      {
+        "en": "The grant defrays part of the tuition.",
+        "ko": "그 보조금은 등록금의 일부를 충당해 준다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "upgrade",
+    "meaning": "(명) 개선, 업그레이드",
+    "note": "기존 시설이나 제품을 더 좋게 바꾸는 것입니다. 여기서는 매장 개선 작업을 가리킵니다.",
+    "examples": [
+      {
+        "en": "The hotel is planning a major upgrade next year.",
+        "ko": "그 호텔은 내년에 대대적인 개선을 계획하고 있다."
+      },
+      {
+        "en": "I need a software upgrade on my phone.",
+        "ko": "내 휴대폰에 소프트웨어 업그레이드가 필요하다."
+      },
+      {
+        "en": "The airport upgrades will take two years.",
+        "ko": "공항 개선 공사는 2년이 걸릴 것이다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "phrase",
+    "term": "in discussions over",
+    "meaning": "~을 두고 논의 중인",
+    "note": "over 뒤에 논의 주제가 옵니다. 여기서는 계획의 세부 사항을 협의 중이라는 뜻입니다.",
+    "examples": [
+      {
+        "en": "The two companies are in discussions over a merger.",
+        "ko": "두 회사는 합병을 두고 논의 중이다."
+      },
+      {
+        "en": "We are in discussions over the new contract.",
+        "ko": "우리는 새 계약을 두고 논의 중이다."
+      },
+      {
+        "en": "They are in discussions over the price.",
+        "ko": "그들은 가격을 두고 논의 중이다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "specifics",
+    "meaning": "(명) 세부 사항",
+    "note": "details와 비슷하며 보통 복수형으로 씁니다. 여기서는 계획의 구체적 내용을 뜻합니다.",
+    "examples": [
+      {
+        "en": "I don't know the specifics of the deal.",
+        "ko": "나는 그 거래의 세부 사항은 모른다."
+      },
+      {
+        "en": "Can you give me some specifics?",
+        "ko": "구체적인 내용을 좀 알려주실 수 있나요?"
+      },
+      {
+        "en": "The specifics will be announced later.",
+        "ko": "세부 사항은 나중에 발표될 것이다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "perception",
+    "meaning": "(명) 인식, 인상",
+    "note": "사람들이 무언가를 어떻게 보는지를 뜻합니다. 여기서는 소비자의 맥도날드에 대한 인식입니다.",
+    "examples": [
+      {
+        "en": "Public perception of the brand has changed.",
+        "ko": "그 브랜드에 대한 대중의 인식이 바뀌었다."
+      },
+      {
+        "en": "Her perception of him was wrong.",
+        "ko": "그에 대한 그녀의 인식은 잘못되었다."
+      },
+      {
+        "en": "Perception matters in business.",
+        "ko": "사업에서는 인식이 중요하다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "trail",
+    "meaning": "(동) 뒤처지다, 뒤따르다",
+    "note": "경쟁에서 뒤처질 때 씁니다. 여기서는 품질 면에서 경쟁사보다 뒤진다는 뜻입니다.",
+    "examples": [
+      {
+        "en": "Our team trails by two points.",
+        "ko": "우리 팀이 2점 뒤지고 있다."
+      },
+      {
+        "en": "The company trails its rivals in sales.",
+        "ko": "그 회사는 매출에서 경쟁사에 뒤처진다."
+      },
+      {
+        "en": "He trailed behind the group.",
+        "ko": "그는 무리 뒤에서 따라갔다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "phrase",
+    "term": "market share",
+    "meaning": "시장 점유율",
+    "note": "시장에서 한 회사가 차지하는 비율입니다. gain/lose market share로 자주 씁니다.",
+    "examples": [
+      {
+        "en": "The firm is losing market share.",
+        "ko": "그 회사는 시장 점유율을 잃고 있다."
+      },
+      {
+        "en": "They gained market share last year.",
+        "ko": "그들은 작년에 시장 점유율을 늘렸다."
+      },
+      {
+        "en": "Apple has a large market share.",
+        "ko": "애플은 시장 점유율이 크다."
+      }
+    ],
+    "added": "2026-12-16"
   }
 ]
