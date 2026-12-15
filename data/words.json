@@ -23766,5 +23766,68 @@
       }
     ],
     "added": "2026-12-15"
+  },
+  {
+    "type": "phrase",
+    "term": "according to people familiar with the meeting",
+    "meaning": "회의 내용을 아는 관계자들에 따르면",
+    "note": "기사에서 익명 취재원을 밝힐 때 쓰는 표현입니다. 저장된 'people familiar with the matter'와 비슷합니다. 여기서는 회의 내용의 출처를 나타냅니다.",
+    "examples": [
+      {
+        "en": "The deal is close, according to people familiar with the talks.",
+        "ko": "관계자들에 따르면 협상이 타결에 가깝다."
+      },
+      {
+        "en": "According to people familiar with the plan, it will start in May.",
+        "ko": "계획에 정통한 관계자들에 따르면 5월에 시작된다."
+      },
+      {
+        "en": "He will resign, according to people familiar with the situation.",
+        "ko": "상황을 아는 관계자들에 따르면 그는 사임할 것이다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "install",
+    "meaning": "(동) 설치하다",
+    "note": "기계나 프로그램을 설치할 때 씁니다. 여기서는 반죽 입히는 기계를 설치하는 것을 뜻합니다.",
+    "examples": [
+      {
+        "en": "We installed a new heater at home.",
+        "ko": "우리는 집에 새 히터를 설치했다."
+      },
+      {
+        "en": "Please install the app first.",
+        "ko": "먼저 앱을 설치해 주세요."
+      },
+      {
+        "en": "They installed cameras at the door.",
+        "ko": "그들은 문에 카메라를 설치했다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "restore",
+    "meaning": "(동) 복원하다, 되살리다",
+    "note": "원래 상태로 되돌린다는 뜻입니다. 여기서는 놀이 공간을 다시 만든다는 의미입니다.",
+    "examples": [
+      {
+        "en": "They restored the old building.",
+        "ko": "그들은 오래된 건물을 복원했다."
+      },
+      {
+        "en": "Power was restored after an hour.",
+        "ko": "한 시간 후 전기가 복구되었다."
+      },
+      {
+        "en": "I want to restore my old bike.",
+        "ko": "나는 낡은 자전거를 복원하고 싶다."
+      }
+    ],
+    "added": "2026-12-16"
   }
 ]
