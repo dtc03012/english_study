@@ -15,6 +15,18 @@ const event = JSON.parse(fs.readFileSync(process.env.GITHUB_EVENT_PATH, "utf8"))
 const text = (event.client_payload?.text || "").trim();
 const word = (event.client_payload?.word || "").trim();
 
+// ntfy.sh rate-limits by IP, and GitHub runners share IPs: retry on 429 and server errors.
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+async function ntfyFetch(url, init) {
+  let res;
+  for (const wait of [3000, 6000, 12000, 24000, 0]) {
+    res = await fetch(url, init);
+    if (res.status !== 429 && res.status < 500) return res;
+    if (wait) await sleep(wait);
+  }
+  return res;
+}
+
 async function notify(title, message) {
   // ntfy messages are limited to 4096 bytes; split long ones.
   const chunks = [];
@@ -25,7 +37,7 @@ async function notify(title, message) {
   }
   if (cur.trim()) chunks.push(cur);
   for (const [i, chunk] of chunks.entries()) {
-    const res = await fetch("https://ntfy.sh/", {
+    const res = await ntfyFetch("https://ntfy.sh/", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
@@ -47,22 +59,28 @@ if (/^https?:\/\/\S+$/.test(text)) {
 // Screenshot mode: find the newest image attachment in the inbox topic.
 let image = null;
 if (!text && !word) {
-  const res = await fetch(`https://ntfy.sh/${process.env.NTFY_TOPIC}-inbox/json?poll=1&since=10m`);
-  if (!res.ok) throw new Error(`ntfy inbox failed: ${res.status}`);
-  const msgs = (await res.text()).split("\n").filter(Boolean).map((l) => JSON.parse(l))
-    .filter((m) => m.event === "message");
-  const latest = msgs.filter((m) => m.attachment?.type?.startsWith("image/")
-    && m.attachment.url.startsWith("https://ntfy.sh/file/")).at(-1);
+  // The signal can arrive before the upload finishes: poll a few times.
+  let msgs = [];
+  let latest;
+  for (let i = 0; i < 3 && !latest; i++) {
+    if (i) await sleep(10000);
+    const res = await ntfyFetch(`https://ntfy.sh/${process.env.NTFY_TOPIC}-inbox/json?poll=1&since=10m`);
+    if (!res.ok) throw new Error(`ntfy inbox failed: ${res.status}`);
+    msgs = (await res.text()).split("\n").filter(Boolean).map((l) => JSON.parse(l))
+      .filter((m) => m.event === "message");
+    latest = msgs.filter((m) => m.attachment?.type?.startsWith("image/")
+      && m.attachment.url.startsWith("https://ntfy.sh/file/")).at(-1);
+  }
   if (!latest) {
     await notify("WSJ 해석 실패", "최근 10분 안에 올라온 스크린샷이 없어요.");
     process.exit(0);
   }
   // The phone can fire twice for one screenshot; skip an image an earlier run already took.
   if (msgs.some((m) => m.message === `done:${latest.id}`)) process.exit(0);
-  const done = await fetch(`https://ntfy.sh/${process.env.NTFY_TOPIC}-inbox`, { method: "POST", body: `done:${latest.id}` });
+  const done = await ntfyFetch(`https://ntfy.sh/${process.env.NTFY_TOPIC}-inbox`, { method: "POST", body: `done:${latest.id}` });
   if (!done.ok) throw new Error(`ntfy inbox mark failed: ${done.status}`);
   const att = latest.attachment;
-  const img = await fetch(att.url);
+  const img = await ntfyFetch(att.url);
   if (!img.ok) throw new Error(`screenshot download failed: ${img.status}`);
   const data = Buffer.from(await img.arrayBuffer()).toString("base64");
   if (data.length > 5 * 1024 * 1024) {
