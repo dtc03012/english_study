@@ -23556,5 +23556,215 @@
       }
     ],
     "added": "2026-12-15"
+  },
+  {
+    "type": "idiom",
+    "term": "keep up with",
+    "meaning": "~을 따라가다, 뒤처지지 않다",
+    "note": "속도나 변화, 요구를 따라잡는다는 뜻. 여기서는 소규모 운영자들이 본사의 지침을 따라가지 못한다는 의미로 쓰임.",
+    "examples": [
+      {
+        "en": "It's hard to keep up with new technology.",
+        "ko": "새로운 기술을 따라가기는 어렵다."
+      },
+      {
+        "en": "I walk fast, so it's hard for him to keep up with me.",
+        "ko": "나는 빨리 걸어서 그가 나를 따라오기 어렵다."
+      },
+      {
+        "en": "She reads the news every day to keep up with events.",
+        "ko": "그녀는 소식을 놓치지 않으려고 매일 뉴스를 읽는다."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "idiom",
+    "term": "squeeze out",
+    "meaning": "~을 밀어내다, 몰아내다",
+    "note": "경쟁이나 압박으로 누군가를 시장·자리에서 쫓아낸다는 뜻. 여기서는 큰 업체가 작은 운영자들을 밀어낸다는 의미로 쓰임.",
+    "examples": [
+      {
+        "en": "Big supermarkets are squeezing out small shops.",
+        "ko": "대형 마트가 작은 가게들을 밀어내고 있다."
+      },
+      {
+        "en": "Rising rents squeezed out many artists from the area.",
+        "ko": "임대료 상승으로 많은 예술가들이 그 지역에서 밀려났다."
+      },
+      {
+        "en": "Don't let the new rule squeeze you out of the race.",
+        "ko": "새 규칙 때문에 경쟁에서 밀려나지 마세요."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "word",
+    "term": "mandate",
+    "meaning": "(명) 지시, 의무 규정",
+    "note": "공식적으로 요구되는 명령이나 지침. 여기서는 본사가 가맹점에 내리는 요구사항을 가리킴.",
+    "examples": [
+      {
+        "en": "The company issued a new mandate on remote work.",
+        "ko": "회사는 원격 근무에 관한 새 지침을 내렸다."
+      },
+      {
+        "en": "The mask mandate ended last year.",
+        "ko": "마스크 의무 규정은 작년에 끝났다."
+      },
+      {
+        "en": "Staff complained about the mandate.",
+        "ko": "직원들은 그 지침에 불만을 제기했다."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "idiom",
+    "term": "lay out",
+    "meaning": "~을 상세히 설명하다, 제시하다",
+    "note": "계획이나 의견을 체계적으로 보여주는 표현. 여기서는 CEO가 개선안을 제시했다는 의미로 쓰임.",
+    "examples": [
+      {
+        "en": "She laid out her plan to the team.",
+        "ko": "그녀는 팀에게 자신의 계획을 설명했다."
+      },
+      {
+        "en": "The report lays out three main options.",
+        "ko": "보고서는 세 가지 주요 선택지를 제시한다."
+      },
+      {
+        "en": "Let me lay out the rules first.",
+        "ko": "먼저 규칙부터 설명할게요."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "idiom",
+    "term": "settle on",
+    "meaning": "~으로 결정하다, 정하다",
+    "note": "여러 선택지 중 오래 고민한 끝에 하나로 정한다는 뜻. 여기서는 투자 계획으로 가닥을 잡았다는 의미.",
+    "examples": [
+      {
+        "en": "We finally settled on a date for the party.",
+        "ko": "우리는 마침내 파티 날짜를 정했다."
+      },
+      {
+        "en": "He settled on the blue car.",
+        "ko": "그는 파란 차로 결정했다."
+      },
+      {
+        "en": "Have you settled on a name yet?",
+        "ko": "이름은 정했나요?"
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "phrase",
+    "term": "risk heat",
+    "meaning": "비난·압박을 감수하다",
+    "note": "heat은 '압박, 비난'을 뜻하는 구어적 표현. take heat(비난을 받다)도 자주 씀. 여기서는 본사의 압박을 받을 위험을 의미.",
+    "examples": [
+      {
+        "en": "The mayor took heat for the decision.",
+        "ko": "시장은 그 결정으로 비난을 받았다."
+      },
+      {
+        "en": "If you skip the meeting, you'll catch heat from the boss.",
+        "ko": "회의를 빠지면 상사에게 압박을 받을 거야."
+      },
+      {
+        "en": "He is under heat from fans.",
+        "ko": "그는 팬들로부터 거센 비난을 받고 있다."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "word",
+    "term": "counter",
+    "meaning": "(동) 대응하다, 맞서다",
+    "note": "위협이나 공격에 맞대응한다는 뜻. 여기서는 경쟁업체의 위협에 맞서야 한다는 의미로 쓰임.",
+    "examples": [
+      {
+        "en": "The team countered the attack quickly.",
+        "ko": "팀은 공격에 재빨리 맞섰다."
+      },
+      {
+        "en": "How can we counter false rumors?",
+        "ko": "잘못된 소문에 어떻게 대응할 수 있을까?"
+      },
+      {
+        "en": "They countered with a better offer.",
+        "ko": "그들은 더 나은 제안으로 맞받았다."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "idiom",
+    "term": "keep pace with",
+    "meaning": "~와 보조를 맞추다, 뒤처지지 않다",
+    "note": "keep up with와 비슷하나 '속도·수준을 맞추다'는 뉘앙스. 여기서는 경쟁사의 치킨 샌드위치 수준에 맞춘다는 의미.",
+    "examples": [
+      {
+        "en": "Wages haven't kept pace with prices.",
+        "ko": "임금이 물가를 따라가지 못했다."
+      },
+      {
+        "en": "It's hard to keep pace with the changing market.",
+        "ko": "변하는 시장에 보조를 맞추기는 어렵다."
+      },
+      {
+        "en": "She works hard to keep pace with her classmates.",
+        "ko": "그녀는 반 친구들에게 뒤처지지 않으려고 열심히 한다."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "word",
+    "term": "substitute",
+    "meaning": "(명) 대체품, 대용품",
+    "note": "다른 것을 대신하는 것. 여기서는 우유 대신 쓰는 유제품 대체품을 뜻함.",
+    "examples": [
+      {
+        "en": "Honey is a good substitute for sugar.",
+        "ko": "꿀은 설탕의 좋은 대체품이다."
+      },
+      {
+        "en": "There is no substitute for hard work.",
+        "ko": "노력을 대신할 수 있는 것은 없다."
+      },
+      {
+        "en": "I used oat milk as a milk substitute.",
+        "ko": "나는 우유 대신 귀리 우유를 썼다."
+      }
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "type": "idiom",
+    "term": "compete with",
+    "meaning": "~와 경쟁하다",
+    "note": "compete with/against 모두 가능. 여기서는 인기 커피 체인과 경쟁한다는 의미.",
+    "examples": [
+      {
+        "en": "Small shops can't compete with online stores on price.",
+        "ko": "작은 가게는 가격으로 온라인 상점과 경쟁할 수 없다."
+      },
+      {
+        "en": "She competes with her brother in everything.",
+        "ko": "그녀는 모든 일에서 오빠와 경쟁한다."
+      },
+      {
+        "en": "Our team will compete with the best schools.",
+        "ko": "우리 팀은 최고의 학교들과 경쟁할 것이다."
+      }
+    ],
+    "added": "2026-12-15"
   }
 ]
