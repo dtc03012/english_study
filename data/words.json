@@ -23976,5 +23976,257 @@
       }
     ],
     "added": "2026-12-16"
+  },
+  {
+    "type": "phrase",
+    "term": "among consumers",
+    "meaning": "소비자들 사이에서",
+    "note": "among은 '~ 사이에서, ~ 가운데'라는 뜻입니다. 여기서는 소비자들 사이의 인식이 개선되었다는 의미로 쓰였습니다.",
+    "examples": [
+      {
+        "en": "The new phone is popular among teenagers.",
+        "ko": "그 새 휴대폰은 십대들 사이에서 인기가 있다."
+      },
+      {
+        "en": "Anger among workers is growing.",
+        "ko": "직원들 사이에서 분노가 커지고 있다."
+      },
+      {
+        "en": "The song is a favorite among my friends.",
+        "ko": "그 노래는 내 친구들 사이에서 인기 있는 곡이다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "phrase",
+    "term": "customer-insights firm",
+    "meaning": "고객 분석 업체",
+    "note": "insight는 '통찰'이라는 뜻으로, 고객 데이터를 분석해 주는 회사를 말합니다. 여기서는 조사 결과의 출처로 소개되었습니다.",
+    "examples": [
+      {
+        "en": "A customer-insights firm ran the survey.",
+        "ko": "고객 분석 업체가 그 설문을 진행했다."
+      },
+      {
+        "en": "She works at a customer-insights firm in Seoul.",
+        "ko": "그녀는 서울의 고객 분석 업체에서 일한다."
+      },
+      {
+        "en": "The customer-insights firm shared its findings.",
+        "ko": "그 고객 분석 업체는 조사 결과를 공유했다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "phrase",
+    "term": "I don't care where ~",
+    "meaning": "~가 어디든 상관없다",
+    "note": "I don't care + 의문사(where/what/who) 형태로 '~든 신경 쓰지 않는다'는 뜻입니다. 여기서는 점유율의 출처를 따지지 않겠다는 의미로 쓰였습니다.",
+    "examples": [
+      {
+        "en": "I don't care where we eat.",
+        "ko": "어디서 먹든 상관없어."
+      },
+      {
+        "en": "I don't care who wins.",
+        "ko": "누가 이기든 상관없어."
+      },
+      {
+        "en": "She doesn't care what people say.",
+        "ko": "그녀는 사람들이 뭐라 하든 신경 쓰지 않는다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "share gains",
+    "meaning": "(명) 점유율 상승",
+    "note": "gain은 '증가, 이득'이라는 뜻입니다. 여기서는 맥도날드가 시장 점유율을 늘리는 것을 가리킵니다.",
+    "examples": [
+      {
+        "en": "The company reported share gains in Asia.",
+        "ko": "그 회사는 아시아에서 점유율 상승을 보고했다."
+      },
+      {
+        "en": "Share gains came at a cost.",
+        "ko": "점유율 상승에는 대가가 따랐다."
+      },
+      {
+        "en": "They focus on share gains.",
+        "ko": "그들은 점유율 상승에 집중한다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "phrase",
+    "term": "be primed to",
+    "meaning": "~할 준비가 되어 있다",
+    "note": "prime은 '준비시키다'라는 뜻으로, be primed to는 곧 ~할 태세라는 의미입니다. 여기서는 제안이 교체를 가속할 가능성이 크다는 뜻으로 쓰였습니다.",
+    "examples": [
+      {
+        "en": "The team is primed to win the title.",
+        "ko": "그 팀은 우승할 태세다."
+      },
+      {
+        "en": "Markets are primed to rise.",
+        "ko": "시장은 오를 준비가 되어 있다."
+      },
+      {
+        "en": "She was primed to speak.",
+        "ko": "그녀는 말할 준비가 되어 있었다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "accelerate",
+    "meaning": "(동) 가속하다, 빠르게 하다",
+    "note": "speed up과 비슷하지만 더 격식 있는 표현입니다. 여기서는 점주 교체 속도가 빨라진다는 의미입니다.",
+    "examples": [
+      {
+        "en": "The company wants to accelerate growth.",
+        "ko": "그 회사는 성장을 가속하고 싶어 한다."
+      },
+      {
+        "en": "Stress can accelerate aging.",
+        "ko": "스트레스는 노화를 앞당길 수 있다."
+      },
+      {
+        "en": "The car accelerated quickly.",
+        "ko": "그 차는 빠르게 가속했다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "turnover",
+    "meaning": "(명) 교체율, 이직률",
+    "note": "사람이나 사업체가 바뀌는 비율을 뜻합니다. 여기서는 가맹점주가 바뀌는 것을 말합니다.",
+    "examples": [
+      {
+        "en": "The store has high staff turnover.",
+        "ko": "그 가게는 직원 이직률이 높다."
+      },
+      {
+        "en": "Turnover fell last year.",
+        "ko": "작년에 교체율이 떨어졌다."
+      },
+      {
+        "en": "Low turnover saves money.",
+        "ko": "낮은 이직률은 비용을 아낀다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "shrinking",
+    "meaning": "(형) 줄어드는",
+    "note": "shrink의 현재분사형 형용사로 규모가 작아지는 것을 뜻합니다. 여기서는 가맹점주 기반이 줄고 있음을 나타냅니다.",
+    "examples": [
+      {
+        "en": "The town has a shrinking population.",
+        "ko": "그 마을은 인구가 줄고 있다."
+      },
+      {
+        "en": "A shrinking market is hard to manage.",
+        "ko": "줄어드는 시장은 운영하기 어렵다."
+      },
+      {
+        "en": "Her savings are shrinking.",
+        "ko": "그녀의 저축이 줄어들고 있다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "phrase",
+    "term": "a decade ago",
+    "meaning": "10년 전에",
+    "note": "decade는 10년이라는 뜻입니다. 여기서는 현재와 10년 전 수치를 비교하는 데 쓰였습니다.",
+    "examples": [
+      {
+        "en": "I moved here a decade ago.",
+        "ko": "나는 10년 전에 여기로 이사 왔다."
+      },
+      {
+        "en": "Prices were lower a decade ago.",
+        "ko": "10년 전에는 가격이 더 낮았다."
+      },
+      {
+        "en": "We met a decade ago.",
+        "ko": "우리는 10년 전에 만났다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "phrase",
+    "term": "compared with",
+    "meaning": "~와 비교하면",
+    "note": "compared to와 거의 같은 뜻입니다. 여기서는 10년 전과 지금의 매장 수를 비교합니다.",
+    "examples": [
+      {
+        "en": "Compared with last year, sales are up.",
+        "ko": "작년과 비교하면 매출이 올랐다."
+      },
+      {
+        "en": "Compared with Seoul, Busan is calmer.",
+        "ko": "서울에 비하면 부산은 더 조용하다."
+      },
+      {
+        "en": "He is tall compared with me.",
+        "ko": "그는 나에 비해 키가 크다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "idiom",
+    "term": "change hands",
+    "meaning": "주인이 바뀌다, 소유권이 넘어가다",
+    "note": "사업체나 물건의 소유자가 바뀔 때 씁니다. 여기서는 매장이 다른 점주에게 넘어갔다는 의미입니다.",
+    "examples": [
+      {
+        "en": "The restaurant changed hands last year.",
+        "ko": "그 식당은 작년에 주인이 바뀌었다."
+      },
+      {
+        "en": "The house has changed hands twice.",
+        "ko": "그 집은 두 번 주인이 바뀌었다."
+      },
+      {
+        "en": "Millions of dollars changed hands.",
+        "ko": "수백만 달러가 오갔다."
+      }
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "type": "word",
+    "term": "filing",
+    "meaning": "(명) (공식) 제출 서류, 공시",
+    "note": "회사가 당국에 제출하는 공식 문서를 말합니다. 여기서는 회사 공시 자료를 가리킵니다.",
+    "examples": [
+      {
+        "en": "The filing shows a loss.",
+        "ko": "그 공시는 손실을 보여준다."
+      },
+      {
+        "en": "Check the company's latest filing.",
+        "ko": "회사의 최신 공시를 확인해 봐."
+      },
+      {
+        "en": "The tax filing is due soon.",
+        "ko": "세금 신고 기한이 곧 다가온다."
+      }
+    ],
+    "added": "2026-12-16"
   }
 ]
