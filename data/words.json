@@ -24738,5 +24738,515 @@
       }
     ],
     "added": "2026-12-16"
+  },
+  {
+    "type": "idiom",
+    "term": "wing it",
+    "meaning": "즉흥으로 하다, 준비 없이 부딪히다",
+    "note": "준비나 계획 없이 그 자리에서 대충 해낼 때. 캐주얼. 'play it by ear'와 비슷.",
+    "examples": [
+      {
+        "en": "I didn't prepare a speech, so I'll just wing it.",
+        "ko": "연설 준비를 안 해서 그냥 즉석에서 할게."
+      },
+      {
+        "en": "We forgot the recipe, so we winged it.",
+        "ko": "레시피를 깜빡해서 감으로 만들었어."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "idiom",
+    "term": "give someone a piece of one's mind",
+    "meaning": "~에게 따끔하게 한마디 하다",
+    "note": "화가 나서 직설적으로 불만을 쏟아낼 때. 'tell someone off'와 비슷.",
+    "examples": [
+      {
+        "en": "If he's late again, I'll give him a piece of my mind.",
+        "ko": "또 늦으면 따끔하게 한마디 할 거야."
+      },
+      {
+        "en": "She gave the landlord a piece of her mind about the heating.",
+        "ko": "그녀는 난방 문제로 집주인에게 한바탕 쏘아붙였어."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "idiom",
+    "term": "burn bridges",
+    "meaning": "관계를 끊어버리다, 돌아갈 길을 없애다",
+    "note": "특히 퇴사할 때 'Don't burn your bridges'(좋게 마무리해라)라는 조언으로 많이 씀.",
+    "examples": [
+      {
+        "en": "Be polite when you quit. Don't burn bridges.",
+        "ko": "퇴사할 때 예의 지켜. 관계 끊지 말고."
+      },
+      {
+        "en": "He burned his bridges with his old team.",
+        "ko": "그는 예전 팀과 완전히 척을 졌어."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "idiom",
+    "term": "keep your chin up",
+    "meaning": "기운 내, 힘내",
+    "note": "힘든 상황에 있는 사람을 격려할 때. 'Hang in there'와 비슷.",
+    "examples": [
+      {
+        "en": "Keep your chin up. Things will get better.",
+        "ko": "기운 내. 나아질 거야."
+      },
+      {
+        "en": "She kept her chin up even after losing her job.",
+        "ko": "그녀는 실직한 뒤에도 꿋꿋했어."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "idiom",
+    "term": "easy does it",
+    "meaning": "천천히, 조심조심; 진정해",
+    "note": "무거운 물건을 옮기거나 조심스러운 동작을 할 때, 또는 흥분한 사람을 진정시킬 때. 'Take it easy'와 비슷하지만 '살살 해'라는 동작 지시 느낌이 강함.",
+    "examples": [
+      {
+        "en": "Easy does it. Put the TV down slowly.",
+        "ko": "살살. TV 천천히 내려놔."
+      },
+      {
+        "en": "Easy does it, man. Don't get so angry.",
+        "ko": "진정해. 그렇게 화내지 마."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "idiom",
+    "term": "blow off steam",
+    "meaning": "스트레스를 풀다, 울분을 발산하다",
+    "note": "운동, 수다, 소리 지르기 등으로 쌓인 감정을 풀 때. 'let off steam'도 같은 뜻.",
+    "examples": [
+      {
+        "en": "I go running to blow off steam after work.",
+        "ko": "퇴근하고 스트레스 풀려고 달리기를 해."
+      },
+      {
+        "en": "The kids need to blow off some steam outside.",
+        "ko": "애들이 밖에서 에너지 좀 발산해야 해."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "idiom",
+    "term": "go down the drain",
+    "meaning": "물거품이 되다, 허사가 되다",
+    "note": "돈, 노력, 시간이 낭비될 때. 'down the drain'만으로도 씀.",
+    "examples": [
+      {
+        "en": "All our hard work went down the drain.",
+        "ko": "우리 노력이 전부 물거품이 됐어."
+      },
+      {
+        "en": "That's a lot of money down the drain.",
+        "ko": "그건 돈을 엄청 버린 거야."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "idiom",
+    "term": "shoot the breeze",
+    "meaning": "수다 떨다, 잡담하다",
+    "note": "특별한 주제 없이 한가롭게 이야기할 때. 'chew the fat'과 비슷한 캐주얼 표현.",
+    "examples": [
+      {
+        "en": "We sat on the porch and shot the breeze for hours.",
+        "ko": "현관에 앉아서 몇 시간 동안 수다 떨었어."
+      },
+      {
+        "en": "I don't have time to shoot the breeze right now.",
+        "ko": "지금 잡담할 시간 없어."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "idiom",
+    "term": "two peas in a pod",
+    "meaning": "꼭 닮은 두 사람, 단짝",
+    "note": "외모나 성격이 아주 비슷한 두 사람. 'like two peas in a pod'.",
+    "examples": [
+      {
+        "en": "Those two are like two peas in a pod.",
+        "ko": "저 둘은 붕어빵처럼 닮았어."
+      },
+      {
+        "en": "The twins aren't two peas in a pod. They're totally different.",
+        "ko": "그 쌍둥이는 똑같지 않아. 완전 달라."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "idiom",
+    "term": "cool as a cucumber",
+    "meaning": "아주 침착한",
+    "note": "긴장되는 상황에서도 전혀 떨지 않을 때. 칭찬하는 느낌.",
+    "examples": [
+      {
+        "en": "She was cool as a cucumber during the interview.",
+        "ko": "그녀는 면접 내내 아주 침착했어."
+      },
+      {
+        "en": "Even when the fire alarm went off, he stayed cool as a cucumber.",
+        "ko": "화재경보가 울렸을 때도 그는 태연했어."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "word",
+    "term": "summon",
+    "meaning": "(동) 소환하다, 호출하다",
+    "note": "모디 총리가 마이애미 연방법원에 소환됐다는 보도(⚠️ 단일 출처). 'summon to court', 'summon the ambassador'(대사 초치).",
+    "examples": [
+      {
+        "en": "The court summoned several officials to appear.",
+        "ko": "법원은 여러 관리에게 출석을 명령했다."
+      },
+      {
+        "en": "The ministry summoned the ambassador over the remarks.",
+        "ko": "외교부는 그 발언과 관련해 대사를 초치했다."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "word",
+    "term": "torture",
+    "meaning": "(명/동) 고문(하다)",
+    "note": "인권 소송 보도에서 등장. 일상에선 '괴롭다'를 과장할 때도 씀(This meeting is torture).",
+    "examples": [
+      {
+        "en": "The lawsuit alleges that he was tortured in custody.",
+        "ko": "소송은 그가 구금 중 고문당했다고 주장한다."
+      },
+      {
+        "en": "Waiting for the results was torture.",
+        "ko": "결과를 기다리는 건 고문 같았어."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "word",
+    "term": "acting",
+    "meaning": "(형) 대행의, 임시의",
+    "note": "베네수엘라 '대통령 권한대행'(acting president) 델시 로드리게스. 'acting CEO', 'acting chair'. '연기'라는 뜻과 구분.",
+    "examples": [
+      {
+        "en": "The acting president announced pardons for more than 1,000 prisoners.",
+        "ko": "대통령 권한대행은 수감자 1,000여 명에 대한 사면을 발표했다."
+      },
+      {
+        "en": "She was named acting CEO until a replacement is found.",
+        "ko": "그녀는 후임이 정해질 때까지 CEO 대행으로 임명됐다."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "word",
+    "term": "warrant",
+    "meaning": "(명) 영장; (동) 정당화하다",
+    "note": "'arrest warrant'(체포영장), 'search warrant'(수색영장). 동사로 '~할 만하다'(The issue warrants attention).",
+    "examples": [
+      {
+        "en": "A nationwide arrest warrant was issued for the suspect.",
+        "ko": "용의자에 대해 전국 체포영장이 발부됐다."
+      },
+      {
+        "en": "The situation doesn't warrant panic.",
+        "ko": "그 상황은 공황에 빠질 만한 일이 아니다."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "word",
+    "term": "nationwide",
+    "meaning": "(형/부) 전국적인, 전국적으로",
+    "note": "'nationwide search/strike/protest'. 'statewide'(주 전체), 'worldwide'와 같은 틀.",
+    "examples": [
+      {
+        "en": "Police launched a nationwide manhunt.",
+        "ko": "경찰은 전국적인 추적에 나섰다."
+      },
+      {
+        "en": "The product will be available nationwide next month.",
+        "ko": "그 제품은 다음 달 전국에서 판매된다."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "word",
+    "term": "lawsuit",
+    "meaning": "(명) 소송",
+    "note": "'file a lawsuit'(소송을 제기하다), 'settle a lawsuit'(소송을 합의로 끝내다). 'suit'로 줄여 쓰기도 함.",
+    "examples": [
+      {
+        "en": "The family filed a lawsuit against the officials.",
+        "ko": "가족은 관리들을 상대로 소송을 제기했다."
+      },
+      {
+        "en": "The company agreed to pay $1 billion to settle the lawsuit.",
+        "ko": "회사는 소송 합의를 위해 10억 달러를 지급하기로 했다."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "word",
+    "term": "subsidy",
+    "meaning": "(명) 보조금",
+    "note": "미국 농가 디젤 지원금 80억 달러 보도와 관련. 'farm subsidies', 'government subsidy'. 동사 subsidize.",
+    "examples": [
+      {
+        "en": "Farmers will receive $8 billion in fuel subsidies.",
+        "ko": "농민들은 80억 달러의 연료 보조금을 받게 된다."
+      },
+      {
+        "en": "Critics say the subsidy mainly helps large companies.",
+        "ko": "비판론자들은 그 보조금이 주로 대기업을 돕는다고 말한다."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "word",
+    "term": "regulation",
+    "meaning": "(명) 규제, 규정",
+    "note": "G20에서 AI 규제(AI regulation)에 진전이 거의 없었다는 보도. 'tighten/ease regulations'. 동사 regulate.",
+    "examples": [
+      {
+        "en": "The summit made little progress on AI regulation.",
+        "ko": "정상회의는 AI 규제에서 거의 진전을 보지 못했다."
+      },
+      {
+        "en": "New regulations will take effect next year.",
+        "ko": "새 규정이 내년에 시행된다."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "word",
+    "term": "activist",
+    "meaning": "(명) 활동가, 운동가",
+    "note": "'human rights activist', 'climate activist'. 'activist investor'는 경영에 적극 개입하는 행동주의 투자자.",
+    "examples": [
+      {
+        "en": "The activist's brother was allegedly tortured.",
+        "ko": "그 활동가의 형제가 고문당했다는 의혹이 있다."
+      },
+      {
+        "en": "An activist investor is pushing for a board shake-up.",
+        "ko": "행동주의 투자자가 이사회 개편을 요구하고 있다."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "word",
+    "term": "fossil",
+    "meaning": "(명) 화석",
+    "note": "대만에서 세계 최고(最古) 바다악어 화석이 확인됐다는 과학 뉴스. 'fossil fuels'(화석 연료)로 뉴스에 아주 자주 나옴.",
+    "examples": [
+      {
+        "en": "Scientists identified the fossil as the oldest saltwater crocodile.",
+        "ko": "과학자들은 그 화석이 가장 오래된 바다악어라고 확인했다."
+      },
+      {
+        "en": "The country still relies heavily on fossil fuels.",
+        "ko": "그 나라는 여전히 화석 연료에 크게 의존한다."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "phrase",
+    "term": "in cash",
+    "meaning": "현금으로",
+    "note": "'pay in cash', '$27.50 per share in cash'(주당 현금 27.5달러, 인수 뉴스 단골). 카드 결제는 'by card'.",
+    "examples": [
+      {
+        "en": "The company offered $27.50 per share in cash.",
+        "ko": "회사는 주당 현금 27.5달러를 제시했다."
+      },
+      {
+        "en": "Can I pay in cash?",
+        "ko": "현금으로 내도 되나요?"
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "phrase",
+    "term": "I'm not sure (if/whether) ~",
+    "meaning": "~인지 잘 모르겠어",
+    "note": "확신이 없을 때 부드럽게 말하는 틀. 'I'm not sure about that'은 완곡한 반대 의견.",
+    "examples": [
+      {
+        "en": "I'm not sure if I can make it tonight.",
+        "ko": "오늘 밤 갈 수 있을지 잘 모르겠어."
+      },
+      {
+        "en": "I'm not sure that's a good idea.",
+        "ko": "그게 좋은 생각인지 잘 모르겠네."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "phrase",
+    "term": "by the way",
+    "meaning": "그런데, 그건 그렇고",
+    "note": "화제를 바꾸거나 덧붙일 때. 문자에선 'BTW'.",
+    "examples": [
+      {
+        "en": "By the way, did you call your mom?",
+        "ko": "그런데 엄마한테 전화했어?"
+      },
+      {
+        "en": "I loved the movie. By the way, who was the lead actor?",
+        "ko": "영화 좋았어. 그건 그렇고, 주연이 누구였지?"
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "phrase",
+    "term": "on my way",
+    "meaning": "가는 중이야",
+    "note": "약속 장소로 가고 있을 때. 'on the way'(가는 길에)와 구분: 'I'll pick it up on the way'.",
+    "examples": [
+      {
+        "en": "I'm on my way. I'll be there in ten minutes.",
+        "ko": "가는 중이야. 10분 후에 도착해."
+      },
+      {
+        "en": "Can you grab coffee on your way here?",
+        "ko": "오는 길에 커피 좀 사 올래?"
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "phrase",
+    "term": "I'm about to ~",
+    "meaning": "막 ~하려던 참이야",
+    "note": "곧 할 일. 'be about to + 동사원형'. 'I was just about to call you'(막 전화하려던 참이었어)가 아주 흔함.",
+    "examples": [
+      {
+        "en": "I'm about to leave. Do you need anything?",
+        "ko": "나 막 나가려던 참이야. 필요한 거 있어?"
+      },
+      {
+        "en": "I was just about to call you!",
+        "ko": "막 너한테 전화하려던 참이었어!"
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "phrase",
+    "term": "be running late",
+    "meaning": "(예정보다) 늦어지다",
+    "note": "약속에 늦을 것 같을 때 미리 알리는 표현. 'I'm late'보다 진행 중인 느낌.",
+    "examples": [
+      {
+        "en": "Sorry, I'm running a little late.",
+        "ko": "미안, 조금 늦어질 것 같아."
+      },
+      {
+        "en": "The meeting is running late, so I'll call you after.",
+        "ko": "회의가 길어져서 끝나고 전화할게."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "phrase",
+    "term": "take turns (~ing)",
+    "meaning": "번갈아 ~하다",
+    "note": "'take turns driving', 'take turns with ~'. 'It's your turn'(네 차례야)과 함께 알아두기.",
+    "examples": [
+      {
+        "en": "We took turns driving on the road trip.",
+        "ko": "여행 중에 번갈아 운전했어."
+      },
+      {
+        "en": "Kids, please take turns on the slide.",
+        "ko": "얘들아, 미끄럼틀은 차례대로 타."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "phrase",
+    "term": "a little bit",
+    "meaning": "조금, 약간",
+    "note": "'a bit'보다 더 부드럽고 구어적. 'a little bit of + 명사', 'a little bit + 형용사'.",
+    "examples": [
+      {
+        "en": "I'm a little bit nervous about tomorrow.",
+        "ko": "내일 일이 조금 긴장돼."
+      },
+      {
+        "en": "Can I have a little bit of water?",
+        "ko": "물 좀 조금 주실래요?"
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "phrase",
+    "term": "by accident",
+    "meaning": "우연히, 실수로",
+    "note": "'on purpose'(일부러)의 반대. 'accidentally'와 같은 뜻.",
+    "examples": [
+      {
+        "en": "I deleted the file by accident.",
+        "ko": "실수로 파일을 지웠어."
+      },
+      {
+        "en": "We met by accident at the airport.",
+        "ko": "공항에서 우연히 만났어."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "phrase",
+    "term": "keep in touch",
+    "meaning": "연락하고 지내다",
+    "note": "헤어질 때 'Let's keep in touch'. 'stay in touch'도 같음. 연락이 끊기는 건 'lose touch'.",
+    "examples": [
+      {
+        "en": "It was great meeting you. Let's keep in touch.",
+        "ko": "만나서 반가웠어. 연락하고 지내자."
+      },
+      {
+        "en": "We've kept in touch since high school.",
+        "ko": "고등학교 때부터 계속 연락하고 지내."
+      }
+    ],
+    "added": "2026-12-17"
   }
 ]
