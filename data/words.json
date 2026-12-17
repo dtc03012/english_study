@@ -25479,5 +25479,26 @@
       }
     ],
     "added": "2026-12-17"
+  },
+  {
+    "type": "phrase",
+    "term": "generate more business",
+    "meaning": "매출(거래·고객)을 더 늘리다, 일감을 더 따오다",
+    "note": "여기서 business는 '사업'이 아니라 '거래·손님·매출'이라는 셀 수 없는 명사라서 a를 붙이지 않음. generate는 '만들어 내다'. 비슷한 말: drum up business(영업해서 일감을 끌어오다), bring in more customers, boost sales. 'generate revenue/leads/interest'도 같은 틀로 뉴스·업무에서 자주 씀.",
+    "examples": [
+      {
+        "en": "The new ad campaign helped us generate more business this quarter.",
+        "ko": "새 광고 캠페인 덕분에 이번 분기에 매출이 더 늘었어."
+      },
+      {
+        "en": "Restaurants are offering discounts to generate more business during the slow season.",
+        "ko": "식당들이 비수기에 손님을 더 끌려고 할인을 하고 있다."
+      },
+      {
+        "en": "If we partner with local hotels, we could generate more business.",
+        "ko": "지역 호텔들과 제휴하면 일감을 더 따올 수 있을 거야."
+      }
+    ],
+    "added": "2026-12-17"
   }
 ]
