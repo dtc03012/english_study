@@ -25500,5 +25500,515 @@
       }
     ],
     "added": "2026-12-17"
+  },
+  {
+    "type": "idiom",
+    "term": "raining cats and dogs",
+    "meaning": "비가 억수같이 쏟아지다",
+    "note": "'It's raining cats and dogs'. 다소 옛날 느낌이지만 여전히 알아듣는 표현. 요즘은 'pouring'도 많이 씀.",
+    "examples": [
+      {
+        "en": "Take an umbrella. It's raining cats and dogs.",
+        "ko": "우산 챙겨. 비가 억수같이 와."
+      },
+      {
+        "en": "It rained cats and dogs all night.",
+        "ko": "밤새 비가 엄청 쏟아졌어."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "idiom",
+    "term": "food for thought",
+    "meaning": "생각해 볼 거리",
+    "note": "곰곰이 생각하게 만드는 말이나 정보. 'That's food for thought'(생각해 볼 만하네).",
+    "examples": [
+      {
+        "en": "Your comment gave me some food for thought.",
+        "ko": "네 말 덕분에 생각해 볼 게 생겼어."
+      },
+      {
+        "en": "The documentary was real food for thought.",
+        "ko": "그 다큐는 정말 생각할 거리를 줬어."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "idiom",
+    "term": "go Dutch",
+    "meaning": "각자 내다, 더치페이하다",
+    "note": "'더치페이'는 콩글리시이고 영어로는 'go Dutch' 또는 'split the bill'. 요즘 미국에선 'split the check'가 더 흔함.",
+    "examples": [
+      {
+        "en": "Let's go Dutch this time.",
+        "ko": "이번엔 각자 내자."
+      },
+      {
+        "en": "On our first date, we went Dutch.",
+        "ko": "첫 데이트 때 우리는 각자 냈어."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "idiom",
+    "term": "tie the knot",
+    "meaning": "결혼하다",
+    "note": "'get married'의 캐주얼한 표현. 기사 제목에도 자주 나옴.",
+    "examples": [
+      {
+        "en": "They're tying the knot next June.",
+        "ko": "그들은 내년 6월에 결혼해."
+      },
+      {
+        "en": "When are you two going to tie the knot?",
+        "ko": "너희 둘은 언제 결혼할 거야?"
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "idiom",
+    "term": "pop the question",
+    "meaning": "청혼하다",
+    "note": "'propose'의 구어 표현. 'He popped the question'.",
+    "examples": [
+      {
+        "en": "He popped the question on the beach at sunset.",
+        "ko": "그는 해 질 녘 해변에서 청혼했어."
+      },
+      {
+        "en": "I think he's going to pop the question soon.",
+        "ko": "그 사람 곧 청혼할 것 같아."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "idiom",
+    "term": "knock on wood",
+    "meaning": "부정 타지 않게, 행운이 계속되길",
+    "note": "좋은 상황을 말한 뒤 덧붙이며 실제로 나무를 두드리기도 함. 영국은 'touch wood'.",
+    "examples": [
+      {
+        "en": "I haven't been sick all year, knock on wood.",
+        "ko": "올해 한 번도 안 아팠어, 부정 타지 말아야지."
+      },
+      {
+        "en": "Our flight is on time so far, knock on wood.",
+        "ko": "지금까진 비행기 정시야, 계속 그러길."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "idiom",
+    "term": "have a blast",
+    "meaning": "아주 즐거운 시간을 보내다",
+    "note": "'have a great time'보다 신나는 느낌. 'Have a blast!'(재밌게 놀아!)로 인사.",
+    "examples": [
+      {
+        "en": "We had a blast at the concert.",
+        "ko": "콘서트에서 엄청 재밌게 놀았어."
+      },
+      {
+        "en": "Have a blast at the party!",
+        "ko": "파티 재밌게 놀아!"
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "idiom",
+    "term": "give it a shot",
+    "meaning": "한번 해 보다",
+    "note": "'give it a try', 'take a shot at it'과 같음. 자신 없어도 시도해 볼 때.",
+    "examples": [
+      {
+        "en": "I've never surfed, but I'll give it a shot.",
+        "ko": "서핑 해 본 적 없지만 한번 해 볼게."
+      },
+      {
+        "en": "Why don't you give it a shot? You might like it.",
+        "ko": "한번 해 보지 그래? 좋아할 수도 있어."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "idiom",
+    "term": "talk someone's ear off",
+    "meaning": "~에게 쉴 새 없이 떠들다",
+    "note": "상대가 지칠 만큼 오래 이야기할 때. 약간 불평하는 느낌.",
+    "examples": [
+      {
+        "en": "My neighbor talked my ear off for an hour.",
+        "ko": "이웃이 한 시간 동안 쉴 새 없이 떠들었어."
+      },
+      {
+        "en": "Sorry, I didn't mean to talk your ear off.",
+        "ko": "미안, 너무 혼자 떠들었네."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "idiom",
+    "term": "pick up the tab",
+    "meaning": "(식사비 등을) 계산하다, 비용을 대다",
+    "note": "'I'll pick up the tab'(내가 낼게). 뉴스에선 '납세자가 비용을 떠안다'(taxpayers pick up the tab)로도 씀.",
+    "examples": [
+      {
+        "en": "Put your wallet away. I'll pick up the tab.",
+        "ko": "지갑 넣어. 내가 계산할게."
+      },
+      {
+        "en": "Taxpayers may end up picking up the tab.",
+        "ko": "결국 납세자들이 비용을 떠안을 수도 있다."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "word",
+    "term": "veto",
+    "meaning": "(동/명) 거부권을 행사하다; 거부권",
+    "note": "트럼프가 엡스타인 파일 추가 공개 법안에 거부권 행사(PBS). 'veto a bill', 'override a veto'(거부권을 무효화하다).",
+    "examples": [
+      {
+        "en": "The president vetoed a bill seeking the release of more files.",
+        "ko": "대통령은 추가 파일 공개를 요구하는 법안에 거부권을 행사했다."
+      },
+      {
+        "en": "Congress may try to override the veto.",
+        "ko": "의회는 거부권을 무효화하려 할 수도 있다."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "word",
+    "term": "judgment",
+    "meaning": "(명) 판결(액); 판단력",
+    "note": "대법원이 E. 진 캐럴 배상 판결에 대한 트럼프 항소를 심리하기로(PBS). 'a $5 million judgment', 'use good judgment'.",
+    "examples": [
+      {
+        "en": "The Supreme Court will hear an appeal of the judgment.",
+        "ko": "대법원은 그 판결에 대한 항소를 심리할 것이다."
+      },
+      {
+        "en": "I trust your judgment.",
+        "ko": "네 판단을 믿어."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "word",
+    "term": "fine",
+    "meaning": "(명/동) 벌금(을 부과하다)",
+    "note": "구글에 10억 달러 벌금 보도(⚠️ 뉴스레터 출처). 'be fined $1 billion', 'impose a fine'. '좋은'이라는 형용사와 구분.",
+    "examples": [
+      {
+        "en": "Regulators fined the company $1 billion.",
+        "ko": "규제 당국은 그 회사에 10억 달러의 벌금을 부과했다."
+      },
+      {
+        "en": "You could get a fine for parking here.",
+        "ko": "여기 주차하면 벌금 물 수 있어."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "word",
+    "term": "mortgage",
+    "meaning": "(명) 주택담보대출",
+    "note": "30년 만기 평균 모기지 금리가 7.15%로 하락(PBS). 'mortgage rate', 'take out a mortgage'. t는 묵음(모기지).",
+    "examples": [
+      {
+        "en": "The average 30-year mortgage rate eased to 7.15%.",
+        "ko": "30년 만기 평균 주택담보대출 금리가 7.15%로 하락했다."
+      },
+      {
+        "en": "We're still paying off our mortgage.",
+        "ko": "우리는 아직 주택대출을 갚고 있어."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "word",
+    "term": "ease",
+    "meaning": "(동) 완화되다, 누그러지다; (명) 쉬움",
+    "note": "금리·물가·긴장이 '내려가다/풀리다'에 뉴스에서 아주 자주 씀. 'ease restrictions', 'tensions eased', 'with ease'(쉽게).",
+    "examples": [
+      {
+        "en": "Mortgage rates eased for the second week.",
+        "ko": "주택대출 금리가 2주 연속 하락했다."
+      },
+      {
+        "en": "She won the race with ease.",
+        "ko": "그녀는 쉽게 경주에서 이겼다."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "word",
+    "term": "signal",
+    "meaning": "(동/명) 신호를 보내다, 시사하다; 신호",
+    "note": "'Trump signals openness to AI cooperation with China'(PBS). 직접 말하진 않았지만 의향을 내비칠 때 헤드라인 단골.",
+    "examples": [
+      {
+        "en": "The president signaled openness to cooperation with China.",
+        "ko": "대통령은 중국과 협력할 의향을 내비쳤다."
+      },
+      {
+        "en": "The move signals a shift in policy.",
+        "ko": "그 조치는 정책 변화를 시사한다."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "word",
+    "term": "emergency",
+    "meaning": "(명/형) 비상(사태); 긴급한",
+    "note": "대법원이 트랜스젠더 선수 관련 '긴급 조치'(emergency action) 요청을 거부(⚠️ 단일 출처). 'state of emergency', 'emergency room'.",
+    "examples": [
+      {
+        "en": "The court refused to take emergency action.",
+        "ko": "법원은 긴급 조치를 거부했다."
+      },
+      {
+        "en": "The governor declared a state of emergency.",
+        "ko": "주지사는 비상사태를 선포했다."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "word",
+    "term": "investigation",
+    "meaning": "(명) 수사, 조사",
+    "note": "뉴욕주 법무장관이 엔비디아 조사 착수(⚠️ 단일 출처). 'open/launch an investigation into ~', 'under investigation'(조사 중).",
+    "examples": [
+      {
+        "en": "The attorney general opened an investigation into the company.",
+        "ko": "법무장관이 그 회사에 대한 조사에 착수했다."
+      },
+      {
+        "en": "The incident is under investigation.",
+        "ko": "그 사건은 조사 중이다."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "word",
+    "term": "attorney general",
+    "meaning": "(명) 법무장관, (주) 검찰총장",
+    "note": "미국 연방 법무장관 또는 각 주 법무장관. 'state attorney general'. 복수형은 attorneys general.",
+    "examples": [
+      {
+        "en": "New York's attorney general launched a probe.",
+        "ko": "뉴욕주 법무장관이 조사에 나섰다."
+      },
+      {
+        "en": "Several state attorneys general joined the lawsuit.",
+        "ko": "여러 주 법무장관이 소송에 합류했다."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "word",
+    "term": "release",
+    "meaning": "(동/명) 공개하다, 석방하다; 공개, 출시",
+    "note": "'release of the files'(파일 공개), 'release prisoners'(석방), 'new release'(신작). 앱의 'release a statement'와 함께.",
+    "examples": [
+      {
+        "en": "Lawmakers are pushing for the release of more files.",
+        "ko": "의원들은 더 많은 파일 공개를 압박하고 있다."
+      },
+      {
+        "en": "The band will release a new album in March.",
+        "ko": "그 밴드는 3월에 새 앨범을 낸다."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "phrase",
+    "term": "learn ~ by heart",
+    "meaning": "~을 외우다, 암기하다",
+    "note": "'know ~ by heart'(외워서 알고 있다). 'memorize'보다 구어적.",
+    "examples": [
+      {
+        "en": "I learned the poem by heart.",
+        "ko": "그 시를 외웠어."
+      },
+      {
+        "en": "She knows all the songs by heart.",
+        "ko": "그녀는 노래를 다 외우고 있어."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "phrase",
+    "term": "make up one's mind",
+    "meaning": "결심하다, 마음을 정하다",
+    "note": "'decide'의 구어 표현. 'Make up your mind!'(빨리 정해!). 'I've made up my mind'(결심했어).",
+    "examples": [
+      {
+        "en": "I can't make up my mind about which phone to buy.",
+        "ko": "어떤 폰을 살지 못 정하겠어."
+      },
+      {
+        "en": "Have you made up your mind yet?",
+        "ko": "마음 정했어?"
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "phrase",
+    "term": "sleep in",
+    "meaning": "늦잠 자다(일부러)",
+    "note": "주말처럼 일부러 늦게까지 자는 것. 실수로 늦잠 자서 지각한 건 'oversleep'.",
+    "examples": [
+      {
+        "en": "I love sleeping in on Sundays.",
+        "ko": "일요일에 늦잠 자는 게 좋아."
+      },
+      {
+        "en": "Sorry I'm late. I overslept.",
+        "ko": "늦어서 미안. 늦잠 잤어."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "phrase",
+    "term": "take a toll (on ~)",
+    "meaning": "(~에) 피해를 주다, 타격을 입히다",
+    "note": "스트레스, 전쟁, 물가 등이 건강·경제에 누적 피해를 줄 때. 뉴스 단골 'take a heavy toll'.",
+    "examples": [
+      {
+        "en": "Long hours are taking a toll on my health.",
+        "ko": "긴 근무 시간이 건강에 타격을 주고 있어."
+      },
+      {
+        "en": "High rates have taken a heavy toll on homebuyers.",
+        "ko": "높은 금리가 주택 구매자들에게 큰 타격을 줬다."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "phrase",
+    "term": "no big deal",
+    "meaning": "별일 아니야, 괜찮아",
+    "note": "사과나 고마움에 대한 가벼운 대답. 'It's not a big deal'. 반대로 'It's a big deal'은 '중요한 일이야'.",
+    "examples": [
+      {
+        "en": "Sorry I forgot. — No big deal.",
+        "ko": "깜빡해서 미안. — 별거 아냐."
+      },
+      {
+        "en": "Getting this job is a big deal for me.",
+        "ko": "이 일자리를 얻은 건 나한텐 큰 일이야."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "phrase",
+    "term": "count me out",
+    "meaning": "나는 빼 줘",
+    "note": "제안에 빠지겠다는 말. 반대는 'count me in'(나도 끼워 줘).",
+    "examples": [
+      {
+        "en": "Hiking at 5 a.m.? Count me out.",
+        "ko": "새벽 5시에 등산? 난 빼 줘."
+      },
+      {
+        "en": "If you're going to the beach, count me in.",
+        "ko": "해변 갈 거면 나도 끼워 줘."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "phrase",
+    "term": "can't wait to ~",
+    "meaning": "빨리 ~하고 싶다, ~가 너무 기대된다",
+    "note": "'can't wait for + 명사'. 'I'm looking forward to ~ing'보다 감정이 강하고 캐주얼.",
+    "examples": [
+      {
+        "en": "I can't wait to see you this weekend.",
+        "ko": "이번 주말에 빨리 보고 싶어."
+      },
+      {
+        "en": "I can't wait for the holidays.",
+        "ko": "연휴가 너무 기다려져."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "phrase",
+    "term": "I'm sorry to hear that",
+    "meaning": "안됐다, 유감이야",
+    "note": "나쁜 소식을 들었을 때 공감하는 표준 표현. 사과가 아님.",
+    "examples": [
+      {
+        "en": "My dog is sick. — Oh, I'm sorry to hear that.",
+        "ko": "우리 개가 아파. — 아, 안됐다."
+      },
+      {
+        "en": "I'm sorry to hear that you lost your job.",
+        "ko": "일자리 잃었다니 유감이야."
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "phrase",
+    "term": "how about ~ing?",
+    "meaning": "~하는 게 어때?",
+    "note": "제안할 때. 'What about ~?'도 비슷. 'How about we + 동사?'도 구어에서 씀.",
+    "examples": [
+      {
+        "en": "How about grabbing lunch tomorrow?",
+        "ko": "내일 점심 같이 먹는 거 어때?"
+      },
+      {
+        "en": "How about we leave a little earlier?",
+        "ko": "조금 일찍 출발하는 게 어때?"
+      }
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "type": "phrase",
+    "term": "right away",
+    "meaning": "즉시, 바로",
+    "note": "'immediately'의 구어 표현. 'right now'(지금 당장)와 비슷.",
+    "examples": [
+      {
+        "en": "I'll send it right away.",
+        "ko": "바로 보낼게요."
+      },
+      {
+        "en": "Call me right away if anything happens.",
+        "ko": "무슨 일 생기면 바로 전화해."
+      }
+    ],
+    "added": "2026-12-18"
   }
 ]
