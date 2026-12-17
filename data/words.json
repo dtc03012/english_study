@@ -25248,5 +25248,236 @@
       }
     ],
     "added": "2026-12-17"
+  },
+  {
+    "type": "phrase",
+    "term": "even so",
+    "meaning": "그렇다 하더라도, 그럼에도",
+    "note": "앞 내용과 대조되는 내용을 이끌 때 씀. 본문에서는 매출은 높지만 점주 심리는 나쁘다는 대조를 나타냄.",
+    "examples": [
+      {
+        "en": "It was raining. Even so, we went for a walk.",
+        "ko": "비가 왔다. 그래도 우리는 산책을 갔다."
+      },
+      {
+        "en": "The food was cheap. Even so, it tasted great.",
+        "ko": "음식은 쌌다. 그래도 맛은 훌륭했다."
+      },
+      {
+        "en": "I was tired. Even so, I finished my homework.",
+        "ko": "피곤했지만 그래도 숙제를 끝냈다."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "word",
+    "term": "hover",
+    "meaning": "(동) (특정 수준 근처에) 머물다, 맴돌다",
+    "note": "본문에서는 심리 지수가 최저 수준 근처에 머문다는 뜻.",
+    "examples": [
+      {
+        "en": "The temperature will hover around zero this week.",
+        "ko": "이번 주 기온은 영하 근처에 머물 것이다."
+      },
+      {
+        "en": "A bee hovered over the flower.",
+        "ko": "벌 한 마리가 꽃 위를 맴돌았다."
+      },
+      {
+        "en": "Prices hovered near last year's level.",
+        "ko": "가격은 작년 수준 근처에 머물렀다."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "word",
+    "term": "sentiment",
+    "meaning": "(명) 심리, 정서, 감정",
+    "note": "시장이나 집단의 전반적 분위기를 말할 때 자주 씀.",
+    "examples": [
+      {
+        "en": "Consumer sentiment improved last month.",
+        "ko": "지난달 소비자 심리가 개선됐다."
+      },
+      {
+        "en": "There is strong anti-war sentiment in the city.",
+        "ko": "그 도시에는 반전 정서가 강하다."
+      },
+      {
+        "en": "Investor sentiment turned negative.",
+        "ko": "투자 심리가 부정적으로 돌아섰다."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "word",
+    "term": "makeover",
+    "meaning": "(명) 개편, 단장, 변신",
+    "note": "외모나 장소, 브랜드를 새롭게 바꾸는 것. 본문에서는 매장·브랜드 개편 계획.",
+    "examples": [
+      {
+        "en": "The old park got a complete makeover.",
+        "ko": "그 오래된 공원은 완전히 새 단장을 했다."
+      },
+      {
+        "en": "She gave her room a makeover.",
+        "ko": "그녀는 방을 새롭게 꾸몄다."
+      },
+      {
+        "en": "The website needs a makeover.",
+        "ko": "그 웹사이트는 개편이 필요하다."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "word",
+    "term": "boost",
+    "meaning": "(동) 끌어올리다, 증진하다",
+    "note": "본문에서는 매출을 늘린다는 뜻.",
+    "examples": [
+      {
+        "en": "Exercise can boost your mood.",
+        "ko": "운동은 기분을 끌어올릴 수 있다."
+      },
+      {
+        "en": "The ad boosted sales.",
+        "ko": "그 광고는 매출을 늘렸다."
+      },
+      {
+        "en": "Coffee boosts my energy.",
+        "ko": "커피는 내 에너지를 높여 준다."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "phrase",
+    "term": "familiar with",
+    "meaning": "~을 잘 아는, ~에 익숙한",
+    "note": "본문에서는 논의 내용을 아는 사람들이라는 익명 취재원 표현.",
+    "examples": [
+      {
+        "en": "Are you familiar with this software?",
+        "ko": "이 소프트웨어 아세요?"
+      },
+      {
+        "en": "I'm not familiar with the area.",
+        "ko": "이 지역은 잘 모릅니다."
+      },
+      {
+        "en": "He is familiar with the rules.",
+        "ko": "그는 규칙을 잘 안다."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "phrase",
+    "term": "return on investment",
+    "meaning": "투자 수익(률)",
+    "note": "줄여서 ROI. 본문에서는 점주들이 투자한 비용 대비 수익.",
+    "examples": [
+      {
+        "en": "The new machine had a great return on investment.",
+        "ko": "새 기계는 투자 수익이 아주 좋았다."
+      },
+      {
+        "en": "We measure return on investment every year.",
+        "ko": "우리는 매년 투자 수익을 측정한다."
+      },
+      {
+        "en": "Ads with low return on investment were cut.",
+        "ko": "투자 수익이 낮은 광고는 중단됐다."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "word",
+    "term": "skeptical",
+    "meaning": "(형) 회의적인, 의심하는",
+    "note": "쉽게 믿지 않는 태도. 본문에서는 투자자들이 계획의 성공을 의심한다는 뜻.",
+    "examples": [
+      {
+        "en": "I'm skeptical about his story.",
+        "ko": "나는 그의 이야기가 미심쩍다."
+      },
+      {
+        "en": "Many people were skeptical of the new plan.",
+        "ko": "많은 사람이 새 계획에 회의적이었다."
+      },
+      {
+        "en": "She gave me a skeptical look.",
+        "ko": "그녀는 의심스러운 표정으로 나를 봤다."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "phrase",
+    "term": "be down (percent)",
+    "meaning": "~% 하락했다",
+    "note": "주가·수치가 내려간 상태를 표현. 본문에서는 올해 6% 하락.",
+    "examples": [
+      {
+        "en": "Sales are down 10% this month.",
+        "ko": "이번 달 매출은 10% 줄었다."
+      },
+      {
+        "en": "The stock is down 3% today.",
+        "ko": "그 주식은 오늘 3% 내렸다."
+      },
+      {
+        "en": "Prices are down from last year.",
+        "ko": "가격은 작년보다 내렸다."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "word",
+    "term": "advocacy",
+    "meaning": "(명) 옹호, 지지 활동",
+    "note": "특정 집단의 이익을 대변하는 활동. 본문에서는 점주 권익 옹호 단체.",
+    "examples": [
+      {
+        "en": "She works for a patient advocacy group.",
+        "ko": "그녀는 환자 권익 단체에서 일한다."
+      },
+      {
+        "en": "Advocacy groups opposed the law.",
+        "ko": "옹호 단체들이 그 법에 반대했다."
+      },
+      {
+        "en": "His advocacy changed the policy.",
+        "ko": "그의 옹호 활동이 정책을 바꿨다."
+      }
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "type": "word",
+    "term": "consultation",
+    "meaning": "(명) 협의, 상담",
+    "note": "결정 전에 의견을 구하는 것. 본문에서는 점주들과의 사전 협의.",
+    "examples": [
+      {
+        "en": "The plan was made in consultation with experts.",
+        "ko": "그 계획은 전문가들과 협의해 만들어졌다."
+      },
+      {
+        "en": "I have a consultation with my doctor.",
+        "ko": "나는 의사 상담이 있다."
+      },
+      {
+        "en": "The company promised more consultation.",
+        "ko": "회사는 더 많은 협의를 약속했다."
+      }
+    ],
+    "added": "2026-12-17"
   }
 ]
