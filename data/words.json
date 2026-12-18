@@ -26010,5 +26010,515 @@
       }
     ],
     "added": "2026-12-18"
+  },
+  {
+    "type": "idiom",
+    "term": "give someone the cold shoulder",
+    "meaning": "~을 쌀쌀맞게 대하다, 무시하다",
+    "note": "일부러 냉담하게 대하거나 못 본 척할 때. 화났다는 신호로 쓰는 경우가 많음.",
+    "examples": [
+      {
+        "en": "She's been giving me the cold shoulder since our argument.",
+        "ko": "말다툼 이후로 그녀가 날 쌀쌀맞게 대해."
+      },
+      {
+        "en": "Why is everyone giving him the cold shoulder?",
+        "ko": "왜 다들 그를 무시하는 거야?"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "idiom",
+    "term": "spill the tea",
+    "meaning": "(가십을) 털어놓다",
+    "note": "젊은 층 슬랭. 소문이나 뒷얘기를 알려 달라고 할 때 'Spill the tea!'. 'tea'만으로 '가십'이라는 뜻도 됨. 'spill the beans'(비밀을 누설하다)와 비슷하지만 더 가볍고 재미 위주.",
+    "examples": [
+      {
+        "en": "Okay, spill the tea. What happened at the party?",
+        "ko": "자, 털어놔 봐. 파티에서 무슨 일 있었어?"
+      },
+      {
+        "en": "She spilled the tea about her coworkers.",
+        "ko": "그녀는 동료들에 대한 뒷얘기를 털어놨어."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "idiom",
+    "term": "bite the dust",
+    "meaning": "망하다, 고장 나다, 쓰러지다",
+    "note": "사람·물건·계획이 끝장날 때 가볍게 씀. 'Another one bites the dust'(또 하나 나가떨어졌네).",
+    "examples": [
+      {
+        "en": "My old car finally bit the dust.",
+        "ko": "내 낡은 차가 결국 퍼졌어."
+      },
+      {
+        "en": "Another restaurant on our street bit the dust.",
+        "ko": "우리 동네 식당이 또 하나 문 닫았어."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "idiom",
+    "term": "in the doghouse",
+    "meaning": "(잘못해서) 미운털 박힌, 혼나는 중인",
+    "note": "주로 배우자·연인에게 잘못해서 찬밥 신세일 때 농담조로.",
+    "examples": [
+      {
+        "en": "I forgot our anniversary, so I'm in the doghouse.",
+        "ko": "기념일을 깜빡해서 지금 찬밥 신세야."
+      },
+      {
+        "en": "He's in the doghouse with his boss after missing the deadline.",
+        "ko": "마감을 놓쳐서 그는 상사한테 미운털이 박혔어."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "idiom",
+    "term": "under wraps",
+    "meaning": "비밀로, 공개되지 않은",
+    "note": "'keep ~ under wraps'(~을 비밀로 하다). 신제품·계획 발표 전 뉴스에서도 자주 씀.",
+    "examples": [
+      {
+        "en": "They kept the wedding plans under wraps.",
+        "ko": "그들은 결혼 계획을 비밀로 했어."
+      },
+      {
+        "en": "The company is keeping its new phone under wraps until March.",
+        "ko": "회사는 3월까지 신형 폰을 공개하지 않을 예정이다."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "idiom",
+    "term": "hear ~ through the grapevine",
+    "meaning": "소문으로 듣다",
+    "note": "정식 경로가 아니라 사람들 입을 통해 들었을 때. 'I heard it through the grapevine'.",
+    "examples": [
+      {
+        "en": "I heard through the grapevine that you're moving.",
+        "ko": "너 이사 간다는 소문 들었어."
+      },
+      {
+        "en": "News of his promotion spread through the grapevine.",
+        "ko": "그의 승진 소식이 입소문으로 퍼졌어."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "idiom",
+    "term": "a fish out of water",
+    "meaning": "물 밖에 나온 물고기, 낯설어 어색한 사람",
+    "note": "익숙하지 않은 환경에서 불편해하는 사람.",
+    "examples": [
+      {
+        "en": "I felt like a fish out of water at the fancy party.",
+        "ko": "고급 파티에서 완전 어색했어."
+      },
+      {
+        "en": "As the only American in the office, he was a fish out of water at first.",
+        "ko": "사무실의 유일한 미국인이라 그는 처음엔 적응을 못 했어."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "idiom",
+    "term": "let sleeping dogs lie",
+    "meaning": "긁어 부스럼 만들지 마라, 지난 일은 들추지 마라",
+    "note": "잠잠해진 문제를 다시 꺼내지 말라는 조언.",
+    "examples": [
+      {
+        "en": "Don't bring up their old fight. Let sleeping dogs lie.",
+        "ko": "그들의 예전 싸움 얘기 꺼내지 마. 긁어 부스럼이야."
+      },
+      {
+        "en": "I wanted to complain, but I decided to let sleeping dogs lie.",
+        "ko": "불평하고 싶었지만 그냥 덮어 두기로 했어."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "idiom",
+    "term": "leave someone high and dry",
+    "meaning": "~을 곤경에 버려두다",
+    "note": "도움이 필요할 때 갑자기 떠나거나 약속을 깨서 난처하게 만들 때.",
+    "examples": [
+      {
+        "en": "Our driver canceled and left us high and dry.",
+        "ko": "기사가 취소해서 우리는 오도 가도 못하게 됐어."
+      },
+      {
+        "en": "He quit without notice and left the team high and dry.",
+        "ko": "그가 예고 없이 그만둬서 팀이 곤경에 빠졌어."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "idiom",
+    "term": "crunch time",
+    "meaning": "결정적인 시기, 막판 고비",
+    "note": "마감·시험·경기 막판처럼 압박이 가장 큰 때. 업무에서 매우 흔함.",
+    "examples": [
+      {
+        "en": "It's crunch time. The project is due Friday.",
+        "ko": "막판이야. 프로젝트 마감이 금요일이야."
+      },
+      {
+        "en": "He always performs well at crunch time.",
+        "ko": "그는 결정적인 순간에 항상 잘해."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "word",
+    "term": "override",
+    "meaning": "(동) (결정·거부권을) 무효화하다, 기각하다",
+    "note": "의회가 엡스타인 파일 투명성법에 대한 트럼프 거부권을 무효화(하원 415-5, 상원 98-1). 'override a veto'. 기술 분야에선 '수동으로 우선 적용하다'.",
+    "examples": [
+      {
+        "en": "Congress voted to override the president's veto.",
+        "ko": "의회는 대통령의 거부권을 무효화하기로 표결했다."
+      },
+      {
+        "en": "Safety concerns override cost.",
+        "ko": "안전 문제가 비용보다 우선한다."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "word",
+    "term": "rebuke",
+    "meaning": "(명/동) 질책(하다), 꾸짖다",
+    "note": "'In major rebuke, Congress overturns veto'. 'a sharp/stinging rebuke'. 정치 헤드라인 단골.",
+    "examples": [
+      {
+        "en": "The vote was a major rebuke to the White House.",
+        "ko": "그 표결은 백악관에 대한 강한 질책이었다."
+      },
+      {
+        "en": "The judge rebuked the lawyers for wasting time.",
+        "ko": "판사는 시간을 낭비한 변호사들을 꾸짖었다."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "word",
+    "term": "transparency",
+    "meaning": "(명) 투명성",
+    "note": "'Epstein Files Transparency Act'. 'call for greater transparency'. 형용사 transparent.",
+    "examples": [
+      {
+        "en": "Lawmakers demanded more transparency from the agency.",
+        "ko": "의원들은 그 기관에 더 큰 투명성을 요구했다."
+      },
+      {
+        "en": "The company promised full transparency about the data breach.",
+        "ko": "회사는 정보 유출에 대해 완전히 투명하게 공개하겠다고 약속했다."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "word",
+    "term": "lawmaker",
+    "meaning": "(명) 국회의원, 입법자",
+    "note": "신문에서 'member of Congress' 대신 자주 쓰는 말. 'House lawmakers', 'bipartisan lawmakers'.",
+    "examples": [
+      {
+        "en": "Lawmakers voted 415 to 5 to pass the bill.",
+        "ko": "의원들은 415대 5로 법안을 통과시켰다."
+      },
+      {
+        "en": "Several lawmakers criticized the decision.",
+        "ko": "여러 의원이 그 결정을 비판했다."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "word",
+    "term": "transit",
+    "meaning": "(동/명) 통과하다; 통과, 대중교통",
+    "note": "호르무즈 해협을 '지나는' 선박들(ships transiting the strait). 'public transit'(대중교통), 'in transit'(운송 중).",
+    "examples": [
+      {
+        "en": "Iran struck eight vessels transiting the Strait of Hormuz.",
+        "ko": "이란은 호르무즈 해협을 지나던 선박 8척을 공격했다."
+      },
+      {
+        "en": "My package is still in transit.",
+        "ko": "내 소포는 아직 배송 중이야."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "word",
+    "term": "petroleum",
+    "meaning": "(명) 석유",
+    "note": "미국이 이란의 석유·석유화학 거래에 새 제재. 'petroleum products', 'petrochemical'(석유화학의).",
+    "examples": [
+      {
+        "en": "The U.S. imposed new sanctions on Iran's petroleum trade.",
+        "ko": "미국은 이란의 석유 거래에 새 제재를 부과했다."
+      },
+      {
+        "en": "Petroleum prices jumped after the attacks.",
+        "ko": "공격 이후 석유 가격이 급등했다."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "word",
+    "term": "detainee",
+    "meaning": "(명) 구금자, 억류자",
+    "note": "판사가 관타나모에 ICE 구금자를 수용하는 것은 불법이라고 판결. 동사 detain, 명사 detention.",
+    "examples": [
+      {
+        "en": "A judge ruled that holding detainees at Guantanamo is illegal.",
+        "ko": "판사는 관타나모에 구금자를 수용하는 것이 불법이라고 판결했다."
+      },
+      {
+        "en": "Detainees were moved to another facility.",
+        "ko": "구금자들은 다른 시설로 옮겨졌다."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "word",
+    "term": "illegal",
+    "meaning": "(형) 불법의",
+    "note": "'rule ~ illegal'(불법이라고 판결하다). 반대 legal. 'illegal immigration', 'illegally parked'.",
+    "examples": [
+      {
+        "en": "The court ruled the policy illegal.",
+        "ko": "법원은 그 정책이 불법이라고 판결했다."
+      },
+      {
+        "en": "It's illegal to text while driving here.",
+        "ko": "여기선 운전 중 문자 보내는 게 불법이야."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "word",
+    "term": "enclave",
+    "meaning": "(명) 고립 영토, (특정 집단의) 거주지",
+    "note": "가자지구를 뉴스에서 'the enclave'라고 자주 지칭. 일상에선 'an immigrant enclave'(이민자 밀집 지역).",
+    "examples": [
+      {
+        "en": "Winter storms hit the enclave this week.",
+        "ko": "이번 주 겨울 폭풍이 그 지역(가자)을 강타했다."
+      },
+      {
+        "en": "The neighborhood is a historic Italian enclave.",
+        "ko": "그 동네는 역사적인 이탈리아계 거주지다."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "word",
+    "term": "measles",
+    "meaning": "(명) 홍역",
+    "note": "형태는 복수지만 단수 취급(Measles is ~). CDC가 올해 미국 홍역 사망자를 22명으로 상향(Reuters). 'measles outbreak', 'measles vaccine'.",
+    "examples": [
+      {
+        "en": "The CDC raised the number of measles deaths to 22.",
+        "ko": "CDC는 홍역 사망자 수를 22명으로 늘려 발표했다."
+      },
+      {
+        "en": "Measles is highly contagious.",
+        "ko": "홍역은 전염성이 매우 강하다."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "phrase",
+    "term": "put up with ~",
+    "meaning": "~을 참다, 견디다",
+    "note": "짜증 나는 사람·상황을 참을 때. 'tolerate'의 구어 표현. 'I can't put up with it anymore'.",
+    "examples": [
+      {
+        "en": "I can't put up with this noise anymore.",
+        "ko": "이 소음 더는 못 참겠어."
+      },
+      {
+        "en": "How do you put up with him?",
+        "ko": "걔를 어떻게 참고 지내?"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "phrase",
+    "term": "get along with ~",
+    "meaning": "~와 잘 지내다",
+    "note": "'get along'만으로 '사이좋게 지내다'. 'get along well with ~'.",
+    "examples": [
+      {
+        "en": "Do you get along with your roommate?",
+        "ko": "룸메이트랑 잘 지내?"
+      },
+      {
+        "en": "The kids are finally getting along.",
+        "ko": "애들이 드디어 사이좋게 지내."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "phrase",
+    "term": "turn down",
+    "meaning": "거절하다; (소리를) 줄이다",
+    "note": "'turn down an offer/invitation'. 반대로 소리를 키우는 건 'turn up'.",
+    "examples": [
+      {
+        "en": "She turned down the job offer.",
+        "ko": "그녀는 일자리 제안을 거절했어."
+      },
+      {
+        "en": "Can you turn down the music a little?",
+        "ko": "음악 소리 좀 줄여 줄래?"
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "phrase",
+    "term": "show up",
+    "meaning": "나타나다, 오다",
+    "note": "약속 장소에 오는 것. 'He didn't show up'(안 나타났어). 'turn up'과 비슷.",
+    "examples": [
+      {
+        "en": "Only five people showed up to the meeting.",
+        "ko": "회의에 다섯 명만 왔어."
+      },
+      {
+        "en": "He showed up an hour late.",
+        "ko": "그는 한 시간 늦게 나타났어."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "phrase",
+    "term": "come across ~",
+    "meaning": "우연히 ~을 발견하다/만나다; ~한 인상을 주다",
+    "note": "'come across as ~'는 '~처럼 보이다'(He comes across as rude).",
+    "examples": [
+      {
+        "en": "I came across an old photo while cleaning.",
+        "ko": "청소하다가 옛날 사진을 우연히 발견했어."
+      },
+      {
+        "en": "She comes across as shy, but she's really funny.",
+        "ko": "그녀는 수줍어 보이지만 사실 정말 웃겨."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "phrase",
+    "term": "for a while",
+    "meaning": "한동안, 잠시",
+    "note": "'It's been a while'(오랜만이야)과 함께 외우기. 'in a while'은 '잠시 후에'.",
+    "examples": [
+      {
+        "en": "I haven't seen her for a while.",
+        "ko": "한동안 그녀를 못 봤어."
+      },
+      {
+        "en": "Let's sit here for a while.",
+        "ko": "여기 잠깐 앉아 있자."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "phrase",
+    "term": "even though ~",
+    "meaning": "비록 ~이지만",
+    "note": "'although'보다 강조가 강함. 'even if'(설령 ~라 해도, 가정)와 구분.",
+    "examples": [
+      {
+        "en": "I went to work even though I was sick.",
+        "ko": "아팠지만 출근했어."
+      },
+      {
+        "en": "Even if it rains, we'll go.",
+        "ko": "설령 비가 와도 갈 거야."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "phrase",
+    "term": "as soon as possible",
+    "meaning": "가능한 한 빨리",
+    "note": "업무 메일 단골. 줄여서 ASAP(에이에스에이피/에이샙).",
+    "examples": [
+      {
+        "en": "Please reply as soon as possible.",
+        "ko": "가능한 한 빨리 답장 부탁드려요."
+      },
+      {
+        "en": "I'll get it done ASAP.",
+        "ko": "최대한 빨리 끝낼게요."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "phrase",
+    "term": "in a minute",
+    "meaning": "곧, 금방",
+    "note": "'잠깐만, 곧 할게'. 'just a minute'(잠깐만요)과 함께.",
+    "examples": [
+      {
+        "en": "I'll be down in a minute.",
+        "ko": "금방 내려갈게."
+      },
+      {
+        "en": "Just a minute, I'm almost done.",
+        "ko": "잠깐만, 거의 다 됐어."
+      }
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "type": "phrase",
+    "term": "would you like ~?",
+    "meaning": "~하시겠어요?, ~드릴까요?",
+    "note": "'Do you want ~?'의 공손한 형태. 'Would you like to + 동사?'.",
+    "examples": [
+      {
+        "en": "Would you like some tea?",
+        "ko": "차 좀 드릴까요?"
+      },
+      {
+        "en": "Would you like to join us for dinner?",
+        "ko": "저녁 같이 하실래요?"
+      }
+    ],
+    "added": "2026-12-19"
   }
 ]
