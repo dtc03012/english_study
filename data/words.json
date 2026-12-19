@@ -26520,5 +26520,515 @@
       }
     ],
     "added": "2026-12-19"
+  },
+  {
+    "type": "idiom",
+    "term": "have a sweet tooth",
+    "meaning": "단것을 좋아하다",
+    "note": "'I have a sweet tooth'(나 단거 좋아해). 짠 것 좋아하는 건 'I prefer savory food'.",
+    "examples": [
+      {
+        "en": "I have a real sweet tooth, so I always order dessert.",
+        "ko": "단거 정말 좋아해서 늘 디저트를 시켜."
+      },
+      {
+        "en": "My dad has a sweet tooth for chocolate.",
+        "ko": "아빠는 초콜릿을 엄청 좋아하셔."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "idiom",
+    "term": "couch potato",
+    "meaning": "소파에서 TV만 보는 게으른 사람",
+    "note": "운동 안 하고 빈둥대는 사람을 놀리듯 말할 때.",
+    "examples": [
+      {
+        "en": "I turned into a couch potato over the holidays.",
+        "ko": "연휴 동안 소파에만 붙어 있었어."
+      },
+      {
+        "en": "Get off the couch, you couch potato!",
+        "ko": "소파에서 좀 일어나, 이 게으름뱅이야!"
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "idiom",
+    "term": "night owl",
+    "meaning": "올빼미족, 밤에 활동하는 사람",
+    "note": "반대는 'early bird'(아침형 인간). 'I'm a night owl'.",
+    "examples": [
+      {
+        "en": "I'm a night owl. I do my best work after midnight.",
+        "ko": "난 올빼미족이야. 자정 넘어서 일이 제일 잘돼."
+      },
+      {
+        "en": "Are you a night owl or an early bird?",
+        "ko": "너는 밤형이야, 아침형이야?"
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "idiom",
+    "term": "the apple of one's eye",
+    "meaning": "눈에 넣어도 안 아픈 사람, 가장 아끼는 존재",
+    "note": "주로 자녀·손주를 아낄 때.",
+    "examples": [
+      {
+        "en": "Her granddaughter is the apple of her eye.",
+        "ko": "손녀는 그녀가 눈에 넣어도 안 아픈 존재야."
+      },
+      {
+        "en": "That old car was the apple of his eye.",
+        "ko": "그 낡은 차는 그가 가장 아끼는 물건이었어."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "idiom",
+    "term": "lend a hand",
+    "meaning": "도와주다, 거들다",
+    "note": "'help'보다 부드러운 표현. 'Can you lend me a hand?'(좀 도와줄래?).",
+    "examples": [
+      {
+        "en": "Can you lend me a hand with these boxes?",
+        "ko": "이 상자들 좀 같이 들어 줄래?"
+      },
+      {
+        "en": "Our neighbors lent a hand after the storm.",
+        "ko": "폭풍 뒤에 이웃들이 도와줬어."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "idiom",
+    "term": "hold down the fort",
+    "meaning": "자리를 지키다, (없는 동안) 맡아 주다",
+    "note": "다른 사람이 자리를 비운 동안 집이나 사무실을 책임질 때.",
+    "examples": [
+      {
+        "en": "Can you hold down the fort while I'm at lunch?",
+        "ko": "나 점심 먹는 동안 자리 좀 지켜 줄래?"
+      },
+      {
+        "en": "She held down the fort while her boss was on vacation.",
+        "ko": "그녀는 상사가 휴가 간 동안 일을 맡아서 처리했어."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "idiom",
+    "term": "keep a straight face",
+    "meaning": "웃음을 참다, 정색하다",
+    "note": "웃기는 상황에서 표정 관리를 할 때. 'I could barely keep a straight face'(웃음 참느라 혼났어).",
+    "examples": [
+      {
+        "en": "I could barely keep a straight face when he tripped.",
+        "ko": "그가 넘어졌을 때 웃음 참느라 혼났어."
+      },
+      {
+        "en": "She told the joke with a straight face.",
+        "ko": "그녀는 정색하고 농담을 했어."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "idiom",
+    "term": "a chip off the old block",
+    "meaning": "부모를 꼭 닮은 자식",
+    "note": "외모보다 성격·재능·행동이 부모를 닮았을 때. 'like father, like son'과 비슷.",
+    "examples": [
+      {
+        "en": "He's a great cook, just like his mom. A chip off the old block.",
+        "ko": "엄마처럼 요리를 잘해. 영락없이 엄마를 닮았어."
+      },
+      {
+        "en": "She argues just like her dad—a real chip off the old block.",
+        "ko": "아빠처럼 따지는 거 보니 완전 붕어빵이네."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "idiom",
+    "term": "have butterflies in one's stomach",
+    "meaning": "(긴장해서) 가슴이 두근거리다, 떨리다",
+    "note": "발표·면접·데이트 전에 초조하고 설렐 때.",
+    "examples": [
+      {
+        "en": "I always have butterflies in my stomach before a presentation.",
+        "ko": "발표 전엔 항상 가슴이 떨려."
+      },
+      {
+        "en": "She had butterflies in her stomach on her first date.",
+        "ko": "그녀는 첫 데이트 때 가슴이 두근거렸어."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "idiom",
+    "term": "hit the jackpot",
+    "meaning": "대박 나다, 횡재하다",
+    "note": "복권뿐 아니라 좋은 집·직장·사람을 운 좋게 얻었을 때도 씀.",
+    "examples": [
+      {
+        "en": "We hit the jackpot with this apartment. It's cheap and huge.",
+        "ko": "이 아파트는 대박이야. 싸고 넓어."
+      },
+      {
+        "en": "She really hit the jackpot with her new job.",
+        "ko": "그녀는 새 직장에서 제대로 횡재했어."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "word",
+    "term": "guilty",
+    "meaning": "(형) 유죄의; 죄책감이 드는",
+    "note": "'be found guilty of ~'(~로 유죄 판결을 받다), 'plead guilty'(유죄를 인정하다). 일상에선 'feel guilty'(죄책감 들다), 'guilty pleasure'.",
+    "examples": [
+      {
+        "en": "The soldier was found guilty of wire fraud.",
+        "ko": "그 군인은 전신 사기로 유죄 판결을 받았다."
+      },
+      {
+        "en": "I feel guilty for not calling my mom.",
+        "ko": "엄마한테 전화를 안 해서 죄책감이 들어."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "word",
+    "term": "demonstrator",
+    "meaning": "(명) 시위자",
+    "note": "텔아비브에서 시위대가 경찰과 충돌. 'protester'와 거의 같음. 동사 demonstrate.",
+    "examples": [
+      {
+        "en": "Demonstrators clashed with police in Tel Aviv.",
+        "ko": "시위대가 텔아비브에서 경찰과 충돌했다."
+      },
+      {
+        "en": "Thousands of demonstrators gathered outside parliament.",
+        "ko": "수천 명의 시위대가 의회 밖에 모였다."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "word",
+    "term": "dissident",
+    "meaning": "(명) 반체제 인사",
+    "note": "이란이 미국이 반체제 인사들을 무장시킨다고 비난(⚠️). 'political dissidents'.",
+    "examples": [
+      {
+        "en": "Iran accused the U.S. of arming dissidents.",
+        "ko": "이란은 미국이 반체제 인사들을 무장시킨다고 비난했다."
+      },
+      {
+        "en": "The dissident fled the country last year.",
+        "ko": "그 반체제 인사는 작년에 해외로 도피했다."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "word",
+    "term": "migrant",
+    "meaning": "(명) 이주민, 이민자",
+    "note": "람페두사 앞바다 이주민 보트 사고 사망자 19명으로 늘어. 'migrant boat/workers'. immigrant(들어오는 이민자)보다 이동 중인 사람에 초점.",
+    "examples": [
+      {
+        "en": "The death toll from the migrant boat rose to 19.",
+        "ko": "이주민 보트 사고 사망자 수가 19명으로 늘었다."
+      },
+      {
+        "en": "Many migrant workers send money home.",
+        "ko": "많은 이주 노동자들이 고향에 돈을 보낸다."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "word",
+    "term": "shelling",
+    "meaning": "(명) 포격",
+    "note": "우크라이나 자포리자에서 러시아 포격으로 2명 사망. 동사 shell(포격하다).",
+    "examples": [
+      {
+        "en": "Russian shelling killed two people in Zaporizhzhia.",
+        "ko": "러시아 포격으로 자포리자에서 2명이 숨졌다."
+      },
+      {
+        "en": "Residents hid in basements during the shelling.",
+        "ko": "주민들은 포격 중 지하실에 숨었다."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "word",
+    "term": "sinkhole",
+    "meaning": "(명) 싱크홀, 땅 꺼짐",
+    "note": "브루클린 도로에 거대한 싱크홀이 생겨 건물이 기울어짐.",
+    "examples": [
+      {
+        "en": "A huge sinkhole opened up on a Brooklyn street.",
+        "ko": "브루클린의 한 도로에 거대한 싱크홀이 생겼다."
+      },
+      {
+        "en": "The sinkhole swallowed two parked cars.",
+        "ko": "싱크홀이 주차된 차 두 대를 삼켰다."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "word",
+    "term": "plausible",
+    "meaning": "(형) 그럴듯한, 타당해 보이는",
+    "note": "EU 의회 보고서가 2040년 EU 변화 시나리오를 '그럴듯하다'고 묘사. 반대 implausible. 'a plausible explanation'.",
+    "examples": [
+      {
+        "en": "The report describes a plausible scenario for 2040.",
+        "ko": "보고서는 2040년에 대한 그럴듯한 시나리오를 제시한다."
+      },
+      {
+        "en": "His excuse sounded plausible at first.",
+        "ko": "그의 변명은 처음엔 그럴듯하게 들렸다."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "word",
+    "term": "welfare",
+    "meaning": "(명) 복지, 안녕",
+    "note": "'welfare check'은 경찰이 안부를 확인하러 방문하는 것(미시간 보안관 피격 사건). 'social welfare', 'animal welfare'.",
+    "examples": [
+      {
+        "en": "Two deputies were shot while responding to a welfare check.",
+        "ko": "보안관 두 명이 안부 확인 출동 중 총에 맞았다."
+      },
+      {
+        "en": "The group works to improve animal welfare.",
+        "ko": "그 단체는 동물 복지를 개선하기 위해 일한다."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "word",
+    "term": "removal",
+    "meaning": "(명) 제거, 해임, 축출",
+    "note": "'removal from office'(해임), 'snow removal'(제설). 동사 remove.",
+    "examples": [
+      {
+        "en": "He bet on the leader's removal from power.",
+        "ko": "그는 그 지도자의 권력 축출에 돈을 걸었다."
+      },
+      {
+        "en": "The city spent millions on snow removal.",
+        "ko": "시는 제설에 수백만 달러를 썼다."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "word",
+    "term": "critically",
+    "meaning": "(부) 위독하게; 비판적으로",
+    "note": "'critically injured/ill'(중상/위독), 'think critically'(비판적으로 생각하다).",
+    "examples": [
+      {
+        "en": "Two deputies were critically injured.",
+        "ko": "보안관 두 명이 중상을 입었다."
+      },
+      {
+        "en": "Students should learn to think critically.",
+        "ko": "학생들은 비판적으로 생각하는 법을 배워야 한다."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "phrase",
+    "term": "hang out",
+    "meaning": "(친구와) 놀다, 어울리다",
+    "note": "특별한 목적 없이 함께 시간을 보낼 때. 'Do you want to hang out?'. 명사 'hangout'(아지트).",
+    "examples": [
+      {
+        "en": "Do you want to hang out this weekend?",
+        "ko": "이번 주말에 같이 놀래?"
+      },
+      {
+        "en": "We used to hang out at that café.",
+        "ko": "우리 예전에 그 카페에서 자주 놀았어."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "phrase",
+    "term": "give up (~ing)",
+    "meaning": "포기하다, (습관을) 끊다",
+    "note": "'give up smoking'(담배 끊다), 'Don't give up!'. 'quit'과 비슷.",
+    "examples": [
+      {
+        "en": "Don't give up. You're almost there.",
+        "ko": "포기하지 마. 거의 다 왔어."
+      },
+      {
+        "en": "I gave up sugar for a month.",
+        "ko": "한 달 동안 설탕을 끊었어."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "phrase",
+    "term": "I owe you one",
+    "meaning": "신세 졌어, 다음에 갚을게",
+    "note": "도움 받고 고마움을 표할 때 캐주얼하게.",
+    "examples": [
+      {
+        "en": "Thanks for covering my shift. I owe you one.",
+        "ko": "내 근무 대신 서 줘서 고마워. 신세 졌다."
+      },
+      {
+        "en": "You saved me. I owe you one!",
+        "ko": "덕분에 살았어. 다음에 갚을게!"
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "phrase",
+    "term": "lose track of time",
+    "meaning": "시간 가는 줄 모르다",
+    "note": "'lose track of ~'(~을 놓치다/잊다)도 같은 틀: lose track of the conversation.",
+    "examples": [
+      {
+        "en": "Sorry I'm late. I lost track of time.",
+        "ko": "늦어서 미안. 시간 가는 줄 몰랐어."
+      },
+      {
+        "en": "We were talking so much we lost track of time.",
+        "ko": "얘기하느라 시간 가는 줄 몰랐어."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "phrase",
+    "term": "first things first",
+    "meaning": "우선 중요한 것부터",
+    "note": "일의 순서를 정할 때 말머리로.",
+    "examples": [
+      {
+        "en": "First things first, let's get some coffee.",
+        "ko": "우선 커피부터 마시자."
+      },
+      {
+        "en": "First things first: did everyone sign the form?",
+        "ko": "먼저, 다들 서류에 서명했어?"
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "phrase",
+    "term": "it's not worth it",
+    "meaning": "그럴 가치가 없어",
+    "note": "'It's not worth + ~ing'(~할 가치가 없다). 반대 'It's worth it'(그럴 만해).",
+    "examples": [
+      {
+        "en": "Don't fight about it. It's not worth it.",
+        "ko": "그거로 싸우지 마. 그럴 가치 없어."
+      },
+      {
+        "en": "It's not worth waiting two hours for.",
+        "ko": "두 시간이나 기다릴 가치는 없어."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "phrase",
+    "term": "I'm not a fan of ~",
+    "meaning": "~을 별로 안 좋아해",
+    "note": "'I don't like'보다 부드럽게 싫다고 할 때. 'I'm not a big fan of ~'.",
+    "examples": [
+      {
+        "en": "I'm not a fan of horror movies.",
+        "ko": "공포 영화는 별로 안 좋아해."
+      },
+      {
+        "en": "I'm not a big fan of spicy food.",
+        "ko": "매운 음식은 그다지 안 좋아해."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "phrase",
+    "term": "there's no way ~",
+    "meaning": "~일 리가 없어, ~는 절대 안 돼",
+    "note": "강한 부정·불신. 'No way!'(말도 안 돼!) 단독으로도 씀.",
+    "examples": [
+      {
+        "en": "There's no way I'm finishing this tonight.",
+        "ko": "오늘 밤에 이걸 끝낼 리가 없어."
+      },
+      {
+        "en": "There's no way he's 50. He looks 35.",
+        "ko": "그가 50살일 리 없어. 35살처럼 보여."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "phrase",
+    "term": "I'd love to",
+    "meaning": "기꺼이, 정말 그러고 싶어",
+    "note": "초대·제안에 기쁘게 응할 때. 거절할 땐 'I'd love to, but ~'.",
+    "examples": [
+      {
+        "en": "Would you like to come? — I'd love to!",
+        "ko": "올래? — 정말 가고 싶어!"
+      },
+      {
+        "en": "I'd love to, but I have plans tonight.",
+        "ko": "그러고 싶은데 오늘 밤 약속이 있어."
+      }
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "type": "phrase",
+    "term": "have trouble ~ing",
+    "meaning": "~하는 데 어려움을 겪다",
+    "note": "'have a hard time ~ing'와 같음. trouble 뒤에 동명사.",
+    "examples": [
+      {
+        "en": "I'm having trouble sleeping lately.",
+        "ko": "요즘 잠을 잘 못 자."
+      },
+      {
+        "en": "Did you have trouble finding the place?",
+        "ko": "거기 찾는 데 고생했어?"
+      }
+    ],
+    "added": "2026-12-20"
   }
 ]
