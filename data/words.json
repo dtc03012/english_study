@@ -27030,5 +27030,515 @@
       }
     ],
     "added": "2026-12-20"
+  },
+  {
+    "type": "idiom",
+    "term": "off the hook",
+    "meaning": "책임·곤경에서 벗어난",
+    "note": "'let someone off the hook'(봐주다). 전화기가 'off the hook'이면 '전화가 불이 나다'라는 슬랭도 있음.",
+    "examples": [
+      {
+        "en": "I'll let you off the hook this time.",
+        "ko": "이번엔 봐줄게."
+      },
+      {
+        "en": "The meeting got canceled, so I'm off the hook.",
+        "ko": "회의가 취소돼서 나는 빠져나왔어."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "idiom",
+    "term": "a toss-up",
+    "meaning": "반반의 확률, 막상막하",
+    "note": "동전 던지기처럼 결과를 예측하기 어려울 때. 선거 뉴스에서도 'The race is a toss-up'.",
+    "examples": [
+      {
+        "en": "It's a toss-up between pizza and tacos.",
+        "ko": "피자랑 타코 중에 반반이야."
+      },
+      {
+        "en": "Polls show the race is a toss-up.",
+        "ko": "여론조사상 선거는 박빙이다."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "idiom",
+    "term": "on the back burner",
+    "meaning": "뒤로 미뤄 둔, 보류 중인",
+    "note": "'put ~ on the back burner'. 반대로 최우선은 'on the front burner'.",
+    "examples": [
+      {
+        "en": "We put the project on the back burner for now.",
+        "ko": "그 프로젝트는 일단 보류했어."
+      },
+      {
+        "en": "My diet is on the back burner until after the holidays.",
+        "ko": "다이어트는 연휴 끝날 때까지 미뤄 뒀어."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "idiom",
+    "term": "over the top",
+    "meaning": "지나친, 과한",
+    "note": "말·행동·장식이 도를 넘을 때. 줄여서 'OTT'. 긍정적으로 '화려한'의 뉘앙스도 가능.",
+    "examples": [
+      {
+        "en": "The decorations were a bit over the top.",
+        "ko": "장식이 좀 과했어."
+      },
+      {
+        "en": "His reaction was totally over the top.",
+        "ko": "그의 반응은 완전 오버였어."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "idiom",
+    "term": "pull an all-nighter",
+    "meaning": "밤을 새우다",
+    "note": "공부나 일 때문에 밤을 꼬박 새울 때. 대학생들이 자주 씀.",
+    "examples": [
+      {
+        "en": "I pulled an all-nighter to finish my paper.",
+        "ko": "논문 끝내느라 밤샜어."
+      },
+      {
+        "en": "I'm too old to pull all-nighters now.",
+        "ko": "이제 밤샘하기엔 나이가 너무 많아."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "idiom",
+    "term": "save the day",
+    "meaning": "위기를 구하다, 해결사가 되다",
+    "note": "곤란한 상황을 마지막에 해결해 줄 때. 'You saved the day!'",
+    "examples": [
+      {
+        "en": "The backup generator saved the day.",
+        "ko": "예비 발전기가 위기를 구했어."
+      },
+      {
+        "en": "Thanks for bringing extra chairs. You saved the day!",
+        "ko": "의자 더 가져와 줘서 고마워. 덕분에 살았어!"
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "idiom",
+    "term": "step up to the plate",
+    "meaning": "나서서 책임을 맡다",
+    "note": "야구에서 타석에 들어서는 데서 유래. 어려운 일을 자원해서 맡을 때.",
+    "examples": [
+      {
+        "en": "When our manager left, Sarah stepped up to the plate.",
+        "ko": "매니저가 떠나자 사라가 나서서 맡았어."
+      },
+      {
+        "en": "It's time for the government to step up to the plate.",
+        "ko": "이제 정부가 나서야 할 때다."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "idiom",
+    "term": "hit a wall",
+    "meaning": "벽에 부딪히다, 한계에 다다르다",
+    "note": "진전이 멈추거나 체력이 바닥날 때. 'hit a brick wall'도 같음.",
+    "examples": [
+      {
+        "en": "Negotiations have hit a wall.",
+        "ko": "협상이 벽에 부딪혔다."
+      },
+      {
+        "en": "I hit a wall around mile 20 of the marathon.",
+        "ko": "마라톤 20마일쯤에서 체력이 바닥났어."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "idiom",
+    "term": "learn the hard way",
+    "meaning": "호되게 겪고 배우다",
+    "note": "실수나 고생을 통해 교훈을 얻을 때. 'I learned that the hard way'.",
+    "examples": [
+      {
+        "en": "I learned the hard way to always back up my files.",
+        "ko": "파일은 항상 백업해야 한다는 걸 호되게 배웠어."
+      },
+      {
+        "en": "Some people only learn the hard way.",
+        "ko": "어떤 사람들은 꼭 당해 봐야 배워."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "idiom",
+    "term": "make a killing",
+    "meaning": "떼돈을 벌다",
+    "note": "투자나 장사로 큰돈을 벌 때. 'kill'과 무관하게 긍정적인 뜻.",
+    "examples": [
+      {
+        "en": "He made a killing selling umbrellas during the storm.",
+        "ko": "그는 폭풍 동안 우산을 팔아 떼돈을 벌었어."
+      },
+      {
+        "en": "Investors made a killing on the stock.",
+        "ko": "투자자들은 그 주식으로 큰돈을 벌었다."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "word",
+    "term": "dam",
+    "meaning": "(명) 댐",
+    "note": "인도 타밀나두가 카르나타카의 메케다투 댐 건설에 법적으로 맞서겠다고. 'build a dam across the river'.",
+    "examples": [
+      {
+        "en": "The state vowed to fight the proposed dam in court.",
+        "ko": "그 주는 추진 중인 댐에 법적으로 맞서겠다고 다짐했다."
+      },
+      {
+        "en": "The dam supplies water to millions of people.",
+        "ko": "그 댐은 수백만 명에게 물을 공급한다."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "word",
+    "term": "suffocation",
+    "meaning": "(명) 질식",
+    "note": "수라트 가구 창고 화재로 노동자 9명이 자다가 질식사. 'die of suffocation'. 동사 suffocate.",
+    "examples": [
+      {
+        "en": "Nine workers died of suffocation in the fire.",
+        "ko": "화재로 노동자 9명이 질식해 숨졌다."
+      },
+      {
+        "en": "Firefighters warned of the risk of suffocation from smoke.",
+        "ko": "소방관들은 연기로 인한 질식 위험을 경고했다."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "word",
+    "term": "warehouse",
+    "meaning": "(명) 창고",
+    "note": "'furniture warehouse', 'warehouse workers'. 물류 뉴스에도 자주 나옴.",
+    "examples": [
+      {
+        "en": "A fire broke out at a furniture warehouse.",
+        "ko": "가구 창고에서 불이 났다."
+      },
+      {
+        "en": "The company is building a new warehouse near the airport.",
+        "ko": "회사는 공항 근처에 새 창고를 짓고 있다."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "word",
+    "term": "nomination",
+    "meaning": "(명) 지명, 후보 추천",
+    "note": "미 상원이 트럼프의 콜롬비아 대사 지명을 철회시키고 사우디 대사 지명은 지연. 'Oscar nomination'(후보 지명)도 같은 단어.",
+    "examples": [
+      {
+        "en": "The Senate stalled the Saudi nomination.",
+        "ko": "상원은 사우디 대사 지명을 지연시켰다."
+      },
+      {
+        "en": "The film received five Oscar nominations.",
+        "ko": "그 영화는 오스카 5개 부문 후보에 올랐다."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "word",
+    "term": "scrap",
+    "meaning": "(동/명) 폐기하다, 철회하다; 조각",
+    "note": "헤드라인에서 'cancel' 대신 자주 쓰는 짧은 단어. 'scrap a plan/pick'. 'scrap metal'(고철).",
+    "examples": [
+      {
+        "en": "The Senate scrapped the ambassador pick.",
+        "ko": "상원은 그 대사 지명을 철회시켰다."
+      },
+      {
+        "en": "The city scrapped plans for a new stadium.",
+        "ko": "시는 새 경기장 계획을 폐기했다."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "word",
+    "term": "ambassador",
+    "meaning": "(명) 대사; 홍보대사",
+    "note": "'U.S. ambassador to Colombia'(전치사 to 주의). 'brand ambassador'(홍보대사).",
+    "examples": [
+      {
+        "en": "He was nominated as ambassador to Colombia.",
+        "ko": "그는 콜롬비아 주재 대사로 지명됐다."
+      },
+      {
+        "en": "She's a brand ambassador for a sports company.",
+        "ko": "그녀는 스포츠 회사의 홍보대사다."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "word",
+    "term": "diplomat",
+    "meaning": "(명) 외교관",
+    "note": "인도·파키스탄이 국경 총격 사건으로 서로 외교관을 초치. 'summon a diplomat', 형용사 diplomatic(외교적인/요령 있는).",
+    "examples": [
+      {
+        "en": "Both countries summoned each other's diplomats.",
+        "ko": "양국은 서로의 외교관을 초치했다."
+      },
+      {
+        "en": "She gave a very diplomatic answer.",
+        "ko": "그녀는 아주 요령 있게 대답했다."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "word",
+    "term": "gunfire",
+    "meaning": "(명) 총격, 발포",
+    "note": "'exchange of gunfire'(총격전), 'heavy gunfire'.",
+    "examples": [
+      {
+        "en": "An incident of gunfire at the border raised tensions.",
+        "ko": "국경에서 발생한 총격 사건으로 긴장이 고조됐다."
+      },
+      {
+        "en": "Residents heard gunfire late at night.",
+        "ko": "주민들은 밤늦게 총소리를 들었다."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "word",
+    "term": "assassination",
+    "meaning": "(명) 암살",
+    "note": "테헤란 인근 폭발로 2명 사망, 암살 의심. 'assassination attempt'(암살 시도). 동사 assassinate.",
+    "examples": [
+      {
+        "en": "Officials suspect the blast was an assassination.",
+        "ko": "당국은 그 폭발이 암살이었다고 의심한다."
+      },
+      {
+        "en": "He survived an assassination attempt last year.",
+        "ko": "그는 작년에 암살 시도에서 살아남았다."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "word",
+    "term": "extension",
+    "meaning": "(명) 연장, 확장; 내선 번호",
+    "note": "미 정보 감시 권한 임시 연장. 'deadline extension', 'hair extensions', 'extension 204'(내선 204).",
+    "examples": [
+      {
+        "en": "U.S. spy powers are set for a temporary extension.",
+        "ko": "미국 정보 감시 권한이 임시 연장될 예정이다."
+      },
+      {
+        "en": "Can I get an extension on the deadline?",
+        "ko": "마감 기한 연장해 주실 수 있나요?"
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "phrase",
+    "term": "call in sick",
+    "meaning": "아파서 결근한다고 연락하다",
+    "note": "출근 전 회사에 전화나 메시지로 병가를 알릴 때.",
+    "examples": [
+      {
+        "en": "I had a fever, so I called in sick.",
+        "ko": "열이 나서 아파서 못 간다고 연락했어."
+      },
+      {
+        "en": "Half the team called in sick today.",
+        "ko": "오늘 팀의 절반이 병가를 냈어."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "phrase",
+    "term": "cut back on ~",
+    "meaning": "~을 줄이다",
+    "note": "소비·지출·습관을 줄일 때. 'cut down on ~'도 같은 뜻. 뉴스: 'companies cut back on hiring'.",
+    "examples": [
+      {
+        "en": "I'm trying to cut back on coffee.",
+        "ko": "커피를 줄이려고 하고 있어."
+      },
+      {
+        "en": "Many companies are cutting back on hiring.",
+        "ko": "많은 회사가 채용을 줄이고 있다."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "phrase",
+    "term": "look into ~",
+    "meaning": "~을 조사하다, 알아보다",
+    "note": "업무에서 'I'll look into it'(확인해 볼게요)이 아주 흔함. 'investigate'의 구어.",
+    "examples": [
+      {
+        "en": "I'll look into the problem and get back to you.",
+        "ko": "문제를 알아보고 다시 연락드릴게요."
+      },
+      {
+        "en": "Police are looking into the cause of the fire.",
+        "ko": "경찰이 화재 원인을 조사하고 있다."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "phrase",
+    "term": "stand out",
+    "meaning": "눈에 띄다, 두드러지다",
+    "note": "'stand out from the crowd'. 형용사 outstanding(뛰어난).",
+    "examples": [
+      {
+        "en": "Her bright red coat really stood out.",
+        "ko": "그녀의 빨간 코트가 정말 눈에 띄었어."
+      },
+      {
+        "en": "What makes your résumé stand out?",
+        "ko": "네 이력서가 돋보이는 점이 뭐야?"
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "phrase",
+    "term": "deal with ~",
+    "meaning": "~을 처리하다, 다루다, 상대하다",
+    "note": "문제·사람·감정을 처리할 때. 'I'll deal with it'(내가 처리할게).",
+    "examples": [
+      {
+        "en": "I have a lot of emails to deal with.",
+        "ko": "처리할 이메일이 많아."
+      },
+      {
+        "en": "How do you deal with stress?",
+        "ko": "스트레스를 어떻게 해소해?"
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "phrase",
+    "term": "once in a while",
+    "meaning": "가끔, 이따금",
+    "note": "'every once in a while'도 같음. 'sometimes'보다 빈도가 낮은 느낌.",
+    "examples": [
+      {
+        "en": "I eat fast food once in a while.",
+        "ko": "가끔 패스트푸드를 먹어."
+      },
+      {
+        "en": "It's good to take a break once in a while.",
+        "ko": "이따금 쉬는 게 좋아."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "phrase",
+    "term": "most of the time",
+    "meaning": "대부분, 대개",
+    "note": "'usually'와 비슷. 'most of the + 명사' 틀: most of the people.",
+    "examples": [
+      {
+        "en": "Most of the time, I work from home.",
+        "ko": "대개 재택근무를 해."
+      },
+      {
+        "en": "He's quiet most of the time.",
+        "ko": "그는 대부분 조용해."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "phrase",
+    "term": "up to date",
+    "meaning": "최신의, 최신 정보를 갖춘",
+    "note": "'keep ~ up to date', 명사 앞에선 하이픈: up-to-date information. 반대 'out of date'.",
+    "examples": [
+      {
+        "en": "Please keep your contact info up to date.",
+        "ko": "연락처 정보를 최신으로 유지해 주세요."
+      },
+      {
+        "en": "This map is out of date.",
+        "ko": "이 지도는 오래된 거야."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "phrase",
+    "term": "think twice (before ~ing)",
+    "meaning": "다시 한번 생각하다, 신중히 하다",
+    "note": "경고·충고할 때. 'I wouldn't think twice'(망설일 것도 없어).",
+    "examples": [
+      {
+        "en": "Think twice before you quit your job.",
+        "ko": "회사 그만두기 전에 신중히 생각해."
+      },
+      {
+        "en": "If I had the chance, I wouldn't think twice.",
+        "ko": "기회가 있으면 망설이지 않을 거야."
+      }
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "type": "phrase",
+    "term": "the last thing I need",
+    "meaning": "가장 원하지 않는 것, 이것까지 겹치면 곤란",
+    "note": "안 좋은 일이 또 생길 때 'The last thing I need is ~'.",
+    "examples": [
+      {
+        "en": "The last thing I need right now is a flat tire.",
+        "ko": "지금 제일 피하고 싶은 게 펑크야."
+      },
+      {
+        "en": "A cold is the last thing I need before my trip.",
+        "ko": "여행 전에 감기라니 최악이야."
+      }
+    ],
+    "added": "2026-12-21"
   }
 ]
