@@ -27540,5 +27540,515 @@
       }
     ],
     "added": "2026-12-21"
+  },
+  {
+    "type": "idiom",
+    "term": "a bitter pill to swallow",
+    "meaning": "받아들이기 힘든 현실, 쓰라린 일",
+    "note": "패배·거절·실패처럼 인정하기 괴로운 사실. 'hard to swallow'만으로도 씀.",
+    "examples": [
+      {
+        "en": "Losing in the final was a bitter pill to swallow.",
+        "ko": "결승에서 진 건 받아들이기 힘들었어."
+      },
+      {
+        "en": "The layoffs were a bitter pill to swallow for the town.",
+        "ko": "정리해고는 그 마을에 쓰라린 일이었다."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "idiom",
+    "term": "drive someone up the wall",
+    "meaning": "~을 미치게 하다, 짜증 나게 하다",
+    "note": "반복되는 소음·습관 등에 질릴 때. 'drive someone crazy/nuts'와 같음.",
+    "examples": [
+      {
+        "en": "The neighbor's dog is driving me up the wall.",
+        "ko": "옆집 개 때문에 미치겠어."
+      },
+      {
+        "en": "His constant whistling drives me up the wall.",
+        "ko": "걔가 계속 휘파람 부는 게 너무 짜증 나."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "idiom",
+    "term": "a pain in the neck",
+    "meaning": "골칫거리, 귀찮은 존재",
+    "note": "사람이나 일 모두에 씀. 더 거친 버전도 있으니 이 표현이 무난함.",
+    "examples": [
+      {
+        "en": "Filling out these forms is a pain in the neck.",
+        "ko": "이 서류 작성하는 거 진짜 귀찮아."
+      },
+      {
+        "en": "My little brother can be a real pain in the neck.",
+        "ko": "남동생이 가끔 진짜 골칫덩어리야."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "idiom",
+    "term": "sleep like a log",
+    "meaning": "곯아떨어지다, 푹 자다",
+    "note": "'sleep like a baby'도 비슷. 깨지 않고 깊이 잘 때.",
+    "examples": [
+      {
+        "en": "I was so tired I slept like a log.",
+        "ko": "너무 피곤해서 곯아떨어졌어."
+      },
+      {
+        "en": "After hiking all day, we slept like logs.",
+        "ko": "하루 종일 등산하고 다들 푹 잤어."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "idiom",
+    "term": "see red",
+    "meaning": "격분하다, 화가 치밀다",
+    "note": "순간적으로 확 화가 날 때. 'go ballistic'과 비슷.",
+    "examples": [
+      {
+        "en": "When he insulted my family, I saw red.",
+        "ko": "그가 우리 가족을 모욕하자 화가 치밀었어."
+      },
+      {
+        "en": "She sees red whenever someone cuts in line.",
+        "ko": "그녀는 누가 새치기하면 격분해."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "idiom",
+    "term": "set in stone",
+    "meaning": "확정된, 바꿀 수 없는",
+    "note": "주로 부정문 'It's not set in stone'(아직 확정 아니야)으로 씀.",
+    "examples": [
+      {
+        "en": "The schedule isn't set in stone yet.",
+        "ko": "일정은 아직 확정된 게 아니야."
+      },
+      {
+        "en": "Nothing is set in stone until we sign the contract.",
+        "ko": "계약서에 서명하기 전까진 아무것도 확정 아니야."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "idiom",
+    "term": "have one's head in the clouds",
+    "meaning": "공상에 빠져 있다, 현실감이 없다",
+    "note": "비현실적인 꿈만 꾸거나 멍하게 딴생각할 때. 반대는 'down to earth'.",
+    "examples": [
+      {
+        "en": "He always has his head in the clouds during class.",
+        "ko": "그는 수업 시간에 늘 딴생각에 빠져 있어."
+      },
+      {
+        "en": "Stop having your head in the clouds and make a plan.",
+        "ko": "공상 그만하고 계획을 세워."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "idiom",
+    "term": "in a rut",
+    "meaning": "판에 박힌 생활에 갇힌, 슬럼프인",
+    "note": "같은 일상이 반복돼 지루하고 발전이 없을 때. 'get out of a rut'.",
+    "examples": [
+      {
+        "en": "I feel like I'm stuck in a rut at work.",
+        "ko": "회사에서 매너리즘에 빠진 것 같아."
+      },
+      {
+        "en": "A trip might help you get out of your rut.",
+        "ko": "여행 가면 슬럼프에서 벗어날 수 있을 거야."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "idiom",
+    "term": "I wasn't born yesterday",
+    "meaning": "나 그렇게 순진하지 않아, 안 속아",
+    "note": "상대가 뻔한 거짓말로 속이려 할 때.",
+    "examples": [
+      {
+        "en": "Don't lie to me. I wasn't born yesterday.",
+        "ko": "거짓말하지 마. 나 그렇게 순진하지 않아."
+      },
+      {
+        "en": "A free vacation? I wasn't born yesterday.",
+        "ko": "공짜 휴가라고? 나 안 속아."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "idiom",
+    "term": "easy come, easy go",
+    "meaning": "쉽게 얻은 건 쉽게 잃는다",
+    "note": "공돈을 금방 써 버리거나 잃었을 때 대수롭지 않게 하는 말.",
+    "examples": [
+      {
+        "en": "I won $50 and lost it the same night. Easy come, easy go.",
+        "ko": "50달러 땄다가 그날 밤에 다 잃었어. 쉽게 번 돈은 쉽게 나가지."
+      },
+      {
+        "en": "He doesn't care about money. Easy come, easy go.",
+        "ko": "그는 돈에 연연하지 않아. 쉽게 들어오고 쉽게 나가는 거지."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "word",
+    "term": "surgeon general",
+    "meaning": "(명) (미국) 공중보건국장",
+    "note": "상원이 공중보건국장 인준. 담뱃갑 경고문의 'Surgeon General's warning'으로 유명.",
+    "examples": [
+      {
+        "en": "The Senate confirmed the new surgeon general.",
+        "ko": "상원은 새 공중보건국장을 인준했다."
+      },
+      {
+        "en": "The surgeon general issued a warning about social media and teens.",
+        "ko": "공중보건국장은 소셜미디어와 10대에 관한 경고를 발표했다."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "word",
+    "term": "export controls",
+    "meaning": "(명) 수출 통제",
+    "note": "하원이 반도체 수출 통제 법안 표결 예정(Reuters). 'tighten export controls on chips'.",
+    "examples": [
+      {
+        "en": "The House will vote on broad export controls on chips.",
+        "ko": "하원은 반도체에 대한 광범위한 수출 통제 법안을 표결할 예정이다."
+      },
+      {
+        "en": "The new export controls could hurt chipmakers' sales.",
+        "ko": "새 수출 통제는 반도체 기업들의 매출에 타격을 줄 수 있다."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "word",
+    "term": "obituary",
+    "meaning": "(명) 부고 (기사)",
+    "note": "프랭키 밸리 별세 기사 같은 것. 줄여서 'obit'. 'write an obituary'.",
+    "examples": [
+      {
+        "en": "The newspaper ran a long obituary for the singer.",
+        "ko": "신문은 그 가수의 긴 부고 기사를 실었다."
+      },
+      {
+        "en": "I read about his death in the obituaries.",
+        "ko": "부고란에서 그의 사망 소식을 읽었어."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "word",
+    "term": "coroner",
+    "meaning": "(명) 검시관",
+    "note": "사망 원인을 조사하는 공무원. 'coroner's report'(검시 보고서).",
+    "examples": [
+      {
+        "en": "The coroner's report identified the victim.",
+        "ko": "검시관 보고서로 희생자의 신원이 확인됐다."
+      },
+      {
+        "en": "The coroner ruled the death an accident.",
+        "ko": "검시관은 그 죽음을 사고사로 판정했다."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "word",
+    "term": "manhunt",
+    "meaning": "(명) (범인) 대대적 수색, 추적",
+    "note": "병원에서 탈주한 조지아 살인 용의자 추적(FOX19). 'launch a manhunt'.",
+    "examples": [
+      {
+        "en": "Police launched a manhunt for the escaped suspect.",
+        "ko": "경찰은 탈주한 용의자에 대한 대대적인 수색에 나섰다."
+      },
+      {
+        "en": "The manhunt ended after three days.",
+        "ko": "추적은 사흘 만에 끝났다."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "word",
+    "term": "escape",
+    "meaning": "(동/명) 탈출하다, 도망치다; 탈출",
+    "note": "'escape from hospital/prison', 'a narrow escape'(구사일생).",
+    "examples": [
+      {
+        "en": "A murder suspect escaped from the hospital.",
+        "ko": "살인 용의자가 병원에서 탈주했다."
+      },
+      {
+        "en": "We had a narrow escape on the icy road.",
+        "ko": "빙판길에서 간신히 사고를 면했어."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "word",
+    "term": "wounded",
+    "meaning": "(형/명) 부상당한; 부상자",
+    "note": "주로 총·흉기 등 공격에 의한 부상. 'killed and wounded', 'the wounded'(부상자들). 사고 부상은 injured가 더 일반적.",
+    "examples": [
+      {
+        "en": "One person was killed and two were wounded in the attack.",
+        "ko": "공격으로 1명이 숨지고 2명이 다쳤다."
+      },
+      {
+        "en": "The wounded were taken to a nearby hospital.",
+        "ko": "부상자들은 인근 병원으로 이송됐다."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "word",
+    "term": "fuel",
+    "meaning": "(동) 부채질하다, 부추기다; (명) 연료",
+    "note": "'fighting has fueled the Ebola outbreak'(WHO). 'fuel fears/speculation/inflation' 형태로 뉴스 단골.",
+    "examples": [
+      {
+        "en": "Fighting in eastern Congo has fueled the Ebola outbreak.",
+        "ko": "콩고 동부의 전투가 에볼라 확산을 부추겼다."
+      },
+      {
+        "en": "The comments fueled speculation about his retirement.",
+        "ko": "그 발언은 그의 은퇴에 대한 추측을 부채질했다."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "word",
+    "term": "boo",
+    "meaning": "(동/명) 야유하다; 야유",
+    "note": "밴스가 TPUSA 행사에서 야유를 받음. 'be booed by the crowd'. 반대 cheer.",
+    "examples": [
+      {
+        "en": "The vice president was booed at the event.",
+        "ko": "부통령은 행사에서 야유를 받았다."
+      },
+      {
+        "en": "The crowd booed the referee's decision.",
+        "ko": "관중은 심판 판정에 야유를 보냈다."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "word",
+    "term": "enduring",
+    "meaning": "(형) 오래 지속되는, 변치 않는",
+    "note": "'enduring falsetto'(변함없는 가성), 'enduring legacy/popularity'. 동사 endure(견디다).",
+    "examples": [
+      {
+        "en": "He was known for his enduring falsetto.",
+        "ko": "그는 변함없는 가성으로 유명했다."
+      },
+      {
+        "en": "The band's enduring popularity surprised critics.",
+        "ko": "그 밴드의 식지 않는 인기는 평론가들을 놀라게 했다."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "phrase",
+    "term": "make a difference",
+    "meaning": "변화를 가져오다, 중요하다",
+    "note": "'make a big difference'(큰 차이를 만들다), 'It makes no difference'(상관없어).",
+    "examples": [
+      {
+        "en": "Small donations can make a big difference.",
+        "ko": "작은 기부도 큰 변화를 만들 수 있어."
+      },
+      {
+        "en": "It makes no difference to me.",
+        "ko": "난 아무래도 상관없어."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "phrase",
+    "term": "pay attention to ~",
+    "meaning": "~에 주의를 기울이다",
+    "note": "'Pay attention!'(집중해!). 'attention' 앞에 attract/draw(끌다)도 자주 씀.",
+    "examples": [
+      {
+        "en": "Please pay attention to the safety instructions.",
+        "ko": "안전 수칙에 주목해 주세요."
+      },
+      {
+        "en": "He never pays attention in meetings.",
+        "ko": "그는 회의 때 절대 집중을 안 해."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "phrase",
+    "term": "get rid of ~",
+    "meaning": "~을 없애다, 처분하다",
+    "note": "물건·습관·사람·증상 모두에 씀.",
+    "examples": [
+      {
+        "en": "I need to get rid of some old clothes.",
+        "ko": "헌 옷 좀 처분해야 해."
+      },
+      {
+        "en": "How can I get rid of this headache?",
+        "ko": "이 두통을 어떻게 없애지?"
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "phrase",
+    "term": "keep track of ~",
+    "meaning": "~을 계속 파악하다, 기록하다",
+    "note": "'lose track of'(놓치다)의 반대. 지출·시간·일정 관리에.",
+    "examples": [
+      {
+        "en": "I use an app to keep track of my spending.",
+        "ko": "지출 관리하려고 앱을 써."
+      },
+      {
+        "en": "It's hard to keep track of all these passwords.",
+        "ko": "이 비밀번호들 다 기억하기 힘들어."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "phrase",
+    "term": "take part in ~",
+    "meaning": "~에 참여하다",
+    "note": "'participate in'의 구어. 'join'보다 활동에 직접 참가하는 느낌.",
+    "examples": [
+      {
+        "en": "Over 500 people took part in the marathon.",
+        "ko": "500명 넘게 마라톤에 참가했어."
+      },
+      {
+        "en": "I'd like to take part in the project.",
+        "ko": "그 프로젝트에 참여하고 싶어요."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "phrase",
+    "term": "you'd better ~",
+    "meaning": "~하는 게 좋을 거야",
+    "note": "충고·경고. 'had better + 동사원형'. 윗사람에겐 강하게 들릴 수 있어 'You might want to ~'가 더 부드러움.",
+    "examples": [
+      {
+        "en": "You'd better leave now or you'll miss the bus.",
+        "ko": "지금 나가는 게 좋아, 안 그럼 버스 놓쳐."
+      },
+      {
+        "en": "You'd better not tell anyone.",
+        "ko": "아무한테도 말 안 하는 게 좋을 거야."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "phrase",
+    "term": "why don't we ~?",
+    "meaning": "~하는 게 어때?, 우리 ~하자",
+    "note": "제안. 'Let's ~'보다 부드러움. 'Why don't you ~?'는 상대에게 권유.",
+    "examples": [
+      {
+        "en": "Why don't we take a break?",
+        "ko": "우리 좀 쉬는 게 어때?"
+      },
+      {
+        "en": "Why don't you ask her yourself?",
+        "ko": "네가 직접 물어보지 그래?"
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "phrase",
+    "term": "that's why ~",
+    "meaning": "그래서 ~인 거야",
+    "note": "이유를 설명한 뒤 결과를 말할 때. 'That's because ~'(그건 ~때문이야)와 방향이 반대.",
+    "examples": [
+      {
+        "en": "I was sick. That's why I didn't come.",
+        "ko": "아팠어. 그래서 못 간 거야."
+      },
+      {
+        "en": "That's why I love this place.",
+        "ko": "그래서 내가 이곳을 좋아하는 거야."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "phrase",
+    "term": "just kidding",
+    "meaning": "농담이야",
+    "note": "'I'm just kidding', 'Just joking'과 같음. 문자에선 'jk'.",
+    "examples": [
+      {
+        "en": "I'm quitting tomorrow. Just kidding!",
+        "ko": "나 내일 그만둬. 농담이야!"
+      },
+      {
+        "en": "Don't be mad, I was just kidding.",
+        "ko": "화내지 마, 그냥 농담한 거야."
+      }
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "type": "phrase",
+    "term": "rule out ~",
+    "meaning": "~을 배제하다, 제외하다",
+    "note": "가능성을 제외할 때. 뉴스: 'Police haven't ruled out foul play'(타살 가능성 배제 안 해).",
+    "examples": [
+      {
+        "en": "Police have not ruled out sabotage.",
+        "ko": "경찰은 고의 파괴 가능성을 배제하지 않았다."
+      },
+      {
+        "en": "We can rule out Monday. I'm busy.",
+        "ko": "월요일은 빼자. 나 바빠."
+      }
+    ],
+    "added": "2026-12-22"
   }
 ]
