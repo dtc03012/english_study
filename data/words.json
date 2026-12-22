@@ -28050,5 +28050,515 @@
       }
     ],
     "added": "2026-12-22"
+  },
+  {
+    "type": "idiom",
+    "term": "red tape",
+    "meaning": "관료주의적 절차, 번거로운 서류 작업",
+    "note": "관공서·회사의 복잡한 규정과 절차를 비판할 때. 'cut through red tape'(번거로운 절차를 줄이다).",
+    "examples": [
+      {
+        "en": "It took months to get a permit because of all the red tape.",
+        "ko": "번거로운 절차 때문에 허가 받는 데 몇 달 걸렸어."
+      },
+      {
+        "en": "The new law aims to cut red tape for small businesses.",
+        "ko": "새 법은 소상공인을 위한 행정 절차 간소화를 목표로 한다."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "idiom",
+    "term": "a rough patch",
+    "meaning": "힘든 시기",
+    "note": "관계·사업·인생이 잠시 어려울 때. 'go through a rough patch'.",
+    "examples": [
+      {
+        "en": "Their marriage went through a rough patch last year.",
+        "ko": "그들의 결혼 생활은 작년에 힘든 시기를 겪었어."
+      },
+      {
+        "en": "The company hit a rough patch but recovered.",
+        "ko": "회사는 어려운 시기를 겪었지만 회복했다."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "idiom",
+    "term": "back on track",
+    "meaning": "다시 정상 궤도에 오른",
+    "note": "계획·일정·생활이 제자리로 돌아올 때. 'get back on track'.",
+    "examples": [
+      {
+        "en": "After the holidays, I need to get back on track with my diet.",
+        "ko": "연휴 끝나면 다이어트를 다시 제대로 해야 해."
+      },
+      {
+        "en": "The project is finally back on track.",
+        "ko": "프로젝트가 드디어 정상 궤도에 올랐어."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "idiom",
+    "term": "lose one's cool",
+    "meaning": "냉정을 잃다, 버럭 화내다",
+    "note": "참다가 폭발할 때. 반대는 'keep one's cool'(침착함을 유지하다).",
+    "examples": [
+      {
+        "en": "I lost my cool and yelled at him.",
+        "ko": "참다가 그한테 소리를 질렀어."
+      },
+      {
+        "en": "She kept her cool even when customers were rude.",
+        "ko": "손님들이 무례해도 그녀는 침착했어."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "idiom",
+    "term": "run the show",
+    "meaning": "책임지고 운영하다, 실세다",
+    "note": "조직이나 행사를 실질적으로 지휘하는 사람.",
+    "examples": [
+      {
+        "en": "Who's running the show while the boss is away?",
+        "ko": "사장님 없는 동안 누가 책임자야?"
+      },
+      {
+        "en": "She's the one who really runs the show here.",
+        "ko": "여기서 실제로 모든 걸 움직이는 건 그녀야."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "idiom",
+    "term": "don't sweat the small stuff",
+    "meaning": "사소한 일에 목숨 걸지 마",
+    "note": "작은 일로 스트레스받는 사람에게 하는 조언. 'sweat'은 '걱정하다'(Don't sweat it: 신경 쓰지 마).",
+    "examples": [
+      {
+        "en": "Don't sweat the small stuff. It'll all work out.",
+        "ko": "사소한 거에 신경 쓰지 마. 다 잘될 거야."
+      },
+      {
+        "en": "Thanks for the help! — Don't sweat it.",
+        "ko": "도와줘서 고마워! — 별거 아냐."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "idiom",
+    "term": "a hard nut to crack",
+    "meaning": "어려운 문제, 상대하기 힘든 사람",
+    "note": "풀기 힘든 문제나 마음을 잘 열지 않는 사람. 'a tough nut to crack'도 같음.",
+    "examples": [
+      {
+        "en": "This math problem is a hard nut to crack.",
+        "ko": "이 수학 문제는 풀기 어려워."
+      },
+      {
+        "en": "The new client is a tough nut to crack.",
+        "ko": "새 고객은 설득하기 힘든 사람이야."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "idiom",
+    "term": "bend the rules",
+    "meaning": "규칙을 융통성 있게 적용하다, 슬쩍 어기다",
+    "note": "완전히 어기진 않지만 예외를 둘 때. 'break the rules'(규칙을 어기다)보다 약함.",
+    "examples": [
+      {
+        "en": "Can you bend the rules just this once?",
+        "ko": "이번 한 번만 봐주시면 안 될까요?"
+      },
+      {
+        "en": "The manager bent the rules and let us in late.",
+        "ko": "매니저가 융통성을 발휘해서 늦게라도 들여보내 줬어."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "idiom",
+    "term": "hit the spot",
+    "meaning": "딱 원하던 것이다, 아주 만족스럽다",
+    "note": "주로 음식·음료가 딱 당길 때 먹고 하는 말.",
+    "examples": [
+      {
+        "en": "This hot soup really hits the spot.",
+        "ko": "이 뜨거운 수프 정말 딱이야."
+      },
+      {
+        "en": "A cold drink would hit the spot right now.",
+        "ko": "지금 시원한 음료 한 잔이면 딱 좋겠다."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "idiom",
+    "term": "wishful thinking",
+    "meaning": "희망 사항, 근거 없는 낙관",
+    "note": "현실성 없는 바람을 말할 때. 'That's just wishful thinking'.",
+    "examples": [
+      {
+        "en": "Thinking the traffic will be light on Christmas Eve is wishful thinking.",
+        "ko": "크리스마스이브에 길이 안 막힐 거라는 건 희망 사항이야."
+      },
+      {
+        "en": "A raise this year? That's wishful thinking.",
+        "ko": "올해 연봉 인상? 그건 꿈같은 소리야."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "word",
+    "term": "drone",
+    "meaning": "(명) 드론, 무인기",
+    "note": "'drone strike'(드론 공격). 이라크 남부 드론 공격으로 4명 사망, 이란이 미국 규탄. 동사로 '웅웅거리다/지루하게 말하다'(drone on).",
+    "examples": [
+      {
+        "en": "A drone strike killed four people in southern Iraq.",
+        "ko": "드론 공격으로 이라크 남부에서 4명이 숨졌다."
+      },
+      {
+        "en": "The professor droned on for two hours.",
+        "ko": "교수님이 두 시간 동안 지루하게 말씀하셨어."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "word",
+    "term": "claim responsibility",
+    "meaning": "(구) 배후를 자처하다, 책임을 인정하다",
+    "note": "공격·테러 뉴스 단골. 'No group has claimed responsibility'. 기사에선 'Washington has not claimed the strike'처럼 claim만 쓰기도.",
+    "examples": [
+      {
+        "en": "No group has claimed responsibility for the attack.",
+        "ko": "아직 어떤 단체도 그 공격의 배후를 자처하지 않았다."
+      },
+      {
+        "en": "Washington has not claimed responsibility for the strike.",
+        "ko": "미국은 그 공격이 자기 소행이라고 밝히지 않았다."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "word",
+    "term": "foreign ministry",
+    "meaning": "(명) 외교부",
+    "note": "'Iran's Foreign Ministry condemned ~'. 미국은 'State Department', 영국은 'Foreign Office'.",
+    "examples": [
+      {
+        "en": "The foreign ministry summoned the U.S. envoy.",
+        "ko": "외교부는 미국 특사를 초치했다."
+      },
+      {
+        "en": "Iran's Foreign Ministry condemned the strike.",
+        "ko": "이란 외교부는 그 공격을 규탄했다."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "word",
+    "term": "endorse",
+    "meaning": "(동) (공개) 지지하다, 보증하다",
+    "note": "선거에서 후보 지지 선언. 호컬 주지사가 오카시오-코르테스 상원 출마 지지. 명사 endorsement(앱에 저장됨). 광고 모델이 제품을 홍보하는 것도 endorse.",
+    "examples": [
+      {
+        "en": "The governor endorsed her for Senate.",
+        "ko": "주지사는 상원 선거에서 그녀를 지지했다."
+      },
+      {
+        "en": "Many athletes endorse sports brands.",
+        "ko": "많은 운동선수가 스포츠 브랜드를 광고한다."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "word",
+    "term": "term limit",
+    "meaning": "(명) 임기 제한",
+    "note": "대법관 임기를 18년으로 제한하는 법안 보도. 'impose term limits'.",
+    "examples": [
+      {
+        "en": "A new bill would impose 18-year term limits on justices.",
+        "ko": "새 법안은 대법관에게 18년 임기 제한을 두려 한다."
+      },
+      {
+        "en": "The mayor can't run again because of term limits.",
+        "ko": "시장은 임기 제한 때문에 재출마할 수 없다."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "word",
+    "term": "infant",
+    "meaning": "(명) 영아, 젖먹이",
+    "note": "주로 한 살 미만 아기. 'infant deaths', 'infant formula'(분유).",
+    "examples": [
+      {
+        "en": "Several infants died from the winter cold.",
+        "ko": "겨울 추위로 영아 여러 명이 숨졌다."
+      },
+      {
+        "en": "There's a shortage of infant formula.",
+        "ko": "분유가 부족하다."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "word",
+    "term": "exposure",
+    "meaning": "(명) 노출; (추위로 인한) 저체온",
+    "note": "'die of exposure'(추위에 노출돼 사망), 'media exposure', 'exposure to risk'. 동사 expose.",
+    "examples": [
+      {
+        "en": "Officials said the baby died of exposure to the cold.",
+        "ko": "당국은 그 아기가 추위 노출로 숨졌다고 밝혔다."
+      },
+      {
+        "en": "The company has limited exposure to the Chinese market.",
+        "ko": "그 회사의 중국 시장 노출도는 제한적이다."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "word",
+    "term": "uniform",
+    "meaning": "(명) 유니폼, 제복; (형) 균일한",
+    "note": "MLB가 프라이드 나이트 유니폼을 금지(⚠️ 뉴스레터 출처). 형용사로 'uniform standards'(통일된 기준).",
+    "examples": [
+      {
+        "en": "The league banned special Pride Night uniforms.",
+        "ko": "리그는 프라이드 나이트 특별 유니폼을 금지했다."
+      },
+      {
+        "en": "The government wants uniform rules across all states.",
+        "ko": "정부는 모든 주에 통일된 규칙을 원한다."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "word",
+    "term": "drawing",
+    "meaning": "(명) (복권) 추첨; 그림",
+    "note": "파워볼 잭팟이 월요일 추첨 뒤 8,900만 달러로 상승. 'lottery drawing'.",
+    "examples": [
+      {
+        "en": "The jackpot climbed to $89 million after Monday's drawing.",
+        "ko": "월요일 추첨 이후 잭팟이 8,900만 달러로 늘었다."
+      },
+      {
+        "en": "The next drawing is on Wednesday night.",
+        "ko": "다음 추첨은 수요일 밤이다."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "word",
+    "term": "condemnation",
+    "meaning": "(명) 규탄, 비난",
+    "note": "condemn(규탄하다, 앱에 저장됨)의 명사. 'international condemnation', 'draw condemnation'.",
+    "examples": [
+      {
+        "en": "The strike drew condemnation from Iran.",
+        "ko": "그 공격은 이란의 규탄을 받았다."
+      },
+      {
+        "en": "World leaders issued a joint condemnation.",
+        "ko": "세계 정상들은 공동 규탄 성명을 냈다."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "phrase",
+    "term": "to make a long story short",
+    "meaning": "간단히 말하면, 요컨대",
+    "note": "긴 이야기를 요약하며 결론으로 갈 때. 'long story short'만으로도 씀.",
+    "examples": [
+      {
+        "en": "To make a long story short, we missed the flight.",
+        "ko": "간단히 말하면, 우리 비행기 놓쳤어."
+      },
+      {
+        "en": "Long story short, I got the job!",
+        "ko": "요컨대, 나 합격했어!"
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "phrase",
+    "term": "mind your own business",
+    "meaning": "네 일이나 신경 써",
+    "note": "남의 일에 참견하지 말라는 다소 무례한 말. 'None of your business'(네가 상관할 바 아냐)와 함께.",
+    "examples": [
+      {
+        "en": "Mind your own business. This doesn't concern you.",
+        "ko": "네 일이나 신경 써. 너랑 상관없어."
+      },
+      {
+        "en": "How much do you earn? — That's none of your business.",
+        "ko": "얼마 벌어? — 네가 상관할 바 아니야."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "phrase",
+    "term": "break the news (to ~)",
+    "meaning": "(~에게 나쁜 소식을) 전하다",
+    "note": "주로 안 좋은 소식을 조심스럽게 알릴 때.",
+    "examples": [
+      {
+        "en": "I don't know how to break the news to her.",
+        "ko": "그녀에게 그 소식을 어떻게 전해야 할지 모르겠어."
+      },
+      {
+        "en": "He broke the news that the trip was canceled.",
+        "ko": "그는 여행이 취소됐다는 소식을 전했어."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "phrase",
+    "term": "make small talk",
+    "meaning": "가벼운 대화를 나누다, 스몰토크하다",
+    "note": "날씨·주말 계획 같은 가벼운 잡담. 'I'm bad at small talk'.",
+    "examples": [
+      {
+        "en": "I'm not good at making small talk with strangers.",
+        "ko": "모르는 사람과 가벼운 대화를 잘 못해."
+      },
+      {
+        "en": "We made small talk while waiting for the elevator.",
+        "ko": "엘리베이터 기다리면서 잡담을 나눴어."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "phrase",
+    "term": "work out",
+    "meaning": "운동하다; (일이) 잘 풀리다; 해결하다",
+    "note": "'I work out at the gym'(운동), 'Things will work out'(잘될 거야), 'work out a deal'(합의를 이끌어내다).",
+    "examples": [
+      {
+        "en": "I work out three times a week.",
+        "ko": "나는 일주일에 세 번 운동해."
+      },
+      {
+        "en": "Don't worry. Everything will work out.",
+        "ko": "걱정 마. 다 잘 풀릴 거야."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "phrase",
+    "term": "go over ~",
+    "meaning": "~을 검토하다, 살펴보다",
+    "note": "서류·계획·내용을 꼼꼼히 확인할 때. 'review'의 구어.",
+    "examples": [
+      {
+        "en": "Let's go over the plan one more time.",
+        "ko": "계획을 한 번 더 검토하자."
+      },
+      {
+        "en": "Can you go over my essay before I submit it?",
+        "ko": "제출하기 전에 내 에세이 좀 봐 줄래?"
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "phrase",
+    "term": "in case of ~",
+    "meaning": "~의 경우에(대비해)",
+    "note": "표지판·안내문 단골: 'In case of fire, use the stairs'. 'just in case'(만약을 위해)와 구분.",
+    "examples": [
+      {
+        "en": "In case of emergency, call 911.",
+        "ko": "비상시에는 911에 전화하세요."
+      },
+      {
+        "en": "Take an umbrella, just in case.",
+        "ko": "혹시 모르니까 우산 챙겨."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "phrase",
+    "term": "all the time",
+    "meaning": "항상, 늘",
+    "note": "'always'보다 구어적이고 짜증 섞인 느낌도 가능. 'It happens all the time'(흔한 일이야).",
+    "examples": [
+      {
+        "en": "He's late all the time.",
+        "ko": "걔는 맨날 늦어."
+      },
+      {
+        "en": "Don't worry, that happens all the time.",
+        "ko": "걱정 마, 그런 일 흔해."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "phrase",
+    "term": "make an effort (to ~)",
+    "meaning": "(~하려고) 노력하다",
+    "note": "'make an effort'는 의식적인 노력. 'make every effort'(최선을 다하다)는 격식체.",
+    "examples": [
+      {
+        "en": "I'm making an effort to eat healthier.",
+        "ko": "건강하게 먹으려고 노력 중이야."
+      },
+      {
+        "en": "We will make every effort to resolve the issue.",
+        "ko": "문제 해결을 위해 최선을 다하겠습니다."
+      }
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "type": "phrase",
+    "term": "the point is ~",
+    "meaning": "요점은 ~이다",
+    "note": "논점을 정리할 때. 'That's not the point'(그게 핵심이 아니야)도 자주 씀.",
+    "examples": [
+      {
+        "en": "The point is, we need more time.",
+        "ko": "요점은 시간이 더 필요하다는 거야."
+      },
+      {
+        "en": "It's not about money. That's not the point.",
+        "ko": "돈 문제가 아니야. 그게 핵심이 아니라고."
+      }
+    ],
+    "added": "2026-12-23"
   }
 ]
