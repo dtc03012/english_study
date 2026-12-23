@@ -28560,5 +28560,515 @@
       }
     ],
     "added": "2026-12-23"
+  },
+  {
+    "type": "idiom",
+    "term": "the more the merrier",
+    "meaning": "많을수록 좋다, 다 같이 와",
+    "note": "파티나 모임에 누구를 데려와도 되냐고 물을 때 환영하는 대답. 연말 모임 단골.",
+    "examples": [
+      {
+        "en": "Can I bring my roommate? — Sure, the more the merrier!",
+        "ko": "룸메이트 데려가도 돼? — 물론, 많을수록 좋지!"
+      },
+      {
+        "en": "Invite your friends too. The more the merrier.",
+        "ko": "친구들도 불러. 사람 많을수록 좋아."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "idiom",
+    "term": "at the eleventh hour",
+    "meaning": "마지막 순간에, 막판에",
+    "note": "마감 직전에 아슬아슬하게. 'eleventh-hour deal'(막판 합의)처럼 뉴스에서도 씀.",
+    "examples": [
+      {
+        "en": "He finished his Christmas shopping at the eleventh hour.",
+        "ko": "그는 크리스마스 쇼핑을 막판에 끝냈어."
+      },
+      {
+        "en": "Lawmakers reached an eleventh-hour deal.",
+        "ko": "의원들은 막판 합의에 이르렀다."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "idiom",
+    "term": "all bets are off",
+    "meaning": "예측할 수 없다, 이전 약속은 무효다",
+    "note": "상황이 바뀌어 앞일을 장담할 수 없을 때.",
+    "examples": [
+      {
+        "en": "If it snows tomorrow, all bets are off.",
+        "ko": "내일 눈 오면 어떻게 될지 몰라."
+      },
+      {
+        "en": "Once the playoffs start, all bets are off.",
+        "ko": "플레이오프가 시작되면 아무도 결과를 장담 못 해."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "idiom",
+    "term": "the icing on the cake",
+    "meaning": "금상첨화, 더 좋은 덤",
+    "note": "이미 좋은 상황에 더해진 좋은 일. 'the cherry on top'도 같은 뜻.",
+    "examples": [
+      {
+        "en": "I got a raise, and the bonus was the icing on the cake.",
+        "ko": "월급이 올랐는데 보너스까지 나와서 금상첨화였어."
+      },
+      {
+        "en": "Snow on Christmas Eve would be the icing on the cake.",
+        "ko": "크리스마스이브에 눈까지 오면 금상첨화겠다."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "idiom",
+    "term": "cry wolf",
+    "meaning": "거짓 경보를 울리다, 양치기 소년처럼 굴다",
+    "note": "이솝 우화에서 유래. 자꾸 거짓말하면 진짜일 때 아무도 안 믿는다는 경고.",
+    "examples": [
+      {
+        "en": "He cries wolf so often that nobody believes him anymore.",
+        "ko": "걔는 하도 거짓말을 해서 이제 아무도 안 믿어."
+      },
+      {
+        "en": "Don't cry wolf unless it's a real emergency.",
+        "ko": "진짜 비상 아니면 괜히 호들갑 떨지 마."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "idiom",
+    "term": "give someone the green light",
+    "meaning": "~에게 허가하다, 승인하다",
+    "note": "신호등 초록불에서 유래. 'get the green light'(승인받다). 뉴스: 'The project got the green light'.",
+    "examples": [
+      {
+        "en": "The boss gave us the green light to start the project.",
+        "ko": "상사가 프로젝트 시작을 승인했어."
+      },
+      {
+        "en": "The city has given the green light to the new park.",
+        "ko": "시는 새 공원 조성을 승인했다."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "idiom",
+    "term": "catch someone off guard",
+    "meaning": "~의 허를 찌르다, 당황하게 하다",
+    "note": "예상치 못한 질문이나 일로 놀라게 할 때. 'be caught off guard'(허를 찔리다).",
+    "examples": [
+      {
+        "en": "Her question caught me off guard.",
+        "ko": "그녀의 질문에 허를 찔렸어."
+      },
+      {
+        "en": "Investors were caught off guard by the announcement.",
+        "ko": "투자자들은 그 발표에 허를 찔렸다."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "idiom",
+    "term": "look on the bright side",
+    "meaning": "좋은 면을 보다, 긍정적으로 생각하다",
+    "note": "안 좋은 일 속에서도 위로할 때. 'Look on the bright side, ~'.",
+    "examples": [
+      {
+        "en": "Look on the bright side—at least nobody got hurt.",
+        "ko": "좋게 생각해, 적어도 아무도 안 다쳤잖아."
+      },
+      {
+        "en": "She always tries to look on the bright side.",
+        "ko": "그녀는 늘 긍정적으로 보려고 해."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "idiom",
+    "term": "go with your gut",
+    "meaning": "직감을 따르다",
+    "note": "'gut'은 '배, 직감'. 'trust your gut', 'gut feeling'(직감)도 자주 씀.",
+    "examples": [
+      {
+        "en": "When in doubt, go with your gut.",
+        "ko": "망설여질 땐 직감을 따라."
+      },
+      {
+        "en": "I had a gut feeling something was wrong.",
+        "ko": "뭔가 잘못됐다는 직감이 들었어."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "idiom",
+    "term": "a clean slate",
+    "meaning": "백지상태, 새 출발",
+    "note": "과거를 지우고 다시 시작할 때. 'start with a clean slate'. 새해 다짐 시즌에 딱.",
+    "examples": [
+      {
+        "en": "The new year is a chance to start with a clean slate.",
+        "ko": "새해는 새 출발할 기회야."
+      },
+      {
+        "en": "The judge wiped his record clean, giving him a clean slate.",
+        "ko": "판사가 그의 기록을 말소해 새 출발 기회를 줬다."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "word",
+    "term": "covert",
+    "meaning": "(형) 비밀의, 은밀한",
+    "note": "'covert operation/strike'(비밀 작전/공격). 반대 overt(공공연한). 발음 '코버트/커버트'.",
+    "examples": [
+      {
+        "en": "Officials are planning possible covert strikes.",
+        "ko": "당국자들은 비밀 공격 가능성을 계획하고 있다."
+      },
+      {
+        "en": "The agency ran a covert operation for years.",
+        "ko": "그 기관은 수년간 비밀 작전을 벌였다."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "word",
+    "term": "truce",
+    "meaning": "(명) 휴전, (일시적) 화해",
+    "note": "무역 분쟁에도 씀: 'trade truce'. 미·중 무역 휴전 6개월 연장(PBS). 'ceasefire'는 주로 군사적.",
+    "examples": [
+      {
+        "en": "The U.S. and China agreed to extend their trade truce.",
+        "ko": "미국과 중국은 무역 휴전을 연장하기로 합의했다."
+      },
+      {
+        "en": "My sisters called a truce for Christmas.",
+        "ko": "언니들이 크리스마스엔 휴전하기로 했어."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "word",
+    "term": "prediction market",
+    "meaning": "(명) 예측 시장",
+    "note": "선거·사건 결과에 베팅하는 시장(폴리마켓 등). 하원이 전쟁·테러 베팅 금지안 통과.",
+    "examples": [
+      {
+        "en": "The House passed a ban on prediction markets for war bets.",
+        "ko": "하원은 전쟁 관련 예측 시장 베팅 금지안을 통과시켰다."
+      },
+      {
+        "en": "Prediction markets showed him as the favorite.",
+        "ko": "예측 시장은 그를 유력 후보로 봤다."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "word",
+    "term": "closure",
+    "meaning": "(명) 폐쇄; (심리적) 마무리",
+    "note": "'demand the closure of ~'(~의 폐쇄를 요구하다), 'road closures'. 감정적으로 'get closure'(마음의 정리를 하다).",
+    "examples": [
+      {
+        "en": "Activists demanded the closure of the detention camp.",
+        "ko": "활동가들은 구금 시설 폐쇄를 요구했다."
+      },
+      {
+        "en": "After the funeral, the family finally got some closure.",
+        "ko": "장례식 후 가족은 마침내 마음을 정리할 수 있었다."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "word",
+    "term": "deport",
+    "meaning": "(동) 추방하다",
+    "note": "명사 deportation(앱에 저장됨). 'be deported to ~'.",
+    "examples": [
+      {
+        "en": "A judge halted the plan to deport thousands of refugees.",
+        "ko": "판사는 수천 명의 난민을 추방하려는 계획을 중단시켰다."
+      },
+      {
+        "en": "He was deported after his visa expired.",
+        "ko": "그는 비자가 만료된 뒤 추방됐다."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "word",
+    "term": "refugee",
+    "meaning": "(명) 난민",
+    "note": "'refugee camp', 'refugee status'. 'asylum seeker'(망명 신청자)와 구분.",
+    "examples": [
+      {
+        "en": "Thousands of Somali refugees could be affected.",
+        "ko": "수천 명의 소말리아 난민이 영향을 받을 수 있다."
+      },
+      {
+        "en": "The family fled the war as refugees.",
+        "ko": "그 가족은 난민으로 전쟁을 피해 떠났다."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "word",
+    "term": "convict",
+    "meaning": "(동) 유죄를 선고하다; (명) 기결수",
+    "note": "동사 강세는 뒤(con-VICT), 명사는 앞(CON-vict). 'be convicted of ~'. 명사 conviction(앱에 저장됨).",
+    "examples": [
+      {
+        "en": "The former mayor was convicted of bribery.",
+        "ko": "전 시장은 뇌물 혐의로 유죄 판결을 받았다."
+      },
+      {
+        "en": "The escaped convict was caught two days later.",
+        "ko": "탈옥수는 이틀 뒤 붙잡혔다."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "word",
+    "term": "bribery",
+    "meaning": "(명) 뇌물 수수, 뇌물 공여",
+    "note": "'bribe'(뇌물, 뇌물을 주다). 'bribery charges', 'accept a bribe'.",
+    "examples": [
+      {
+        "en": "She was found guilty on bribery charges.",
+        "ko": "그녀는 뇌물 혐의로 유죄 판결을 받았다."
+      },
+      {
+        "en": "He tried to bribe the official.",
+        "ko": "그는 그 공무원에게 뇌물을 주려 했다."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "word",
+    "term": "corrupt",
+    "meaning": "(형) 부패한; (동) 타락시키다, (파일이) 손상되다",
+    "note": "명사 corruption(앱에 저장됨). IT에선 'corrupted file'(손상된 파일).",
+    "examples": [
+      {
+        "en": "Democrats called the deal corrupt.",
+        "ko": "민주당은 그 거래를 부패했다고 비판했다."
+      },
+      {
+        "en": "The file got corrupted and won't open.",
+        "ko": "파일이 손상돼서 안 열려."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "word",
+    "term": "foundation",
+    "meaning": "(명) 재단; 기초, 토대",
+    "note": "'library foundation'(도서관 재단), 'charitable foundation'. 화장품 파운데이션, 건물 기초도 같은 단어.",
+    "examples": [
+      {
+        "en": "The library foundation is buying the historic building.",
+        "ko": "도서관 재단이 그 역사적 건물을 매입하고 있다."
+      },
+      {
+        "en": "Trust is the foundation of any relationship.",
+        "ko": "신뢰는 모든 관계의 기초다."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "phrase",
+    "term": "home for the holidays",
+    "meaning": "연휴에 집(고향)에 가는/있는",
+    "note": "연말 귀향을 말할 때. 'Are you going home for the holidays?'(연휴에 고향 가?). 캐럴 제목이기도 함.",
+    "examples": [
+      {
+        "en": "Are you going home for the holidays?",
+        "ko": "연휴에 고향 가?"
+      },
+      {
+        "en": "All the kids are home for the holidays this year.",
+        "ko": "올해는 애들이 다 연휴에 집에 와."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "phrase",
+    "term": "from the bottom of my heart",
+    "meaning": "진심으로, 마음 깊이",
+    "note": "감사·사과를 강조할 때. 'Thank you from the bottom of my heart'.",
+    "examples": [
+      {
+        "en": "Thank you from the bottom of my heart.",
+        "ko": "진심으로 감사드려요."
+      },
+      {
+        "en": "I'm sorry from the bottom of my heart.",
+        "ko": "마음 깊이 사과할게."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "phrase",
+    "term": "same to you",
+    "meaning": "너도 (그렇길)",
+    "note": "'Merry Christmas! — Same to you!'처럼 인사를 그대로 돌려줄 때. 'You too!'도 같음.",
+    "examples": [
+      {
+        "en": "Merry Christmas! — Same to you!",
+        "ko": "메리 크리스마스! — 너도!"
+      },
+      {
+        "en": "Have a great weekend! — You too!",
+        "ko": "주말 잘 보내! — 너도!"
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "phrase",
+    "term": "long time no see",
+    "meaning": "오랜만이야",
+    "note": "격식 없는 인사. 비슷하게 'It's been ages!', 'It's been a while'.",
+    "examples": [
+      {
+        "en": "Hey, long time no see! How are you?",
+        "ko": "야, 오랜만이다! 잘 지내?"
+      },
+      {
+        "en": "It's been ages since we last met.",
+        "ko": "마지막으로 본 지 엄청 오래됐네."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "phrase",
+    "term": "how have you been?",
+    "meaning": "그동안 어떻게 지냈어?",
+    "note": "오랜만에 만났을 때. 'How are you?'보다 그간의 안부. 대답: 'I've been good/busy'.",
+    "examples": [
+      {
+        "en": "How have you been? — I've been great, thanks.",
+        "ko": "그동안 어떻게 지냈어? — 잘 지냈어, 고마워."
+      },
+      {
+        "en": "It's so good to see you! How have you been?",
+        "ko": "너무 반갑다! 어떻게 지냈어?"
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "phrase",
+    "term": "what have you been up to?",
+    "meaning": "요즘 뭐 하고 지냈어?",
+    "note": "'be up to ~'(~을 하고 있다). 'What are you up to?'(지금 뭐 해?).",
+    "examples": [
+      {
+        "en": "What have you been up to lately?",
+        "ko": "요즘 뭐 하고 지냈어?"
+      },
+      {
+        "en": "What are you up to this weekend?",
+        "ko": "이번 주말에 뭐 해?"
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "phrase",
+    "term": "take care",
+    "meaning": "잘 지내, 몸조심해",
+    "note": "헤어질 때 인사. 'Take care of yourself'. 'take care of ~'(~을 돌보다/처리하다)와 구분.",
+    "examples": [
+      {
+        "en": "Bye! Take care!",
+        "ko": "안녕! 잘 지내!"
+      },
+      {
+        "en": "Don't worry, I'll take care of it.",
+        "ko": "걱정 마, 내가 처리할게."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "phrase",
+    "term": "my pleasure",
+    "meaning": "천만에요, 제가 좋아서 한 일인걸요",
+    "note": "'Thank you'에 대한 정중하고 따뜻한 대답. 'You're welcome'보다 친절한 느낌.",
+    "examples": [
+      {
+        "en": "Thanks for dinner! — My pleasure.",
+        "ko": "저녁 고마워! — 별말씀을."
+      },
+      {
+        "en": "It was my pleasure to help.",
+        "ko": "도와드릴 수 있어서 기뻤어요."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "phrase",
+    "term": "don't mention it",
+    "meaning": "별말씀을요, 천만에",
+    "note": "감사에 대한 가벼운 대답. 'No problem', 'Not at all'과 비슷.",
+    "examples": [
+      {
+        "en": "Thanks for the ride. — Don't mention it.",
+        "ko": "태워 줘서 고마워. — 별거 아냐."
+      },
+      {
+        "en": "Thank you so much! — Not at all.",
+        "ko": "정말 고마워요! — 천만에요."
+      }
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "type": "phrase",
+    "term": "wrap up",
+    "meaning": "마무리하다, 끝내다",
+    "note": "회의·일·연말을 마무리할 때. 'Let's wrap up'(마무리하죠), 'wrap up the year'. 원래 뜻은 '포장하다'(선물 포장).",
+    "examples": [
+      {
+        "en": "Let's wrap up the meeting. It's almost five.",
+        "ko": "회의 마무리하죠. 거의 5시예요."
+      },
+      {
+        "en": "I still need to wrap up some presents.",
+        "ko": "아직 선물 몇 개 포장해야 해."
+      }
+    ],
+    "added": "2026-12-24"
   }
 ]
