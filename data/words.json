@@ -29070,5 +29070,515 @@
       }
     ],
     "added": "2026-12-24"
+  },
+  {
+    "type": "idiom",
+    "term": "it's the thought that counts",
+    "meaning": "마음이 중요한 거지",
+    "note": "선물이 작거나 마음에 안 들어도 정성이 중요하다고 할 때. 크리스마스 선물 교환 단골.",
+    "examples": [
+      {
+        "en": "It's just a small gift, but it's the thought that counts.",
+        "ko": "작은 선물이지만 마음이 중요한 거잖아."
+      },
+      {
+        "en": "He forgot the batteries, but hey, it's the thought that counts.",
+        "ko": "배터리를 깜빡했지만 뭐, 마음이 중요하지."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "idiom",
+    "term": "count one's blessings",
+    "meaning": "가진 것에 감사하다",
+    "note": "힘들 때 좋은 점을 떠올리라는 말. 연말·추수감사절에 자주.",
+    "examples": [
+      {
+        "en": "Instead of complaining, count your blessings.",
+        "ko": "불평하지 말고 가진 것에 감사해."
+      },
+      {
+        "en": "I count my blessings every Christmas.",
+        "ko": "매년 크리스마스마다 내가 가진 것에 감사해."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "idiom",
+    "term": "in high spirits",
+    "meaning": "기분이 아주 좋은, 들뜬",
+    "note": "'in good spirits'도 비슷. 반대로 'in low spirits'(풀이 죽은).",
+    "examples": [
+      {
+        "en": "Everyone was in high spirits at the Christmas party.",
+        "ko": "크리스마스 파티에서 다들 기분이 들떠 있었어."
+      },
+      {
+        "en": "Despite the surgery, he's in good spirits.",
+        "ko": "수술을 받았지만 그는 기분이 괜찮아."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "idiom",
+    "term": "pull out all the stops",
+    "meaning": "총력을 기울이다, 최선을 다하다",
+    "note": "파이프오르간의 모든 음전(stops)을 여는 데서 유래. 파티·행사를 성대하게 준비할 때.",
+    "examples": [
+      {
+        "en": "Mom pulled out all the stops for Christmas dinner.",
+        "ko": "엄마가 크리스마스 저녁에 온갖 정성을 다 쏟으셨어."
+      },
+      {
+        "en": "The city pulled out all the stops for the New Year's celebration.",
+        "ko": "시는 새해 행사를 성대하게 준비했다."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "idiom",
+    "term": "party pooper",
+    "meaning": "분위기 깨는 사람",
+    "note": "파티나 모임에서 흥을 깨거나 일찍 가는 사람을 장난스럽게 부르는 말. 'killjoy', 'wet blanket'과 비슷.",
+    "examples": [
+      {
+        "en": "Don't be a party pooper. Stay a little longer!",
+        "ko": "분위기 깨지 마. 좀 더 있다 가!"
+      },
+      {
+        "en": "I'm a party pooper—I'm always in bed by ten.",
+        "ko": "난 분위기 깨는 스타일이야. 10시면 자."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "idiom",
+    "term": "make someone's day",
+    "meaning": "~을 아주 기쁘게 하다",
+    "note": "작은 일로 상대의 하루를 행복하게 해 줄 때. 'You made my day!'",
+    "examples": [
+      {
+        "en": "Your Christmas card really made my day.",
+        "ko": "네 크리스마스 카드 덕분에 정말 행복했어."
+      },
+      {
+        "en": "A kind word from a stranger can make your day.",
+        "ko": "낯선 사람의 친절한 말 한마디가 하루를 기쁘게 만들 수 있어."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "idiom",
+    "term": "a stone's throw (from ~)",
+    "meaning": "엎어지면 코 닿을 데, 아주 가까운",
+    "note": "돌을 던지면 닿을 거리. 집·호텔 위치 설명에 자주.",
+    "examples": [
+      {
+        "en": "My parents live a stone's throw from here.",
+        "ko": "부모님은 여기서 엎어지면 코 닿을 데 사셔."
+      },
+      {
+        "en": "The hotel is a stone's throw from the beach.",
+        "ko": "호텔은 해변에서 아주 가까워."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "idiom",
+    "term": "the cherry on top",
+    "meaning": "금상첨화, 마지막 화룡점정",
+    "note": "'the icing on the cake'과 같은 뜻. 좋은 일에 더해진 최고의 덤.",
+    "examples": [
+      {
+        "en": "Seeing snow on Christmas morning was the cherry on top.",
+        "ko": "크리스마스 아침에 눈을 본 게 화룡점정이었어."
+      },
+      {
+        "en": "The free dessert was the cherry on top of a great meal.",
+        "ko": "공짜 디저트까지 나와서 훌륭한 식사의 금상첨화였어."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "idiom",
+    "term": "be in for a treat",
+    "meaning": "즐거운 일이 기다리고 있다",
+    "note": "곧 좋은 경험을 하게 될 거라고 기대감을 줄 때. 반대로 'be in for a surprise'는 놀랄 일이 기다림(주로 부정적).",
+    "examples": [
+      {
+        "en": "You're in for a treat. My grandma's pie is amazing.",
+        "ko": "기대해. 우리 할머니 파이 끝내줘."
+      },
+      {
+        "en": "If you've never seen the lights downtown, you're in for a treat.",
+        "ko": "시내 조명 못 봤으면 볼 만할 거야."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "idiom",
+    "term": "around the corner",
+    "meaning": "코앞에 다가온, 머지않은",
+    "note": "시간적으로 가까울 때(New Year's is just around the corner) 또는 장소가 가까울 때.",
+    "examples": [
+      {
+        "en": "New Year's is just around the corner.",
+        "ko": "새해가 코앞이야."
+      },
+      {
+        "en": "There's a great café right around the corner.",
+        "ko": "바로 근처에 좋은 카페가 있어."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "word",
+    "term": "blizzard",
+    "meaning": "(명) 눈보라, 폭설",
+    "note": "크리스마스이브 대형 폭풍으로 눈·비·홍수 위협. 'blizzard warning', 비유적으로 'a blizzard of emails'(이메일 폭탄).",
+    "examples": [
+      {
+        "en": "A blizzard warning is in effect until Saturday.",
+        "ko": "토요일까지 눈보라 경보가 발령됐다."
+      },
+      {
+        "en": "I came back to a blizzard of emails.",
+        "ko": "돌아와 보니 이메일이 폭탄처럼 쌓여 있었어."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "word",
+    "term": "delay",
+    "meaning": "(명/동) 지연(시키다)",
+    "note": "'flight delays', 'be delayed by ~'. 'cancellation'(결항)과 구분.",
+    "examples": [
+      {
+        "en": "The storm caused thousands of flight delays.",
+        "ko": "폭풍으로 수천 편의 항공편이 지연됐다."
+      },
+      {
+        "en": "Sorry for the delay in getting back to you.",
+        "ko": "답장이 늦어서 죄송합니다."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "word",
+    "term": "throttle",
+    "meaning": "(동) 속도·용량을 제한하다; (명) 스로틀",
+    "note": "스페이스X가 우크라이나 스타링크 서비스를 제한. 통신사 'data throttling'(속도 제한)도 같은 말.",
+    "examples": [
+      {
+        "en": "SpaceX throttled Starlink service in the region.",
+        "ko": "스페이스X는 그 지역의 스타링크 서비스를 제한했다."
+      },
+      {
+        "en": "My carrier throttles my data after 50GB.",
+        "ko": "통신사가 50GB 넘으면 데이터 속도를 제한해."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "word",
+    "term": "unauthorized",
+    "meaning": "(형) 허가받지 않은, 무단의",
+    "note": "'unauthorized use/access'. 반대 authorized. 카드 명세서의 'unauthorized charge'(부정 결제).",
+    "examples": [
+      {
+        "en": "The company detected unauthorized use of its network.",
+        "ko": "회사는 네트워크의 무단 사용을 감지했다."
+      },
+      {
+        "en": "I found an unauthorized charge on my card.",
+        "ko": "카드에서 부정 결제를 발견했어."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "word",
+    "term": "detect",
+    "meaning": "(동) 감지하다, 발견하다",
+    "note": "'detect fraud/a leak/cancer'. 명사 detection, detector.",
+    "examples": [
+      {
+        "en": "The system detected suspicious activity.",
+        "ko": "시스템이 의심스러운 활동을 감지했다."
+      },
+      {
+        "en": "The test can detect the disease early.",
+        "ko": "그 검사는 병을 조기에 발견할 수 있다."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "word",
+    "term": "core inflation",
+    "meaning": "(명) 근원 인플레이션",
+    "note": "변동이 큰 식품·에너지를 뺀 물가 상승률. 근원 인플레이션이 3년 만에 최고라는 보도(⚠️ 단일 출처). 'headline inflation'(전체 물가)과 구분.",
+    "examples": [
+      {
+        "en": "Core inflation hit a three-year high.",
+        "ko": "근원 인플레이션이 3년 만에 최고치를 기록했다."
+      },
+      {
+        "en": "Core inflation excludes food and energy prices.",
+        "ko": "근원 인플레이션은 식품과 에너지 가격을 제외한다."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "word",
+    "term": "under construction",
+    "meaning": "(구) 공사 중인",
+    "note": "텍사스 라레도 인근 공사 중이던 창고 붕괴로 3명 사망. 웹사이트 '준비 중'에도 씀.",
+    "examples": [
+      {
+        "en": "A warehouse under construction collapsed near Laredo.",
+        "ko": "라레도 인근에서 공사 중이던 창고가 붕괴했다."
+      },
+      {
+        "en": "The road is under construction until spring.",
+        "ko": "그 도로는 봄까지 공사 중이다."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "word",
+    "term": "satire",
+    "meaning": "(명) 풍자",
+    "note": "가짜 뉴스와 구분해야 할 풍자 기사(바빌론 비 등). 형용사 satirical.",
+    "examples": [
+      {
+        "en": "The story turned out to be satire.",
+        "ko": "그 기사는 풍자로 밝혀졌다."
+      },
+      {
+        "en": "The show is a political satire.",
+        "ko": "그 프로그램은 정치 풍자극이다."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "word",
+    "term": "detour",
+    "meaning": "(명/동) 우회(하다), 우회로",
+    "note": "폭풍·공사로 길이 막혀 돌아갈 때. 'take a detour'. 비유적으로 '잠깐 다른 길로 새다'.",
+    "examples": [
+      {
+        "en": "Drivers were forced to take a detour around the flooded road.",
+        "ko": "운전자들은 침수된 도로를 피해 우회해야 했다."
+      },
+      {
+        "en": "We took a short detour to see the Christmas lights.",
+        "ko": "크리스마스 조명 보려고 잠깐 돌아서 갔어."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "word",
+    "term": "snowfall",
+    "meaning": "(명) 강설(량)",
+    "note": "'heavy snowfall', 'inches of snowfall'. 'snowstorm'(눈폭풍), 'snowplow'(제설차).",
+    "examples": [
+      {
+        "en": "Heavy snowfall disrupted holiday travel.",
+        "ko": "폭설로 연휴 이동에 차질이 빚어졌다."
+      },
+      {
+        "en": "Some areas could see a foot of snowfall.",
+        "ko": "일부 지역은 1피트의 눈이 내릴 수 있다."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "phrase",
+    "term": "Merry Christmas",
+    "meaning": "메리 크리스마스",
+    "note": "종교와 상관없이 모두에게 쓸 땐 'Happy holidays', 'Season's greetings'. 대답: 'Merry Christmas to you too!' 또는 'Same to you!'.",
+    "examples": [
+      {
+        "en": "Merry Christmas! I hope you have a wonderful day.",
+        "ko": "메리 크리스마스! 멋진 하루 보내."
+      },
+      {
+        "en": "Happy holidays from all of us at the office!",
+        "ko": "사무실 모두가 즐거운 연휴 보내시길 바랍니다!"
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "phrase",
+    "term": "you shouldn't have",
+    "meaning": "(선물 받고) 뭘 이런 걸 다",
+    "note": "직역하면 '안 그랬어야 했는데'지만 고마움을 표하는 관용적 반응.",
+    "examples": [
+      {
+        "en": "A present for me? Oh, you shouldn't have!",
+        "ko": "나한테 선물? 아, 뭘 이런 걸 다!"
+      },
+      {
+        "en": "You shouldn't have, but thank you so much.",
+        "ko": "이러지 않아도 되는데, 정말 고마워."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "phrase",
+    "term": "I can't thank you enough",
+    "meaning": "뭐라고 감사해야 할지 모르겠어",
+    "note": "아무리 고마워해도 부족할 정도라는 강한 감사.",
+    "examples": [
+      {
+        "en": "I can't thank you enough for your help this year.",
+        "ko": "올해 도와준 거 뭐라고 감사해야 할지 모르겠어."
+      },
+      {
+        "en": "You saved my trip. I can't thank you enough.",
+        "ko": "덕분에 여행을 살렸어. 정말 고마워."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "phrase",
+    "term": "it means a lot (to me)",
+    "meaning": "정말 큰 의미가 있어",
+    "note": "선물·말·행동이 감동적일 때. 'That means so much to me'.",
+    "examples": [
+      {
+        "en": "Thanks for coming. It means a lot to me.",
+        "ko": "와 줘서 고마워. 나한텐 정말 큰 의미야."
+      },
+      {
+        "en": "Your card meant a lot.",
+        "ko": "네 카드가 정말 큰 힘이 됐어."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "phrase",
+    "term": "make yourself at home",
+    "meaning": "편하게 있어, 내 집처럼 생각해",
+    "note": "손님을 집에 맞이할 때.",
+    "examples": [
+      {
+        "en": "Come in and make yourself at home.",
+        "ko": "들어와서 편하게 있어."
+      },
+      {
+        "en": "Make yourself at home. The bathroom's down the hall.",
+        "ko": "편하게 있어. 화장실은 복도 끝이야."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "phrase",
+    "term": "help yourself (to ~)",
+    "meaning": "마음껏 드세요",
+    "note": "음식·음료를 권할 때. 'Help yourself to some cookies'.",
+    "examples": [
+      {
+        "en": "Help yourself to some cookies.",
+        "ko": "쿠키 마음껏 먹어."
+      },
+      {
+        "en": "There's plenty of food, so help yourself.",
+        "ko": "음식 많으니까 마음껏 먹어."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "phrase",
+    "term": "thanks a million",
+    "meaning": "정말 고마워",
+    "note": "'Thanks a lot'보다 강하고 친근한 감사. 'Thanks a bunch'도 비슷.",
+    "examples": [
+      {
+        "en": "Thanks a million for picking me up!",
+        "ko": "데리러 와 줘서 정말 고마워!"
+      },
+      {
+        "en": "You fixed my laptop? Thanks a million.",
+        "ko": "노트북 고쳐 줬어? 진짜 고마워."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "phrase",
+    "term": "I hope you like it",
+    "meaning": "마음에 들었으면 좋겠어",
+    "note": "선물을 건넬 때. 대답: 'I love it!'(너무 좋아!).",
+    "examples": [
+      {
+        "en": "Here's a little something. I hope you like it.",
+        "ko": "작은 거 하나 준비했어. 마음에 들었으면 좋겠다."
+      },
+      {
+        "en": "I hope you like it. — I love it, thank you!",
+        "ko": "마음에 들었으면 좋겠어. — 너무 좋아, 고마워!"
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "phrase",
+    "term": "get into the (holiday) spirit",
+    "meaning": "(연휴) 분위기에 젖다",
+    "note": "크리스마스 장식·음악 등으로 축제 기분이 날 때. 'I'm not feeling the holiday spirit yet'.",
+    "examples": [
+      {
+        "en": "Let's put up the tree and get into the holiday spirit.",
+        "ko": "트리 세우고 연휴 분위기 좀 내자."
+      },
+      {
+        "en": "I'm finally getting into the Christmas spirit.",
+        "ko": "드디어 크리스마스 기분이 난다."
+      }
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "type": "phrase",
+    "term": "stocking stuffer",
+    "meaning": "(크리스마스 양말에 넣는) 작은 선물",
+    "note": "저렴하고 작은 선물. 'This would make a great stocking stuffer'.",
+    "examples": [
+      {
+        "en": "Lip balm makes a great stocking stuffer.",
+        "ko": "립밤은 양말 선물로 딱이야."
+      },
+      {
+        "en": "I'm looking for cheap stocking stuffers for the kids.",
+        "ko": "애들 줄 저렴한 양말 선물을 찾고 있어."
+      }
+    ],
+    "added": "2026-12-25"
   }
 ]
