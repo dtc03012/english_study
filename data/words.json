@@ -29580,5 +29580,26 @@
       }
     ],
     "added": "2026-12-25"
+  },
+  {
+    "type": "phrase",
+    "term": "have reservations about",
+    "meaning": "~에 대해 의구심이 있다, 선뜻 찬성하지 못하다",
+    "note": "이 뜻일 때는 보통 복수형 reservations. 대놓고 반대하기보다 '마음에 걸리는 점이 있다'는 느낌. 뉴스에서는 'despite his reservations with the bill'(법안에 대한 의구심에도 불구하고)처럼 with도 쓰지만 about이 가장 일반적. 강조는 serious reservations, 반대로 '전적으로'는 without reservation.",
+    "examples": [
+      {
+        "en": "I have some reservations about buying a used car online.",
+        "ko": "온라인으로 중고차를 사는 건 좀 망설여져."
+      },
+      {
+        "en": "She took the job despite her reservations about the long commute.",
+        "ko": "그녀는 긴 통근 시간이 마음에 걸렸지만 그 일을 맡았다."
+      },
+      {
+        "en": "My parents had serious reservations about me moving abroad alone.",
+        "ko": "부모님은 내가 혼자 해외로 이사하는 걸 상당히 걱정스러워하셨다."
+      }
+    ],
+    "added": "2026-12-25"
   }
 ]
