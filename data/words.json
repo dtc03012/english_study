@@ -29601,5 +29601,515 @@
       }
     ],
     "added": "2026-12-25"
+  },
+  {
+    "type": "idiom",
+    "term": "a steal",
+    "meaning": "거저나 다름없는 물건, 횡재",
+    "note": "가격이 아주 쌀 때. 'It's a steal at $20!' 연말 세일 시즌 단골.",
+    "examples": [
+      {
+        "en": "This coat was only $30. What a steal!",
+        "ko": "이 코트 30달러밖에 안 했어. 완전 거저야!"
+      },
+      {
+        "en": "At that price, the TV is a steal.",
+        "ko": "그 가격이면 TV는 거저나 다름없어."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "idiom",
+    "term": "a rip-off",
+    "meaning": "바가지, 사기 같은 가격",
+    "note": "'a steal'의 반대. 동사로 'rip someone off'(바가지 씌우다).",
+    "examples": [
+      {
+        "en": "$15 for a coffee? That's a rip-off.",
+        "ko": "커피 한 잔에 15달러? 완전 바가지야."
+      },
+      {
+        "en": "I got ripped off at the airport shop.",
+        "ko": "공항 가게에서 바가지 썼어."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "idiom",
+    "term": "shop till you drop",
+    "meaning": "쓰러질 때까지 쇼핑하다",
+    "note": "지칠 때까지 실컷 쇼핑할 때. 장난스러운 표현.",
+    "examples": [
+      {
+        "en": "We shopped till we dropped at the after-Christmas sales.",
+        "ko": "크리스마스 이후 세일에서 지칠 때까지 쇼핑했어."
+      },
+      {
+        "en": "Let's go to the mall and shop till we drop!",
+        "ko": "쇼핑몰 가서 실컷 쇼핑하자!"
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "idiom",
+    "term": "go overboard",
+    "meaning": "도를 넘다, 지나치게 하다",
+    "note": "선물·음식·장식 등을 과하게 할 때. 'go overboard on ~'.",
+    "examples": [
+      {
+        "en": "We went a little overboard with the presents this year.",
+        "ko": "올해 선물은 좀 과했어."
+      },
+      {
+        "en": "Don't go overboard on the decorations.",
+        "ko": "장식 너무 과하게 하지 마."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "idiom",
+    "term": "have the gift of gab",
+    "meaning": "말재주가 좋다, 말빨이 좋다",
+    "note": "말을 잘하고 설득력 있는 사람. 칭찬이지만 '말만 번지르르'의 뉘앙스도 가능.",
+    "examples": [
+      {
+        "en": "She has the gift of gab. She'd be a great salesperson.",
+        "ko": "그녀는 말재주가 좋아. 영업하면 잘할 거야."
+      },
+      {
+        "en": "My uncle has the gift of gab and can talk to anyone.",
+        "ko": "삼촌은 말빨이 좋아서 누구하고든 얘기해."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "idiom",
+    "term": "spread the word",
+    "meaning": "소문을 내다, 널리 알리다",
+    "note": "행사·소식을 주변에 알려 달라고 할 때. 'Please spread the word!'",
+    "examples": [
+      {
+        "en": "We're having a party Saturday. Spread the word!",
+        "ko": "토요일에 파티해. 주변에 알려 줘!"
+      },
+      {
+        "en": "Volunteers spread the word about the food drive.",
+        "ko": "자원봉사자들이 음식 기부 행사를 널리 알렸다."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "idiom",
+    "term": "have mixed feelings",
+    "meaning": "만감이 교차하다, 기분이 복잡하다",
+    "note": "좋기도 하고 아쉽기도 할 때. 연말·졸업·이사 때 자주.",
+    "examples": [
+      {
+        "en": "I have mixed feelings about the year ending.",
+        "ko": "한 해가 끝나는 게 기분이 복잡해."
+      },
+      {
+        "en": "She had mixed feelings about moving abroad.",
+        "ko": "그녀는 해외 이사에 대해 만감이 교차했어."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "idiom",
+    "term": "give it a rest",
+    "meaning": "그만 좀 해, 작작 해",
+    "note": "같은 얘기를 계속하는 사람에게. 'Give me a break'와 비슷한 짜증 표현.",
+    "examples": [
+      {
+        "en": "Give it a rest! We've heard that story ten times.",
+        "ko": "그만 좀 해! 그 얘기 열 번은 들었어."
+      },
+      {
+        "en": "Can you give it a rest with the complaining?",
+        "ko": "불평 좀 작작 할래?"
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "idiom",
+    "term": "don't hold your breath",
+    "meaning": "너무 기대하지 마",
+    "note": "일어날 가능성이 낮을 때. 숨 참고 기다리다간 숨넘어간다는 뜻.",
+    "examples": [
+      {
+        "en": "He said he'd call back, but don't hold your breath.",
+        "ko": "다시 전화한다고 했는데, 너무 기대하진 마."
+      },
+      {
+        "en": "A refund? Don't hold your breath.",
+        "ko": "환불? 기대 안 하는 게 좋을걸."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "idiom",
+    "term": "turn the page",
+    "meaning": "새 출발하다, 지난 일을 털다",
+    "note": "힘든 시기를 끝내고 앞으로 나아갈 때. 연말·새해에 어울림.",
+    "examples": [
+      {
+        "en": "It's time to turn the page and focus on next year.",
+        "ko": "이제 지난 일은 털고 내년에 집중할 때야."
+      },
+      {
+        "en": "After the divorce, she was ready to turn the page.",
+        "ko": "이혼 후 그녀는 새 출발할 준비가 됐다."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "word",
+    "term": "fragile",
+    "meaning": "(형) 깨지기 쉬운, 취약한",
+    "note": "'a fragile truce'(위태로운 휴전), 'fragile economy'. 택배 상자의 'FRAGILE'(취급 주의).",
+    "examples": [
+      {
+        "en": "A fragile Christmas truce began in Ukraine.",
+        "ko": "우크라이나에서 위태로운 크리스마스 휴전이 시작됐다."
+      },
+      {
+        "en": "Be careful, that box is fragile.",
+        "ko": "조심해, 그 상자 깨지기 쉬워."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "word",
+    "term": "appoint",
+    "meaning": "(동) 임명하다",
+    "note": "UN이 캐서린 폴라드를 임시 사무총장으로 임명. 명사 appointment(임명; 예약).",
+    "examples": [
+      {
+        "en": "The UN appointed her as interim secretary-general.",
+        "ko": "유엔은 그녀를 임시 사무총장으로 임명했다."
+      },
+      {
+        "en": "He was appointed head of the committee.",
+        "ko": "그는 위원장으로 임명됐다."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "word",
+    "term": "secretary-general",
+    "meaning": "(명) 사무총장",
+    "note": "UN·NATO 등 국제기구의 수장. 복수형 secretaries-general.",
+    "examples": [
+      {
+        "en": "The secretary-general called for an immediate ceasefire.",
+        "ko": "사무총장은 즉각적인 휴전을 촉구했다."
+      },
+      {
+        "en": "She became the first woman to serve as UN secretary-general.",
+        "ko": "그녀는 여성 최초로 유엔 사무총장이 됐다."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "word",
+    "term": "reschedule",
+    "meaning": "(동) 일정을 변경하다",
+    "note": "프랑스가 2027년 대선 일정을 변경. 일상에서 약속 바꿀 때도 아주 흔함.",
+    "examples": [
+      {
+        "en": "France rescheduled its presidential election.",
+        "ko": "프랑스는 대선 일정을 변경했다."
+      },
+      {
+        "en": "Can we reschedule our meeting to Monday?",
+        "ko": "회의를 월요일로 바꿀 수 있을까요?"
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "word",
+    "term": "travel advisory",
+    "meaning": "(명) 여행 경보, 여행 주의보",
+    "note": "캐나다가 인도 여행 경보를 갱신. 'issue/update a travel advisory'.",
+    "examples": [
+      {
+        "en": "Canada updated its travel advisory for India.",
+        "ko": "캐나다는 인도에 대한 여행 경보를 갱신했다."
+      },
+      {
+        "en": "Check the travel advisory before you book.",
+        "ko": "예약 전에 여행 경보를 확인해."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "word",
+    "term": "signature",
+    "meaning": "(명) 서명; 대표적인 특징",
+    "note": "청원이 충분한 서명을 모음. 'signature dish'(대표 메뉴), 'signature style'.",
+    "examples": [
+      {
+        "en": "The petition gathered enough signatures.",
+        "ko": "그 청원은 충분한 서명을 모았다."
+      },
+      {
+        "en": "This pasta is the chef's signature dish.",
+        "ko": "이 파스타가 셰프의 대표 메뉴야."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "word",
+    "term": "runway",
+    "meaning": "(명) 활주로; (패션쇼) 런웨이",
+    "note": "델타 항공기가 활주로에서 미끄러짐. 비즈니스에선 'cash runway'(자금이 버틸 수 있는 기간).",
+    "examples": [
+      {
+        "en": "A plane slid off the runway while taxiing.",
+        "ko": "비행기가 지상 이동 중 활주로를 벗어나 미끄러졌다."
+      },
+      {
+        "en": "The startup has about 18 months of runway.",
+        "ko": "그 스타트업은 약 18개월 버틸 자금이 있다."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "word",
+    "term": "taxi",
+    "meaning": "(동) (비행기가) 지상 이동하다; (명) 택시",
+    "note": "'taxi to the runway/gate'. 동사 taxiing.",
+    "examples": [
+      {
+        "en": "The plane was taxiing to the gate when it slid.",
+        "ko": "비행기는 게이트로 지상 이동하던 중 미끄러졌다."
+      },
+      {
+        "en": "We taxied for 30 minutes before takeoff.",
+        "ko": "이륙 전에 30분 동안 지상 이동했어."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "word",
+    "term": "-elect",
+    "meaning": "(접미) 당선인",
+    "note": "'president-elect', 'senator-elect', 'mayor-elect'. 당선됐지만 아직 취임 전인 사람.",
+    "examples": [
+      {
+        "en": "Senator-elect Peggy Flanagan will be sworn in on January 3.",
+        "ko": "페기 플래너건 상원의원 당선인은 1월 3일 취임 선서를 한다."
+      },
+      {
+        "en": "The president-elect announced his cabinet picks.",
+        "ko": "대통령 당선인은 내각 인선을 발표했다."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "word",
+    "term": "suburb",
+    "meaning": "(명) 교외, 근교",
+    "note": "'a Paris suburb', 형용사 suburban. 미국에선 'the suburbs'(교외 주거지)로 자주.",
+    "examples": [
+      {
+        "en": "The incident happened in a Paris suburb.",
+        "ko": "사건은 파리 교외에서 일어났다."
+      },
+      {
+        "en": "We moved to the suburbs for more space.",
+        "ko": "더 넓은 공간을 원해서 교외로 이사했어."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "phrase",
+    "term": "on sale",
+    "meaning": "할인 중인; 판매 중인",
+    "note": "미국에선 주로 '할인 중'. 'for sale'은 '판매용(팔려고 내놓은)'으로 구분.",
+    "examples": [
+      {
+        "en": "These boots are on sale for half price.",
+        "ko": "이 부츠 반값 할인 중이야."
+      },
+      {
+        "en": "The house is for sale.",
+        "ko": "그 집은 팔려고 내놓았어."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "phrase",
+    "term": "splurge on ~",
+    "meaning": "~에 큰맘 먹고 돈을 쓰다",
+    "note": "평소보다 사치스럽게 돈을 쓸 때. 명사 'a splurge'.",
+    "examples": [
+      {
+        "en": "I splurged on a nice dinner for my birthday.",
+        "ko": "생일이라 큰맘 먹고 비싼 저녁을 먹었어."
+      },
+      {
+        "en": "We usually save, but we splurged on our vacation.",
+        "ko": "평소엔 아끼지만 휴가엔 돈을 좀 썼어."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "phrase",
+    "term": "save up for ~",
+    "meaning": "~을 사려고 돈을 모으다",
+    "note": "'save up to buy ~'도 같은 뜻.",
+    "examples": [
+      {
+        "en": "I'm saving up for a new laptop.",
+        "ko": "새 노트북 사려고 돈 모으는 중이야."
+      },
+      {
+        "en": "She saved up for two years to travel to Europe.",
+        "ko": "그녀는 유럽 여행 가려고 2년 동안 돈을 모았어."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "phrase",
+    "term": "impulse buy",
+    "meaning": "충동구매(한 물건)",
+    "note": "'on impulse'(충동적으로). 동사로 'impulse-buy'도 씀.",
+    "examples": [
+      {
+        "en": "These sunglasses were an impulse buy.",
+        "ko": "이 선글라스는 충동구매한 거야."
+      },
+      {
+        "en": "I bought it on impulse and regretted it.",
+        "ko": "충동적으로 샀다가 후회했어."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "phrase",
+    "term": "return a gift",
+    "meaning": "선물을 반품하다",
+    "note": "크리스마스 다음 날 반품 행렬이 미국 연말 풍경. 'gift receipt'(가격 안 나오는 선물용 영수증).",
+    "examples": [
+      {
+        "en": "Can I return a gift without a receipt?",
+        "ko": "영수증 없이 선물 반품할 수 있나요?"
+      },
+      {
+        "en": "Lines were long as people returned gifts after Christmas.",
+        "ko": "크리스마스 이후 사람들이 선물을 반품하느라 줄이 길었다."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "phrase",
+    "term": "window-shopping",
+    "meaning": "아이쇼핑, 구경만 하기",
+    "note": "'아이쇼핑'은 콩글리시. 'go window-shopping'. 'I'm just browsing'(그냥 구경 중이에요)도 가게에서 유용.",
+    "examples": [
+      {
+        "en": "We went window-shopping downtown.",
+        "ko": "시내에서 아이쇼핑했어."
+      },
+      {
+        "en": "Can I help you? — I'm just browsing, thanks.",
+        "ko": "도와드릴까요? — 그냥 둘러보는 중이에요, 감사합니다."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "phrase",
+    "term": "leftovers",
+    "meaning": "남은 음식",
+    "note": "연휴 다음 날 단골. 'eat leftovers', 형용사로 'leftover turkey'.",
+    "examples": [
+      {
+        "en": "We'll be eating Christmas leftovers all week.",
+        "ko": "일주일 내내 크리스마스 남은 음식 먹을 거야."
+      },
+      {
+        "en": "Do you want to take some leftovers home?",
+        "ko": "남은 음식 좀 싸 갈래?"
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "phrase",
+    "term": "New Year's resolution",
+    "meaning": "새해 결심",
+    "note": "'make a New Year's resolution', 'stick to my resolution'(결심을 지키다).",
+    "examples": [
+      {
+        "en": "What's your New Year's resolution?",
+        "ko": "새해 결심이 뭐야?"
+      },
+      {
+        "en": "My resolution is to read one book a month.",
+        "ko": "내 결심은 한 달에 책 한 권 읽기야."
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "phrase",
+    "term": "here's to ~",
+    "meaning": "~을 위하여! (건배사)",
+    "note": "건배할 때. 'Here's to a great new year!', 'Cheers!'.",
+    "examples": [
+      {
+        "en": "Here's to a happy and healthy new year!",
+        "ko": "행복하고 건강한 새해를 위하여!"
+      },
+      {
+        "en": "Here's to us!",
+        "ko": "우리를 위하여!"
+      }
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "type": "phrase",
+    "term": "all set",
+    "meaning": "준비 다 됐어, 다 됐어요",
+    "note": "'Are you all set?'(준비 다 됐어?/더 필요한 거 없으세요?). 식당 직원이 자주 물음.",
+    "examples": [
+      {
+        "en": "Are you all set for the trip?",
+        "ko": "여행 준비 다 됐어?"
+      },
+      {
+        "en": "Can I get you anything else? — No, we're all set.",
+        "ko": "더 필요한 거 있으세요? — 아뇨, 됐어요."
+      }
+    ],
+    "added": "2026-12-26"
   }
 ]
