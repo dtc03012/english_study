@@ -30111,5 +30111,515 @@
       }
     ],
     "added": "2026-12-26"
+  },
+  {
+    "type": "idiom",
+    "term": "with flying colors",
+    "meaning": "훌륭하게, 거뜬히",
+    "note": "시험·검사를 아주 좋은 성적으로 통과할 때. 'pass with flying colors'.",
+    "examples": [
+      {
+        "en": "She passed her driving test with flying colors.",
+        "ko": "그녀는 운전면허 시험을 거뜬히 통과했어."
+      },
+      {
+        "en": "The new system passed every test with flying colors.",
+        "ko": "새 시스템은 모든 테스트를 훌륭하게 통과했다."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "idiom",
+    "term": "at a crossroads",
+    "meaning": "갈림길에 선, 중대한 기로에 있는",
+    "note": "인생·회사·나라가 중요한 결정을 앞뒀을 때.",
+    "examples": [
+      {
+        "en": "I'm at a crossroads in my career.",
+        "ko": "나는 커리어의 갈림길에 서 있어."
+      },
+      {
+        "en": "The country is at a crossroads after the election.",
+        "ko": "선거 후 그 나라는 중대한 기로에 서 있다."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "idiom",
+    "term": "come full circle",
+    "meaning": "원점으로 돌아오다, 한 바퀴 돌아 제자리에 오다",
+    "note": "오랜 시간이 지나 처음 상황으로 돌아왔을 때. 의미 있는 귀환의 느낌.",
+    "examples": [
+      {
+        "en": "I started my career here, and now I've come full circle.",
+        "ko": "여기서 일을 시작했는데 이제 한 바퀴 돌아 다시 왔네."
+      },
+      {
+        "en": "Fashion has come full circle—'90s styles are back.",
+        "ko": "패션은 돌고 돌아 90년대 스타일이 다시 유행이야."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "idiom",
+    "term": "in the cards",
+    "meaning": "일어날 것 같은, 가능성 있는",
+    "note": "주로 부정문 'It's not in the cards'(그럴 운명이 아니야). 타로 카드에서 유래.",
+    "examples": [
+      {
+        "en": "A promotion might be in the cards for you next year.",
+        "ko": "내년엔 승진할 수도 있겠어."
+      },
+      {
+        "en": "Moving abroad just wasn't in the cards for us.",
+        "ko": "해외 이주는 우리한텐 그냥 안 될 일이었어."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "idiom",
+    "term": "an uphill battle",
+    "meaning": "힘겨운 싸움, 고전",
+    "note": "불리한 조건에서 어렵게 싸워야 할 때. 'face an uphill battle'.",
+    "examples": [
+      {
+        "en": "Getting the bill passed will be an uphill battle.",
+        "ko": "그 법안을 통과시키는 건 힘겨운 싸움이 될 것이다."
+      },
+      {
+        "en": "Learning a language as an adult is an uphill battle.",
+        "ko": "어른이 돼서 언어를 배우는 건 쉽지 않은 싸움이야."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "idiom",
+    "term": "a tall order",
+    "meaning": "어려운 요구, 무리한 주문",
+    "note": "달성하기 힘든 일을 요청받았을 때.",
+    "examples": [
+      {
+        "en": "Finishing all this by Friday is a tall order.",
+        "ko": "금요일까지 이걸 다 끝내는 건 무리한 요구야."
+      },
+      {
+        "en": "Losing 20 pounds in a month is a tall order.",
+        "ko": "한 달에 20파운드 빼는 건 어려운 일이야."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "idiom",
+    "term": "set the bar high",
+    "meaning": "기준을 높게 잡다",
+    "note": "'raise the bar'(기준을 높이다), 'lower the bar'(기준을 낮추다).",
+    "examples": [
+      {
+        "en": "Last year's party set the bar high.",
+        "ko": "작년 파티가 기준을 확 높여 놨어."
+      },
+      {
+        "en": "She always sets the bar high for herself.",
+        "ko": "그녀는 늘 스스로에게 높은 기준을 세워."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "idiom",
+    "term": "stay the course",
+    "meaning": "끝까지 밀고 나가다",
+    "note": "어려움이 있어도 계획을 포기하지 않을 때. 정치 연설에도 자주.",
+    "examples": [
+      {
+        "en": "It's hard, but we need to stay the course.",
+        "ko": "힘들지만 끝까지 밀고 나가야 해."
+      },
+      {
+        "en": "Investors were urged to stay the course despite the dip.",
+        "ko": "투자자들은 하락에도 흔들리지 말라는 조언을 들었다."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "idiom",
+    "term": "get off on the right foot",
+    "meaning": "첫출발을 잘하다, 첫인상이 좋다",
+    "note": "반대는 'get off on the wrong foot'(첫단추를 잘못 끼우다).",
+    "examples": [
+      {
+        "en": "Let's get the new year off on the right foot.",
+        "ko": "새해 첫출발을 잘해 보자."
+      },
+      {
+        "en": "I think we got off on the wrong foot. Can we start over?",
+        "ko": "우리 첫인상이 별로였던 것 같아. 다시 시작할까?"
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "idiom",
+    "term": "hit the reset button",
+    "meaning": "리셋하다, 새로 시작하다",
+    "note": "관계·계획·습관을 처음부터 다시 할 때. 새해에 딱 맞는 표현.",
+    "examples": [
+      {
+        "en": "January is a good time to hit the reset button.",
+        "ko": "1월은 새로 시작하기 좋은 때야."
+      },
+      {
+        "en": "The two countries want to hit the reset button on relations.",
+        "ko": "두 나라는 관계를 새로 시작하고 싶어 한다."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "word",
+    "term": "expire",
+    "meaning": "(동) 만료되다, 끝나다",
+    "note": "미국 중재 크리스마스 휴전이 끝난 지 몇 시간 만에 러시아가 키이우 공격. 'visa/coupon expires', 명사 expiration('expiration date' 유통기한).",
+    "examples": [
+      {
+        "en": "The ceasefire expired early Saturday.",
+        "ko": "휴전은 토요일 이른 시간에 끝났다."
+      },
+      {
+        "en": "My passport expires next month.",
+        "ko": "내 여권은 다음 달에 만료돼."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "word",
+    "term": "missile",
+    "meaning": "(명) 미사일",
+    "note": "'missile and drone strikes', 'ballistic missile'(탄도 미사일). 미국식 발음 '미슬'.",
+    "examples": [
+      {
+        "en": "Russia launched missile and drone strikes on Kyiv.",
+        "ko": "러시아는 키이우에 미사일과 드론 공격을 감행했다."
+      },
+      {
+        "en": "The missile was intercepted before it hit the city.",
+        "ko": "미사일은 도시에 떨어지기 전에 요격됐다."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "word",
+    "term": "militia",
+    "meaning": "(명) 민병대",
+    "note": "이란이 지원하는 이라크 민병대 카타이브 헤즈볼라가 쿠웨이트 미군기지 드론 공격 배후 자처. 'Iran-backed militia'.",
+    "examples": [
+      {
+        "en": "An Iran-backed militia claimed responsibility for the attack.",
+        "ko": "이란이 지원하는 민병대가 그 공격의 배후를 자처했다."
+      },
+      {
+        "en": "Local militias control parts of the region.",
+        "ko": "지역 민병대들이 그 지역 일부를 장악하고 있다."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "word",
+    "term": "patrol",
+    "meaning": "(명/동) 순찰(하다)",
+    "note": "보코하람이 차드 차드호 지역에서 군 순찰대 공격. 'on patrol', 'border patrol'(국경 순찰대).",
+    "examples": [
+      {
+        "en": "Militants attacked a military patrol near the lake.",
+        "ko": "무장세력이 호수 인근의 군 순찰대를 공격했다."
+      },
+      {
+        "en": "Police patrol the area every night.",
+        "ko": "경찰은 매일 밤 그 지역을 순찰한다."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "word",
+    "term": "navy",
+    "meaning": "(명) 해군",
+    "note": "'U.S. Navy vessel'. 형용사 naval(앱의 naval mine). '네이비'(남색)도 같은 단어.",
+    "examples": [
+      {
+        "en": "A U.S. Navy vessel was spotted off Cuba's coast.",
+        "ko": "미 해군 함정이 쿠바 앞바다에서 포착됐다."
+      },
+      {
+        "en": "He served in the navy for ten years.",
+        "ko": "그는 해군에서 10년간 복무했다."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "word",
+    "term": "retirement home",
+    "meaning": "(명) 양로원, 실버타운",
+    "note": "브라질 남부 양로원 화재로 최소 14명 사망(Guardian). 'nursing home'(요양원)도 비슷.",
+    "examples": [
+      {
+        "en": "A fire at a retirement home killed at least 14 people.",
+        "ko": "양로원 화재로 최소 14명이 숨졌다."
+      },
+      {
+        "en": "My grandmother moved into a retirement home last year.",
+        "ko": "할머니는 작년에 실버타운으로 이사하셨어."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "word",
+    "term": "landslide",
+    "meaning": "(명) 산사태; (선거) 압승",
+    "note": "에콰도르 폭우로 인한 산사태로 최소 17명 사망. 선거에선 'win by a landslide'(앱에 저장됨).",
+    "examples": [
+      {
+        "en": "Landslides triggered by heavy rain killed at least 17.",
+        "ko": "폭우로 인한 산사태로 최소 17명이 숨졌다."
+      },
+      {
+        "en": "Roads were blocked by landslides.",
+        "ko": "산사태로 도로가 막혔다."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "word",
+    "term": "trigger",
+    "meaning": "(동) 촉발하다, 유발하다; (명) 방아쇠",
+    "note": "'triggered by heavy rain', 'trigger a recession/protests'. 심리적 '트리거'도 같은 단어.",
+    "examples": [
+      {
+        "en": "The heavy rain triggered deadly landslides.",
+        "ko": "폭우가 치명적인 산사태를 일으켰다."
+      },
+      {
+        "en": "The announcement triggered a sell-off in stocks.",
+        "ko": "그 발표는 주식 매도세를 촉발했다."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "word",
+    "term": "burst its banks",
+    "meaning": "(구) (강이) 범람하다",
+    "note": "'bank'는 '둑, 강기슭'. 콩고 킨샤사 홍수 보도. 'overflow'와 비슷.",
+    "examples": [
+      {
+        "en": "Rivers burst their banks after days of rain.",
+        "ko": "며칠간의 비로 강들이 범람했다."
+      },
+      {
+        "en": "The river burst its banks and flooded the town.",
+        "ko": "강이 범람해 마을이 물에 잠겼다."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "word",
+    "term": "barrage",
+    "meaning": "(명) 일제 사격, 집중 공격; (질문 등의) 세례",
+    "note": "'a barrage of missiles', 'a barrage of questions/criticism'.",
+    "examples": [
+      {
+        "en": "Kyiv came under a barrage of drones overnight.",
+        "ko": "키이우는 밤사이 드론 집중 공격을 받았다."
+      },
+      {
+        "en": "The CEO faced a barrage of questions from reporters.",
+        "ko": "CEO는 기자들의 질문 세례를 받았다."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "phrase",
+    "term": "look back on ~",
+    "meaning": "~을 돌아보다, 회상하다",
+    "note": "연말 회고에 딱. 'Looking back, ~'(돌이켜 보면).",
+    "examples": [
+      {
+        "en": "When I look back on this year, I'm proud of what I did.",
+        "ko": "올해를 돌아보면 내가 해낸 게 자랑스러워."
+      },
+      {
+        "en": "Looking back, I should have started earlier.",
+        "ko": "돌이켜 보면 더 일찍 시작했어야 했어."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "phrase",
+    "term": "in hindsight",
+    "meaning": "지나고 보니, 돌이켜 보면",
+    "note": "결과를 알고 나서 판단할 때. 'Hindsight is 20/20'(지나고 나면 다 보인다).",
+    "examples": [
+      {
+        "en": "In hindsight, it was a bad decision.",
+        "ko": "지나고 보니 그건 나쁜 결정이었어."
+      },
+      {
+        "en": "Hindsight is 20/20.",
+        "ko": "지나고 나면 다 보이는 법이야."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "phrase",
+    "term": "it (just) goes to show ~",
+    "meaning": "~을 보여 주는 거지, 역시 ~라니까",
+    "note": "어떤 일이 교훈·사실을 증명할 때. 'It just goes to show (you) that ~'.",
+    "examples": [
+      {
+        "en": "He won without any training. It just goes to show anything is possible.",
+        "ko": "훈련도 없이 이겼어. 뭐든 가능하다는 걸 보여 주는 거지."
+      },
+      {
+        "en": "It goes to show you can't judge a book by its cover.",
+        "ko": "역시 겉만 보고 판단하면 안 된다니까."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "phrase",
+    "term": "on the horizon",
+    "meaning": "곧 다가올, 조짐이 보이는",
+    "note": "좋은 일·나쁜 일 모두. 'Changes are on the horizon'.",
+    "examples": [
+      {
+        "en": "There are big changes on the horizon for our team.",
+        "ko": "우리 팀에 큰 변화가 다가오고 있어."
+      },
+      {
+        "en": "Economists see no recession on the horizon.",
+        "ko": "경제학자들은 경기 침체 조짐이 없다고 본다."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "phrase",
+    "term": "make headway",
+    "meaning": "진전을 보이다",
+    "note": "'make progress'와 같은 뜻. 'make little/some headway'.",
+    "examples": [
+      {
+        "en": "We're finally making headway on the project.",
+        "ko": "드디어 프로젝트에 진전이 있어."
+      },
+      {
+        "en": "Negotiators made little headway.",
+        "ko": "협상단은 거의 진전을 보지 못했다."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "phrase",
+    "term": "pick up where we left off",
+    "meaning": "하던 데서 다시 시작하다",
+    "note": "휴가 후 업무나 오랜만에 만난 친구와의 대화를 이어갈 때.",
+    "examples": [
+      {
+        "en": "After the holidays, let's pick up where we left off.",
+        "ko": "연휴 끝나면 하던 데서 다시 시작하자."
+      },
+      {
+        "en": "Even after years apart, we picked up right where we left off.",
+        "ko": "몇 년 만에 만났는데도 어제 본 것처럼 얘기가 이어졌어."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "phrase",
+    "term": "going forward",
+    "meaning": "앞으로는, 향후",
+    "note": "업무 메일·회의 단골. 'moving forward'도 같음.",
+    "examples": [
+      {
+        "en": "Going forward, please send reports by Friday.",
+        "ko": "앞으로는 금요일까지 보고서를 보내 주세요."
+      },
+      {
+        "en": "We'll focus on quality going forward.",
+        "ko": "앞으로는 품질에 집중할 겁니다."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "phrase",
+    "term": "keep at it",
+    "meaning": "포기하지 말고 계속해",
+    "note": "'Keep it up'(계속 잘해)과 비슷하지만 어려운 일을 꾸준히 하라는 격려.",
+    "examples": [
+      {
+        "en": "Learning English takes time, but keep at it.",
+        "ko": "영어 공부는 시간이 걸리지만 꾸준히 해."
+      },
+      {
+        "en": "If you keep at it, you'll get better.",
+        "ko": "계속하면 실력이 늘 거야."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "phrase",
+    "term": "stick to ~",
+    "meaning": "~을 고수하다, 지키다",
+    "note": "'stick to the plan/budget/diet', 'stick to my resolution'(결심을 지키다).",
+    "examples": [
+      {
+        "en": "Let's stick to the plan.",
+        "ko": "계획대로 하자."
+      },
+      {
+        "en": "I'm going to stick to my budget this year.",
+        "ko": "올해는 예산을 꼭 지킬 거야."
+      }
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "type": "phrase",
+    "term": "start over",
+    "meaning": "처음부터 다시 하다",
+    "note": "'start again'과 같음. 'Let's start over'(처음부터 다시 하자).",
+    "examples": [
+      {
+        "en": "I made a mistake, so I had to start over.",
+        "ko": "실수해서 처음부터 다시 해야 했어."
+      },
+      {
+        "en": "It's never too late to start over.",
+        "ko": "다시 시작하기에 늦은 때란 없어."
+      }
+    ],
+    "added": "2026-12-27"
   }
 ]
