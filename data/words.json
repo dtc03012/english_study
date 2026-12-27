@@ -30621,5 +30621,515 @@
       }
     ],
     "added": "2026-12-27"
+  },
+  {
+    "type": "idiom",
+    "term": "pull one's weight",
+    "meaning": "제 몫을 하다",
+    "note": "팀에서 맡은 일을 제대로 할 때. 부정문 'He's not pulling his weight'(제 몫을 안 해)로 자주.",
+    "examples": [
+      {
+        "en": "Everyone on the team needs to pull their weight.",
+        "ko": "팀원 모두가 제 몫을 해야 해."
+      },
+      {
+        "en": "He's not pulling his weight, and it's frustrating.",
+        "ko": "그가 제 몫을 안 해서 답답해."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "idiom",
+    "term": "a slippery slope",
+    "meaning": "위험한 내리막길, 걷잡을 수 없게 되는 시작",
+    "note": "작은 허용이 점점 큰 문제로 이어질 수 있다고 경고할 때.",
+    "examples": [
+      {
+        "en": "Skipping one workout is a slippery slope.",
+        "ko": "운동 한 번 빼먹는 게 시작이야, 걷잡을 수 없어져."
+      },
+      {
+        "en": "Critics say the policy is a slippery slope.",
+        "ko": "비판론자들은 그 정책이 위험한 선례가 될 수 있다고 말한다."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "idiom",
+    "term": "the writing on the wall",
+    "meaning": "불길한 조짐, 피할 수 없는 결말의 징조",
+    "note": "'see the writing on the wall'(망할 조짐을 알아채다). 성경에서 유래.",
+    "examples": [
+      {
+        "en": "When sales dropped again, he saw the writing on the wall and quit.",
+        "ko": "매출이 또 떨어지자 그는 조짐을 알아채고 그만뒀어."
+      },
+      {
+        "en": "The writing was on the wall for the store months ago.",
+        "ko": "그 가게는 몇 달 전부터 망할 조짐이 보였어."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "idiom",
+    "term": "a level playing field",
+    "meaning": "공평한 경쟁의 장",
+    "note": "모두가 같은 조건에서 경쟁할 때. 'level the playing field'(공평하게 만들다). 경제·정책 뉴스 단골.",
+    "examples": [
+      {
+        "en": "The new rules create a level playing field for small businesses.",
+        "ko": "새 규정은 소상공인에게 공평한 경쟁 환경을 만든다."
+      },
+      {
+        "en": "It's not a level playing field if they get extra time.",
+        "ko": "그들만 시간을 더 받으면 공평하지 않아."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "idiom",
+    "term": "par for the course",
+    "meaning": "흔히 있는 일, 예상했던 일",
+    "note": "골프의 '파'에서 유래. 주로 안 좋은 일이 늘 그렇듯 일어났을 때.",
+    "examples": [
+      {
+        "en": "Flight delays during the holidays are par for the course.",
+        "ko": "연휴 항공편 지연은 늘 있는 일이야."
+      },
+      {
+        "en": "He was late again—par for the course.",
+        "ko": "걔 또 늦었어. 늘 그렇지 뭐."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "idiom",
+    "term": "a double-edged sword",
+    "meaning": "양날의 검",
+    "note": "장점과 단점이 함께 있는 것.",
+    "examples": [
+      {
+        "en": "Social media is a double-edged sword.",
+        "ko": "소셜미디어는 양날의 검이야."
+      },
+      {
+        "en": "Fame can be a double-edged sword.",
+        "ko": "명성은 양날의 검이 될 수 있어."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "idiom",
+    "term": "ahead of the game",
+    "meaning": "남보다 앞서 있는, 한발 앞선",
+    "note": "준비가 잘 돼 있거나 경쟁에서 앞설 때. 'stay ahead of the game'.",
+    "examples": [
+      {
+        "en": "Starting your taxes now puts you ahead of the game.",
+        "ko": "세금 신고를 지금 시작하면 한발 앞서는 거야."
+      },
+      {
+        "en": "The company stays ahead of the game by investing in AI.",
+        "ko": "그 회사는 AI에 투자해 경쟁에서 앞서 나간다."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "idiom",
+    "term": "on pins and needles",
+    "meaning": "안절부절못하는, 조마조마한",
+    "note": "결과를 초조하게 기다릴 때. 'on edge'와 비슷.",
+    "examples": [
+      {
+        "en": "I've been on pins and needles waiting for the test results.",
+        "ko": "검사 결과 기다리느라 안절부절못했어."
+      },
+      {
+        "en": "The whole family was on pins and needles during the surgery.",
+        "ko": "수술 내내 온 가족이 조마조마했어."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "idiom",
+    "term": "once bitten, twice shy",
+    "meaning": "자라 보고 놀란 가슴 솥뚜껑 보고 놀란다",
+    "note": "한 번 데이면 조심하게 된다는 속담.",
+    "examples": [
+      {
+        "en": "I'm not lending him money again. Once bitten, twice shy.",
+        "ko": "걔한테 다시는 돈 안 빌려줘. 한 번 데였잖아."
+      },
+      {
+        "en": "After the scam, she's once bitten, twice shy with online shopping.",
+        "ko": "사기를 당한 뒤로 그녀는 온라인 쇼핑을 아주 조심해."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "idiom",
+    "term": "a whole new ballgame",
+    "meaning": "완전히 새로운 상황",
+    "note": "조건이 바뀌어 이전과 전혀 다른 상황이 됐을 때. 'a different ballgame'.",
+    "examples": [
+      {
+        "en": "Managing a team is a whole new ballgame.",
+        "ko": "팀을 관리하는 건 완전히 다른 차원의 일이야."
+      },
+      {
+        "en": "With the new owner, it's a whole new ballgame.",
+        "ko": "새 주인이 오면서 완전히 새로운 상황이 됐어."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "word",
+    "term": "refueling",
+    "meaning": "(명/형) 급유(의)",
+    "note": "공군이 공중급유기 22대를 플로리다로 이동. 'refueling tanker'(공중급유기), 동사 refuel.",
+    "examples": [
+      {
+        "en": "The Air Force moved 22 refueling tankers to Florida.",
+        "ko": "공군은 공중급유기 22대를 플로리다로 이동시켰다."
+      },
+      {
+        "en": "The plane stopped in Alaska to refuel.",
+        "ko": "비행기는 급유를 위해 알래스카에 들렀다."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "word",
+    "term": "warn against",
+    "meaning": "(구) ~하지 말라고 경고하다",
+    "note": "'warn against + 명사/~ing'. 양당 의원들이 쿠바 군사 공격에 반대 경고.",
+    "examples": [
+      {
+        "en": "Lawmakers from both parties warned against a strike on Cuba.",
+        "ko": "양당 의원들은 쿠바 공격에 반대하며 경고했다."
+      },
+      {
+        "en": "Doctors warn against eating too much sugar.",
+        "ko": "의사들은 설탕 과다 섭취를 경고한다."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "word",
+    "term": "case",
+    "meaning": "(명) (질병) 사례·환자 수; 사건; 소송",
+    "note": "'14,001 cases have been recorded'(누적 1만 4,001건). 'confirmed cases', 'court case'.",
+    "examples": [
+      {
+        "en": "More than 14,000 cases have been recorded since May.",
+        "ko": "5월 이후 1만 4천 건 넘게 기록됐다."
+      },
+      {
+        "en": "The court case could take years.",
+        "ko": "그 소송은 몇 년이 걸릴 수 있다."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "word",
+    "term": "declare",
+    "meaning": "(동) 선언하다, 공표하다; (세관에) 신고하다",
+    "note": "'declare an outbreak/emergency/victory'. 공항 'Anything to declare?'(신고할 물건 있나요?).",
+    "examples": [
+      {
+        "en": "The outbreak was declared in May.",
+        "ko": "확산(유행)은 5월에 선포됐다."
+      },
+      {
+        "en": "Do you have anything to declare?",
+        "ko": "신고할 물건 있으세요?"
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "word",
+    "term": "extradite",
+    "meaning": "(동) (범죄인을) 인도하다, 송환하다",
+    "note": "방글라데시가 인도로 피신한 하시나 전 총리 문제로 자주 등장. 명사 extradition.",
+    "examples": [
+      {
+        "en": "Bangladesh has asked India to extradite the former leader.",
+        "ko": "방글라데시는 인도에 전 지도자의 송환을 요청했다."
+      },
+      {
+        "en": "He fought extradition for years.",
+        "ko": "그는 수년간 송환에 맞서 싸웠다."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "word",
+    "term": "cross the border",
+    "meaning": "(구) 국경을 넘다",
+    "note": "'cross the border into ~'. 'border crossing'(국경 검문소/월경).",
+    "examples": [
+      {
+        "en": "Her party said she planned to cross the border on Monday.",
+        "ko": "그녀의 당은 그녀가 월요일 국경을 넘을 계획이라고 밝혔다."
+      },
+      {
+        "en": "Thousands cross the border every day for work.",
+        "ko": "매일 수천 명이 일하러 국경을 넘는다."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "word",
+    "term": "supporter",
+    "meaning": "(명) 지지자",
+    "note": "'Netanyahu supporters clashed with police'. 'fan'보다 정치·대의 지지에.",
+    "examples": [
+      {
+        "en": "Supporters of the former leader clashed with police.",
+        "ko": "전 지도자의 지지자들이 경찰과 충돌했다."
+      },
+      {
+        "en": "She's a strong supporter of the plan.",
+        "ko": "그녀는 그 계획을 강력히 지지한다."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "word",
+    "term": "poll",
+    "meaning": "(명) 여론조사; (the polls) 투표소; (동) 조사하다",
+    "note": "세르비아 대선. 'go to the polls'(투표하다), 'polls close at 8'.",
+    "examples": [
+      {
+        "en": "Serbians went to the polls to choose a new president.",
+        "ko": "세르비아 국민은 새 대통령을 뽑기 위해 투표했다."
+      },
+      {
+        "en": "A new poll shows the race is tight.",
+        "ko": "새 여론조사는 접전을 보여 준다."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "word",
+    "term": "turnout",
+    "meaning": "(명) 투표율, 참가자 수",
+    "note": "'voter turnout', 'high/low turnout'. 행사 참석자 수에도 씀.",
+    "examples": [
+      {
+        "en": "Turnout was higher than expected.",
+        "ko": "투표율은 예상보다 높았다."
+      },
+      {
+        "en": "We had a great turnout at the event.",
+        "ko": "행사에 사람들이 많이 왔어."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "word",
+    "term": "stage",
+    "meaning": "(동) (시위·행사를) 벌이다, 개최하다; (명) 단계, 무대",
+    "note": "'stage a protest/comeback/attack'. 'at this stage'(현 단계에서).",
+    "examples": [
+      {
+        "en": "Thousands staged protests against the new government.",
+        "ko": "수천 명이 새 정부에 반대하는 시위를 벌였다."
+      },
+      {
+        "en": "It's too early at this stage to say.",
+        "ko": "현 단계에서 말하기엔 너무 이르다."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "phrase",
+    "term": "across the board",
+    "meaning": "전반적으로, 일괄적으로",
+    "note": "모든 부문·사람에게 똑같이 적용될 때. 'across-the-board tax cuts'(일괄 감세).",
+    "examples": [
+      {
+        "en": "Prices went up across the board.",
+        "ko": "가격이 전반적으로 올랐다."
+      },
+      {
+        "en": "The company announced across-the-board pay raises.",
+        "ko": "회사는 전 직원 일괄 임금 인상을 발표했다."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "phrase",
+    "term": "a no-go",
+    "meaning": "안 되는 일, 불가",
+    "note": "계획이 무산되거나 허락이 안 날 때. 'It's a no-go'. 'no-go zone'(출입 금지 구역).",
+    "examples": [
+      {
+        "en": "The picnic is a no-go because of the rain.",
+        "ko": "비 때문에 소풍은 무산이야."
+      },
+      {
+        "en": "I asked my boss for Friday off, but it's a no-go.",
+        "ko": "금요일 휴가 신청했는데 안 된대."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "phrase",
+    "term": "from the ground up",
+    "meaning": "처음부터, 밑바닥부터",
+    "note": "회사·프로젝트를 기초부터 새로 만들 때. 'from scratch'와 비슷.",
+    "examples": [
+      {
+        "en": "She built the company from the ground up.",
+        "ko": "그녀는 회사를 밑바닥부터 일궜다."
+      },
+      {
+        "en": "We redesigned the app from the ground up.",
+        "ko": "우리는 앱을 처음부터 다시 설계했다."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "phrase",
+    "term": "out of the loop",
+    "meaning": "소식에서 소외된, 모르는",
+    "note": "반대는 'in the loop'. 'keep someone in the loop'(계속 알려 주다).",
+    "examples": [
+      {
+        "en": "I was on vacation, so I'm out of the loop.",
+        "ko": "휴가 다녀와서 상황을 잘 몰라."
+      },
+      {
+        "en": "Sorry, I didn't mean to leave you out of the loop.",
+        "ko": "미안, 너한테만 안 알리려던 건 아니었어."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "phrase",
+    "term": "put two and two together",
+    "meaning": "앞뒤 정황을 맞춰 보다, 눈치채다",
+    "note": "주어진 단서로 결론을 추론할 때.",
+    "examples": [
+      {
+        "en": "When I saw the ring, I put two and two together.",
+        "ko": "반지를 보고 바로 눈치챘지."
+      },
+      {
+        "en": "It didn't take long to put two and two together.",
+        "ko": "정황을 맞춰 보는 데 오래 걸리지 않았어."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "phrase",
+    "term": "take it or leave it",
+    "meaning": "싫으면 말고, 이게 최종 제안이야",
+    "note": "협상 없이 최종 조건을 제시할 때.",
+    "examples": [
+      {
+        "en": "That's my final offer—take it or leave it.",
+        "ko": "이게 마지막 제안이야. 싫으면 말고."
+      },
+      {
+        "en": "The price is $50, take it or leave it.",
+        "ko": "가격은 50달러예요, 싫으시면 마세요."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "phrase",
+    "term": "think on one's feet",
+    "meaning": "순발력 있게 대처하다",
+    "note": "준비 없이 즉석에서 빠르게 판단할 때. 면접 질문 단골.",
+    "examples": [
+      {
+        "en": "Good teachers can think on their feet.",
+        "ko": "좋은 선생님은 순발력 있게 대처해."
+      },
+      {
+        "en": "The interview tested my ability to think on my feet.",
+        "ko": "그 면접은 내 순발력을 시험했어."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "phrase",
+    "term": "get the hang of ~",
+    "meaning": "~의 요령을 터득하다",
+    "note": "새로운 기술에 익숙해질 때. 'You'll get the hang of it'(곧 익숙해질 거야).",
+    "examples": [
+      {
+        "en": "Don't worry, you'll get the hang of it.",
+        "ko": "걱정 마, 곧 요령이 생길 거야."
+      },
+      {
+        "en": "It took me a week to get the hang of the new software.",
+        "ko": "새 프로그램 요령 익히는 데 일주일 걸렸어."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "phrase",
+    "term": "run its course",
+    "meaning": "자연스럽게 끝나다, 경과를 다 거치다",
+    "note": "감기·유행·관계가 저절로 지나갈 때. 'Let it run its course'.",
+    "examples": [
+      {
+        "en": "The cold just has to run its course.",
+        "ko": "감기는 그냥 지나가길 기다려야 해."
+      },
+      {
+        "en": "The trend has run its course.",
+        "ko": "그 유행은 끝물이 됐다."
+      }
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "type": "phrase",
+    "term": "in the same vein",
+    "meaning": "같은 맥락에서",
+    "note": "앞 말과 비슷한 이야기를 이어갈 때. 글·발표에서 유용.",
+    "examples": [
+      {
+        "en": "In the same vein, we should also cut travel costs.",
+        "ko": "같은 맥락에서 출장비도 줄여야 합니다."
+      },
+      {
+        "en": "Her new book is in the same vein as her first.",
+        "ko": "그녀의 새 책은 첫 책과 같은 결이다."
+      }
+    ],
+    "added": "2026-12-28"
   }
 ]
