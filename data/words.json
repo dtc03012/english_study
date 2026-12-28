@@ -31131,5 +31131,515 @@
       }
     ],
     "added": "2026-12-28"
+  },
+  {
+    "type": "idiom",
+    "term": "think outside the box",
+    "meaning": "틀에서 벗어나 생각하다, 창의적으로 생각하다",
+    "note": "회사·회의에서 아주 흔함. 너무 자주 써서 진부하게 들릴 수도 있음.",
+    "examples": [
+      {
+        "en": "We need to think outside the box to solve this.",
+        "ko": "이 문제를 풀려면 틀을 깨고 생각해야 해."
+      },
+      {
+        "en": "Her ideas are always outside the box.",
+        "ko": "그녀의 아이디어는 늘 참신해."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "idiom",
+    "term": "cross one's fingers",
+    "meaning": "행운을 빌다",
+    "note": "검지와 중지를 꼬는 제스처에서 유래. 'Fingers crossed!'(잘되길!)로 짧게도 씀.",
+    "examples": [
+      {
+        "en": "I'm crossing my fingers that I get the job.",
+        "ko": "그 일자리 붙길 빌고 있어."
+      },
+      {
+        "en": "Good luck on your exam! Fingers crossed!",
+        "ko": "시험 잘 봐! 행운을 빌어!"
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "idiom",
+    "term": "in a heartbeat",
+    "meaning": "당장, 망설임 없이",
+    "note": "기회가 오면 바로 하겠다고 강조할 때.",
+    "examples": [
+      {
+        "en": "If I could live in Hawaii, I'd move in a heartbeat.",
+        "ko": "하와이에 살 수 있다면 당장 이사 갈 거야."
+      },
+      {
+        "en": "She'd say yes in a heartbeat.",
+        "ko": "그녀는 망설임 없이 좋다고 할 거야."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "idiom",
+    "term": "hit or miss",
+    "meaning": "복불복인, 들쭉날쭉한",
+    "note": "품질이나 결과가 일정하지 않을 때. 'hit-or-miss'(형용사).",
+    "examples": [
+      {
+        "en": "The food at that place is hit or miss.",
+        "ko": "그 집 음식은 복불복이야."
+      },
+      {
+        "en": "Weather forecasts this far out are hit or miss.",
+        "ko": "이렇게 먼 날씨 예보는 들쭉날쭉해."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "idiom",
+    "term": "know the drill",
+    "meaning": "절차를 잘 알다, 늘 하던 대로 알고 있다",
+    "note": "반복되는 과정을 이미 알 때. 'You know the drill'(어떻게 하는지 알지?).",
+    "examples": [
+      {
+        "en": "You know the drill—shoes off at the door.",
+        "ko": "알지? 현관에서 신발 벗어."
+      },
+      {
+        "en": "I've flown so much I know the drill at security.",
+        "ko": "비행기를 많이 타서 보안 검색 절차는 훤해."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "idiom",
+    "term": "put a pin in it",
+    "meaning": "잠시 보류하다, 나중에 다시 얘기하자",
+    "note": "회의에서 주제를 일단 미뤄 둘 때. 캐주얼한 업무 표현.",
+    "examples": [
+      {
+        "en": "Let's put a pin in that and come back to it next week.",
+        "ko": "그건 일단 보류하고 다음 주에 다시 얘기하죠."
+      },
+      {
+        "en": "Good idea, but let's put a pin in it for now.",
+        "ko": "좋은 생각인데 지금은 잠시 미뤄 두자."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "idiom",
+    "term": "read the room",
+    "meaning": "분위기를 파악하다, 눈치를 보다",
+    "note": "그 자리 사람들의 기분·반응을 살필 때. 'He can't read the room'(눈치가 없어).",
+    "examples": [
+      {
+        "en": "Read the room—this isn't the time for jokes.",
+        "ko": "분위기 좀 봐. 지금 농담할 때가 아니야."
+      },
+      {
+        "en": "A good speaker knows how to read the room.",
+        "ko": "좋은 연사는 분위기를 파악할 줄 알아."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "idiom",
+    "term": "walk on eggshells",
+    "meaning": "살얼음판을 걷다, 눈치를 살피며 조심하다",
+    "note": "상대가 쉽게 화낼까 봐 극도로 조심할 때.",
+    "examples": [
+      {
+        "en": "Everyone walks on eggshells around the new boss.",
+        "ko": "다들 새 상사 앞에선 살얼음판을 걸어."
+      },
+      {
+        "en": "I'm tired of walking on eggshells at home.",
+        "ko": "집에서 눈치 보며 지내는 게 지쳐."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "idiom",
+    "term": "up in arms",
+    "meaning": "몹시 분개한, 들고일어난",
+    "note": "많은 사람이 화나서 항의할 때. 뉴스에서도 씀.",
+    "examples": [
+      {
+        "en": "Residents are up in arms about the new parking rules.",
+        "ko": "주민들이 새 주차 규정에 분개하고 있다."
+      },
+      {
+        "en": "Fans were up in arms over the ticket prices.",
+        "ko": "팬들은 티켓 가격에 들고일어났다."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "idiom",
+    "term": "few and far between",
+    "meaning": "아주 드문, 가뭄에 콩 나듯",
+    "note": "좋은 기회·물건이 드물 때.",
+    "examples": [
+      {
+        "en": "Good jobs in this town are few and far between.",
+        "ko": "이 동네에서 좋은 일자리는 가뭄에 콩 나듯 해."
+      },
+      {
+        "en": "Sunny days are few and far between in winter here.",
+        "ko": "여기 겨울엔 맑은 날이 아주 드물어."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "word",
+    "term": "unprovoked",
+    "meaning": "(형) 도발하지 않았는데 (일어난), 이유 없는",
+    "note": "러시아 외교부가 미국의 아바나 공격을 '불법적이고 도발 없는' 공격이라고 비난. 'an unprovoked attack'.",
+    "examples": [
+      {
+        "en": "Russia called the strikes illegal and unprovoked.",
+        "ko": "러시아는 그 공격을 불법적이고 도발 없는 공격이라고 불렀다."
+      },
+      {
+        "en": "The dog's attack was completely unprovoked.",
+        "ko": "그 개의 공격은 전혀 이유가 없었다."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "word",
+    "term": "bomb",
+    "meaning": "(명/동) 폭탄; 폭격하다",
+    "note": "트럼프가 미군기 폭탄 32발이 모두 목표를 맞혔다고 주장. 슬랭 'bomb'(망치다: I bombed the test) 주의. b는 묵음(밤).",
+    "examples": [
+      {
+        "en": "U.S. jets dropped 32 bombs on military targets.",
+        "ko": "미군 전투기들이 군사 목표물에 폭탄 32발을 투하했다."
+      },
+      {
+        "en": "I totally bombed my interview.",
+        "ko": "면접 완전히 망쳤어."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "word",
+    "term": "civilian",
+    "meaning": "(명/형) 민간인(의)",
+    "note": "'civilian casualties/homes'. 군인(military)과 대비. 레바논 민간인 주택 피격 보도.",
+    "examples": [
+      {
+        "en": "Israeli strikes hit civilian homes in Lebanon.",
+        "ko": "이스라엘 공격이 레바논의 민간인 주택을 강타했다."
+      },
+      {
+        "en": "He returned to civilian life after the army.",
+        "ko": "그는 전역 후 민간인 생활로 돌아왔다."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "word",
+    "term": "commander",
+    "meaning": "(명) 지휘관, 사령관",
+    "note": "'senior Hezbollah commander'. 'commander-in-chief'(최고 사령관, 미국 대통령).",
+    "examples": [
+      {
+        "en": "A senior Hezbollah commander was killed.",
+        "ko": "헤즈볼라 고위 지휘관이 사망했다."
+      },
+      {
+        "en": "The president is the commander-in-chief.",
+        "ko": "대통령은 군 통수권자다."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "word",
+    "term": "be barred from",
+    "meaning": "(구) ~하는 것이 금지되다",
+    "note": "하시나 전 총리가 귀국을 저지당함. 'be barred from entering/running for office'.",
+    "examples": [
+      {
+        "en": "She said she was barred from returning home.",
+        "ko": "그녀는 귀국을 저지당했다고 말했다."
+      },
+      {
+        "en": "He was barred from running for office.",
+        "ko": "그는 공직 출마가 금지됐다."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "word",
+    "term": "grim",
+    "meaning": "(형) 암울한, 엄숙한",
+    "note": "'a grim milestone'(암울한 기록), 'grim news'. ICE 구금 중 사망 33명으로 올해 최고.",
+    "examples": [
+      {
+        "en": "The deaths brought the total to a grim high of 33.",
+        "ko": "그 사망으로 총계가 33명이라는 암울한 기록이 됐다."
+      },
+      {
+        "en": "The doctor's face was grim.",
+        "ko": "의사의 표정이 어두웠다."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "word",
+    "term": "slip",
+    "meaning": "(동) (가격이) 소폭 하락하다; 미끄러지다",
+    "note": "'Gold slipped $35'. 'fall/drop'보다 소폭. 'slip up'(실수하다).",
+    "examples": [
+      {
+        "en": "Gold slipped about $35 an ounce.",
+        "ko": "금값이 온스당 약 35달러 하락했다."
+      },
+      {
+        "en": "Be careful not to slip on the ice.",
+        "ko": "빙판에서 미끄러지지 않게 조심해."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "word",
+    "term": "ounce",
+    "meaning": "(명) 온스 (약 28그램)",
+    "note": "금값 단위 'per ounce'(트로이온스). 'an ounce of ~'(아주 조금의 ~): not an ounce of truth.",
+    "examples": [
+      {
+        "en": "Gold traded around $3,612 an ounce.",
+        "ko": "금은 온스당 약 3,612달러에 거래됐다."
+      },
+      {
+        "en": "There's not an ounce of truth in that story.",
+        "ko": "그 얘기엔 진실이 눈곱만큼도 없어."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "word",
+    "term": "firm",
+    "meaning": "(형) 단호한, 확고한; (명) 회사",
+    "note": "'take a firm hand'(단호하게 대처하다), 'a firm offer'. 명사로 'law firm'(법률 회사).",
+    "examples": [
+      {
+        "en": "The prime minister vowed to take a firm hand against violence.",
+        "ko": "총리는 폭력에 단호하게 대처하겠다고 다짐했다."
+      },
+      {
+        "en": "She works at a law firm downtown.",
+        "ko": "그녀는 시내 법률 회사에서 일한다."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "word",
+    "term": "senior",
+    "meaning": "(형) 고위의, 선임의; (명) 노인, 졸업반",
+    "note": "'senior official/commander', 'senior citizens'(노인), 고등학교·대학 '4학년'.",
+    "examples": [
+      {
+        "en": "A senior official said no further strikes are planned.",
+        "ko": "고위 관리는 추가 공격 계획이 없다고 말했다."
+      },
+      {
+        "en": "Senior citizens get a discount.",
+        "ko": "노인은 할인을 받는다."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "phrase",
+    "term": "get a grip",
+    "meaning": "정신 차려, 진정해",
+    "note": "당황하거나 감정적인 사람에게. 'Get a grip on yourself'. 다소 직설적.",
+    "examples": [
+      {
+        "en": "Get a grip! It's just a small scratch.",
+        "ko": "정신 차려! 그냥 작은 긁힌 상처야."
+      },
+      {
+        "en": "I need to get a grip on my spending.",
+        "ko": "지출을 좀 통제해야겠어."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "phrase",
+    "term": "hang tight",
+    "meaning": "잠깐 기다려, 조금만 버텨",
+    "note": "'sit tight'과 비슷. 고객센터·업무에서 '잠시만요'.",
+    "examples": [
+      {
+        "en": "Hang tight, I'll be right back.",
+        "ko": "잠깐만 기다려, 금방 올게."
+      },
+      {
+        "en": "Hang tight—we're working on the issue.",
+        "ko": "조금만 기다려 주세요. 문제 해결 중입니다."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "phrase",
+    "term": "no hard feelings",
+    "meaning": "악감정 없어, 서운해하지 마",
+    "note": "다툼이나 거절 후 관계를 좋게 마무리할 때.",
+    "examples": [
+      {
+        "en": "I chose the other candidate, but no hard feelings, okay?",
+        "ko": "다른 지원자를 뽑았는데, 서운해하지 마."
+      },
+      {
+        "en": "No hard feelings. We're still friends.",
+        "ko": "악감정 없어. 우린 여전히 친구야."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "phrase",
+    "term": "on the spot",
+    "meaning": "그 자리에서, 즉석에서",
+    "note": "'put someone on the spot'(곤란한 질문으로 난처하게 만들다).",
+    "examples": [
+      {
+        "en": "They offered me the job on the spot.",
+        "ko": "그 자리에서 바로 채용 제안을 받았어."
+      },
+      {
+        "en": "Sorry to put you on the spot.",
+        "ko": "곤란하게 해서 미안."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "phrase",
+    "term": "ride it out",
+    "meaning": "(어려움을) 버텨 내다",
+    "note": "폭풍·불황·힘든 시기가 지나갈 때까지 견딜 때.",
+    "examples": [
+      {
+        "en": "We'll just have to ride out the storm.",
+        "ko": "폭풍이 지나갈 때까지 버텨야겠어."
+      },
+      {
+        "en": "Many investors decided to ride it out.",
+        "ko": "많은 투자자가 버티기로 했다."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "phrase",
+    "term": "shake things up",
+    "meaning": "변화를 주다, 판을 흔들다",
+    "note": "침체된 상황에 새로움을 불어넣을 때.",
+    "examples": [
+      {
+        "en": "The new CEO wants to shake things up.",
+        "ko": "새 CEO는 판을 바꾸고 싶어 해."
+      },
+      {
+        "en": "Let's shake things up and try a new restaurant.",
+        "ko": "분위기 바꿔서 새 식당 가 보자."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "phrase",
+    "term": "get to the bottom of ~",
+    "meaning": "~의 진상을 밝히다",
+    "note": "원인을 끝까지 파헤칠 때. 'We'll get to the bottom of this'.",
+    "examples": [
+      {
+        "en": "We need to get to the bottom of this problem.",
+        "ko": "이 문제의 원인을 끝까지 밝혀야 해."
+      },
+      {
+        "en": "Police vowed to get to the bottom of the case.",
+        "ko": "경찰은 사건의 진상을 밝히겠다고 다짐했다."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "phrase",
+    "term": "keep tabs on ~",
+    "meaning": "~을 계속 지켜보다, 동향을 파악하다",
+    "note": "'keep track of'와 비슷하지만 사람·상황 감시 뉘앙스.",
+    "examples": [
+      {
+        "en": "I keep tabs on the news every morning.",
+        "ko": "매일 아침 뉴스를 챙겨 봐."
+      },
+      {
+        "en": "Parents should keep tabs on their kids' screen time.",
+        "ko": "부모는 아이들의 화면 사용 시간을 지켜봐야 해."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "phrase",
+    "term": "down the road",
+    "meaning": "나중에, 앞으로",
+    "note": "'down the line'도 같음. 'a few years down the road'(몇 년 후).",
+    "examples": [
+      {
+        "en": "We might expand the business down the road.",
+        "ko": "나중에 사업을 확장할 수도 있어."
+      },
+      {
+        "en": "A few years down the road, you'll thank me.",
+        "ko": "몇 년 후엔 나한테 고마워할 거야."
+      }
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "type": "phrase",
+    "term": "make do with ~",
+    "meaning": "~으로 그럭저럭 때우다",
+    "note": "부족하지만 있는 걸로 버틸 때.",
+    "examples": [
+      {
+        "en": "We don't have milk, so we'll make do with water.",
+        "ko": "우유가 없어서 물로 대신할게."
+      },
+      {
+        "en": "They had to make do with a small budget.",
+        "ko": "그들은 적은 예산으로 버텨야 했다."
+      }
+    ],
+    "added": "2026-12-29"
   }
 ]
