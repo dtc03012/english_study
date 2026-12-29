@@ -31641,5 +31641,515 @@
       }
     ],
     "added": "2026-12-29"
+  },
+  {
+    "type": "idiom",
+    "term": "bite one's tongue",
+    "meaning": "말을 꾹 참다",
+    "note": "하고 싶은 말이 있지만 분란을 피하려고 참을 때.",
+    "examples": [
+      {
+        "en": "I wanted to argue, but I bit my tongue.",
+        "ko": "반박하고 싶었지만 꾹 참았어."
+      },
+      {
+        "en": "Sometimes you have to bite your tongue at family dinners.",
+        "ko": "가족 식사 자리에선 가끔 말을 참아야 해."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "idiom",
+    "term": "blow one's mind",
+    "meaning": "~을 깜짝 놀라게 하다, 충격을 주다",
+    "note": "아주 놀랍거나 감동적일 때. 'mind-blowing'(놀라운).",
+    "examples": [
+      {
+        "en": "The ending of the movie blew my mind.",
+        "ko": "영화 결말에 완전 충격받았어."
+      },
+      {
+        "en": "The view from the top was mind-blowing.",
+        "ko": "정상에서 본 경치는 어마어마했어."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "idiom",
+    "term": "change one's tune",
+    "meaning": "태도를 바꾸다, 말을 바꾸다",
+    "note": "상황이 바뀌자 의견을 뒤집을 때. 다소 비꼬는 뉘앙스.",
+    "examples": [
+      {
+        "en": "He hated the idea, but he changed his tune when he saw the profits.",
+        "ko": "그는 그 아이디어를 싫어했는데 수익을 보자 말을 바꿨어."
+      },
+      {
+        "en": "Lawmakers changed their tune after the strikes.",
+        "ko": "공격 이후 의원들은 태도를 바꿨다."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "idiom",
+    "term": "come clean",
+    "meaning": "사실대로 털어놓다, 자백하다",
+    "note": "숨기던 일을 고백할 때. 'come clean about ~'.",
+    "examples": [
+      {
+        "en": "It's time to come clean about what happened.",
+        "ko": "무슨 일이 있었는지 이제 사실대로 말할 때야."
+      },
+      {
+        "en": "She finally came clean and admitted she broke it.",
+        "ko": "그녀는 결국 자기가 깨뜨렸다고 털어놨어."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "idiom",
+    "term": "drag one's feet",
+    "meaning": "질질 끌다, 늑장 부리다",
+    "note": "하기 싫어서 일부러 늦출 때. 정부·기관 비판에도 자주.",
+    "examples": [
+      {
+        "en": "The city has been dragging its feet on fixing the road.",
+        "ko": "시는 도로 보수를 질질 끌고 있다."
+      },
+      {
+        "en": "Stop dragging your feet and finish your homework.",
+        "ko": "늑장 그만 부리고 숙제 끝내."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "idiom",
+    "term": "let one's hair down",
+    "meaning": "긴장을 풀고 편하게 놀다",
+    "note": "평소 격식을 내려놓고 즐길 때. 연말 파티 분위기.",
+    "examples": [
+      {
+        "en": "New Year's Eve is a night to let your hair down.",
+        "ko": "새해 전날 밤은 긴장 풀고 노는 날이야."
+      },
+      {
+        "en": "It's nice to see the boss let her hair down at the party.",
+        "ko": "파티에서 상사가 편하게 노는 모습을 보니 좋네."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "idiom",
+    "term": "put one's foot down",
+    "meaning": "단호하게 반대하다, 강경하게 나오다",
+    "note": "더는 허락하지 않겠다고 선을 그을 때.",
+    "examples": [
+      {
+        "en": "My mom put her foot down about staying out late.",
+        "ko": "엄마가 늦게 들어오는 거 절대 안 된다고 단호하게 말씀하셨어."
+      },
+      {
+        "en": "The manager finally put her foot down on remote work.",
+        "ko": "매니저가 결국 재택근무에 선을 그었어."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "idiom",
+    "term": "stick one's neck out",
+    "meaning": "위험을 무릅쓰다, 총대를 메다",
+    "note": "남을 위해 또는 의견을 내기 위해 위험을 감수할 때.",
+    "examples": [
+      {
+        "en": "She stuck her neck out to defend me.",
+        "ko": "그녀는 나를 변호하려고 위험을 무릅썼어."
+      },
+      {
+        "en": "I'm not going to stick my neck out for him again.",
+        "ko": "걔 때문에 다시는 총대 안 멜 거야."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "idiom",
+    "term": "in the heat of the moment",
+    "meaning": "순간 욱해서, 홧김에",
+    "note": "흥분한 상태에서 생각 없이 한 말이나 행동.",
+    "examples": [
+      {
+        "en": "I said things I didn't mean in the heat of the moment.",
+        "ko": "홧김에 본심이 아닌 말을 했어."
+      },
+      {
+        "en": "It was a decision made in the heat of the moment.",
+        "ko": "그건 순간적인 감정으로 내린 결정이었어."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "idiom",
+    "term": "weather the storm",
+    "meaning": "난관을 헤쳐 나가다, 위기를 견디다",
+    "note": "어려운 시기를 무사히 넘길 때. 경제 뉴스 단골.",
+    "examples": [
+      {
+        "en": "The company managed to weather the storm.",
+        "ko": "회사는 위기를 그럭저럭 헤쳐 나갔다."
+      },
+      {
+        "en": "We'll weather this storm together.",
+        "ko": "우리 함께 이 난관을 이겨 내자."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "word",
+    "term": "solidarity",
+    "meaning": "(명) 연대, 결속",
+    "note": "전 세계 수십 개 도시에서 쿠바와 연대하는 시위. 'in solidarity with ~'.",
+    "examples": [
+      {
+        "en": "Protesters marched in solidarity with Cuba.",
+        "ko": "시위대는 쿠바와의 연대를 표하며 행진했다."
+      },
+      {
+        "en": "Workers showed solidarity with the striking nurses.",
+        "ko": "노동자들은 파업 중인 간호사들과 연대했다."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "word",
+    "term": "imminent",
+    "meaning": "(형) 임박한, 곧 닥칠",
+    "note": "'imminent attack/threat/danger'. 트럼프가 정보상 임박한 공격 징후는 없었다고 언급.",
+    "examples": [
+      {
+        "en": "Intelligence did not indicate an imminent attack.",
+        "ko": "정보에 따르면 임박한 공격 징후는 없었다."
+      },
+      {
+        "en": "Residents were warned of imminent flooding.",
+        "ko": "주민들에게 임박한 홍수 경보가 내려졌다."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "word",
+    "term": "executive order",
+    "meaning": "(명) 행정명령",
+    "note": "미국 대통령이 의회 없이 내리는 명령. 'sign/issue an executive order'.",
+    "examples": [
+      {
+        "en": "The president issued a new executive order on food assistance.",
+        "ko": "대통령은 식량 지원에 관한 새 행정명령을 발표했다."
+      },
+      {
+        "en": "The executive order was challenged in court.",
+        "ko": "그 행정명령은 법정 다툼에 휘말렸다."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "word",
+    "term": "low-income",
+    "meaning": "(형) 저소득의",
+    "note": "'low-income families/households'. 반대 'high-income'. 'middle-class'도 함께.",
+    "examples": [
+      {
+        "en": "The order makes it harder for low-income people to get food aid.",
+        "ko": "그 명령으로 저소득층이 식량 지원을 받기가 더 어려워진다."
+      },
+      {
+        "en": "The program helps low-income students pay for college.",
+        "ko": "그 프로그램은 저소득층 학생의 대학 학비를 돕는다."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "word",
+    "term": "crude",
+    "meaning": "(명/형) 원유; 조잡한, 상스러운",
+    "note": "'Brent crude'(브렌트유), 'crude oil'. 형용사로 'a crude joke'(상스러운 농담).",
+    "examples": [
+      {
+        "en": "Brent crude rose above $91 a barrel.",
+        "ko": "브렌트유가 배럴당 91달러를 넘었다."
+      },
+      {
+        "en": "That was a crude joke.",
+        "ko": "그건 상스러운 농담이었어."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "word",
+    "term": "barrel",
+    "meaning": "(명) 배럴, 통",
+    "note": "유가 단위 'per barrel'. 'over a barrel'(꼼짝 못 하는 처지)이라는 관용 표현도.",
+    "examples": [
+      {
+        "en": "Oil prices jumped to $91 a barrel.",
+        "ko": "유가가 배럴당 91달러로 뛰었다."
+      },
+      {
+        "en": "They've got us over a barrel—we have to accept.",
+        "ko": "우리가 꼼짝 못 하는 처지라 받아들일 수밖에 없어."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "word",
+    "term": "bomb cyclone",
+    "meaning": "(명) 폭탄 저기압",
+    "note": "기압이 24시간 안에 급격히 떨어지는 강력한 겨울 폭풍. 동부 해안을 강타.",
+    "examples": [
+      {
+        "en": "A deadly bomb cyclone slammed the East Coast.",
+        "ko": "치명적인 폭탄 저기압이 동부 해안을 강타했다."
+      },
+      {
+        "en": "Forecasters warned the storm could become a bomb cyclone.",
+        "ko": "기상 예보관들은 그 폭풍이 폭탄 저기압이 될 수 있다고 경고했다."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "word",
+    "term": "slam",
+    "meaning": "(동) 강타하다; 혹평하다; 쾅 닫다",
+    "note": "헤드라인 단골: 'storm slams coast', 'critics slam the plan'(혹평). 'slam the door'.",
+    "examples": [
+      {
+        "en": "The storm slammed the coast overnight.",
+        "ko": "폭풍이 밤사이 해안을 강타했다."
+      },
+      {
+        "en": "Critics slammed the new policy.",
+        "ko": "비판론자들은 새 정책을 혹평했다."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "word",
+    "term": "motorist",
+    "meaning": "(명) 운전자",
+    "note": "뉴스에서 'driver' 대신 쓰는 격식 있는 말. 유타 운전자 휘발유세 인상.",
+    "examples": [
+      {
+        "en": "Motorists will pay more in gas taxes starting Friday.",
+        "ko": "운전자들은 금요일부터 휘발유세를 더 내게 된다."
+      },
+      {
+        "en": "Police warned motorists to avoid the icy roads.",
+        "ko": "경찰은 운전자들에게 빙판길을 피하라고 경고했다."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "word",
+    "term": "demand answers",
+    "meaning": "(구) 해명을 요구하다",
+    "note": "의원들이 쿠바 공습에 대한 해명 요구. 'demand an explanation/accountability'.",
+    "examples": [
+      {
+        "en": "Lawmakers demand answers on the Cuba strikes.",
+        "ko": "의원들이 쿠바 공습에 대한 해명을 요구하고 있다."
+      },
+      {
+        "en": "Families are demanding answers after the crash.",
+        "ko": "사고 후 유족들이 해명을 요구하고 있다."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "phrase",
+    "term": "ahead of time",
+    "meaning": "미리, 사전에",
+    "note": "'in advance'와 같음. 'Book ahead of time'.",
+    "examples": [
+      {
+        "en": "Let me know ahead of time if you can't come.",
+        "ko": "못 오면 미리 알려 줘."
+      },
+      {
+        "en": "We prepared everything ahead of time.",
+        "ko": "우리는 모든 걸 미리 준비했어."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "phrase",
+    "term": "around the clock",
+    "meaning": "24시간 내내, 밤낮없이",
+    "note": "'work around the clock'. 형용사 'round-the-clock care'.",
+    "examples": [
+      {
+        "en": "Crews are working around the clock to restore power.",
+        "ko": "작업자들이 전기를 복구하려 밤낮없이 일하고 있다."
+      },
+      {
+        "en": "The store is open around the clock.",
+        "ko": "그 가게는 24시간 영업해."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "phrase",
+    "term": "bring ~ to the table",
+    "meaning": "~을 기여하다, (능력·자원을) 제공하다",
+    "note": "면접·협상에서 '네가 뭘 줄 수 있어?' 'What do you bring to the table?'.",
+    "examples": [
+      {
+        "en": "What skills do you bring to the table?",
+        "ko": "어떤 능력을 기여할 수 있나요?"
+      },
+      {
+        "en": "Each partner brings something different to the table.",
+        "ko": "파트너마다 기여하는 바가 달라."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "phrase",
+    "term": "by the same token",
+    "meaning": "같은 이유로, 마찬가지로",
+    "note": "앞 논리를 다른 경우에도 적용할 때. 격식 있는 연결어.",
+    "examples": [
+      {
+        "en": "He's strict, but by the same token, he's fair.",
+        "ko": "그는 엄격하지만, 같은 이유로 공정하기도 해."
+      },
+      {
+        "en": "If you get credit for success, by the same token, you take blame for failure.",
+        "ko": "성공의 공을 가져간다면 마찬가지로 실패의 책임도 져야지."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "phrase",
+    "term": "fill someone in (on ~)",
+    "meaning": "~에게 (상황을) 알려 주다",
+    "note": "놓친 정보를 알려 줄 때. 'Can you fill me in?'(무슨 일인지 알려 줄래?).",
+    "examples": [
+      {
+        "en": "I missed the meeting. Can you fill me in?",
+        "ko": "회의 놓쳤는데 무슨 얘기 했는지 알려 줄래?"
+      },
+      {
+        "en": "I'll fill you in on the details later.",
+        "ko": "자세한 건 나중에 알려 줄게."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "phrase",
+    "term": "get carried away",
+    "meaning": "(흥분해서) 도를 넘다, 정신없이 빠지다",
+    "note": "신나서 지나치게 할 때. 'Don't get carried away'.",
+    "examples": [
+      {
+        "en": "I got carried away and bought too many gifts.",
+        "ko": "신나서 선물을 너무 많이 샀어."
+      },
+      {
+        "en": "Let's not get carried away—it's just one good review.",
+        "ko": "너무 들뜨지 말자. 좋은 리뷰 하나일 뿐이야."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "phrase",
+    "term": "have a say (in ~)",
+    "meaning": "~에 발언권이 있다",
+    "note": "결정에 의견을 낼 권리. 'I want a say in this'.",
+    "examples": [
+      {
+        "en": "Employees should have a say in the decision.",
+        "ko": "직원들도 그 결정에 발언권이 있어야 해."
+      },
+      {
+        "en": "Do I get a say in where we go?",
+        "ko": "어디 갈지 나도 의견 낼 수 있어?"
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "phrase",
+    "term": "lose sleep over ~",
+    "meaning": "~을 걱정하느라 잠을 못 자다",
+    "note": "주로 부정문 'Don't lose sleep over it'(그렇게까지 걱정하지 마).",
+    "examples": [
+      {
+        "en": "Don't lose sleep over one bad grade.",
+        "ko": "성적 하나 때문에 잠 못 자지 마."
+      },
+      {
+        "en": "I'm not losing any sleep over it.",
+        "ko": "난 그거 전혀 신경 안 써."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "phrase",
+    "term": "miss the point",
+    "meaning": "요점을 놓치다, 핵심을 못 짚다",
+    "note": "'You're missing the point'(핵심은 그게 아니야).",
+    "examples": [
+      {
+        "en": "You're missing the point. It's not about money.",
+        "ko": "핵심을 못 짚고 있어. 돈 문제가 아니야."
+      },
+      {
+        "en": "Critics say the report misses the point.",
+        "ko": "비판론자들은 그 보고서가 핵심을 놓쳤다고 말한다."
+      }
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "type": "phrase",
+    "term": "move the needle",
+    "meaning": "눈에 띄는 변화를 일으키다",
+    "note": "작은 노력으로는 결과가 안 바뀐다는 맥락에서. 'It won't move the needle'. 업무·마케팅 단골.",
+    "examples": [
+      {
+        "en": "One small ad won't move the needle.",
+        "ko": "작은 광고 하나로는 큰 변화가 없을 거야."
+      },
+      {
+        "en": "We need ideas that actually move the needle.",
+        "ko": "실제로 성과를 바꿀 아이디어가 필요해."
+      }
+    ],
+    "added": "2026-12-30"
   }
 ]
