@@ -32151,5 +32151,515 @@
       }
     ],
     "added": "2026-12-30"
+  },
+  {
+    "type": "idiom",
+    "term": "the sky's the limit",
+    "meaning": "한계는 없다, 무엇이든 가능하다",
+    "note": "가능성이 무한하다고 격려할 때. 새해 덕담으로 좋음.",
+    "examples": [
+      {
+        "en": "With your talent, the sky's the limit.",
+        "ko": "네 재능이면 못 할 게 없어."
+      },
+      {
+        "en": "In the new year, the sky's the limit!",
+        "ko": "새해엔 무엇이든 가능해!"
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "idiom",
+    "term": "seize the day",
+    "meaning": "오늘을 즐겨라, 지금 이 순간을 잡아라",
+    "note": "라틴어 'carpe diem'의 영어 표현. 기회를 미루지 말라는 뜻.",
+    "examples": [
+      {
+        "en": "Life is short. Seize the day!",
+        "ko": "인생은 짧아. 오늘을 즐겨!"
+      },
+      {
+        "en": "Stop waiting for the perfect moment and seize the day.",
+        "ko": "완벽한 때를 기다리지 말고 지금 잡아."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "idiom",
+    "term": "good riddance",
+    "meaning": "시원하다, 잘 가라(없어져서 속 시원하다)",
+    "note": "싫은 것이 사라질 때. 'Good riddance to 2026!'처럼 힘들었던 해를 보낼 때도 씀. 사람에게 쓰면 무례할 수 있음.",
+    "examples": [
+      {
+        "en": "Good riddance to this terrible year!",
+        "ko": "이 끔찍했던 한 해, 속 시원히 잘 가라!"
+      },
+      {
+        "en": "The old printer finally broke. Good riddance!",
+        "ko": "낡은 프린터가 드디어 고장 났어. 속 시원하다!"
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "idiom",
+    "term": "end on a high note",
+    "meaning": "좋게 마무리하다, 유종의 미를 거두다",
+    "note": "좋은 일로 끝낼 때. 'finish on a high note'도 같음.",
+    "examples": [
+      {
+        "en": "Let's end the year on a high note.",
+        "ko": "한 해를 좋게 마무리하자."
+      },
+      {
+        "en": "The team ended the season on a high note with a big win.",
+        "ko": "그 팀은 큰 승리로 시즌을 기분 좋게 마쳤다."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "idiom",
+    "term": "live and learn",
+    "meaning": "살면서 배우는 거지, 이것도 경험이야",
+    "note": "실수 후 교훈을 얻었을 때 담담하게 하는 말.",
+    "examples": [
+      {
+        "en": "I paid too much for it, but live and learn.",
+        "ko": "너무 비싸게 샀지만 이것도 경험이지."
+      },
+      {
+        "en": "Live and learn—next time I'll read the contract.",
+        "ko": "이번에 배웠어. 다음엔 계약서를 꼭 읽을 거야."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "idiom",
+    "term": "pull through",
+    "meaning": "(병·위기를) 이겨 내다, 회복하다",
+    "note": "수술·사고·어려운 시기를 무사히 넘길 때.",
+    "examples": [
+      {
+        "en": "The doctors say he's going to pull through.",
+        "ko": "의사들은 그가 이겨 낼 거라고 말해."
+      },
+      {
+        "en": "It was a tough year, but we pulled through.",
+        "ko": "힘든 한 해였지만 우리는 잘 버텨 냈어."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "idiom",
+    "term": "raise eyebrows",
+    "meaning": "눈살을 찌푸리게 하다, 의아하게 만들다",
+    "note": "놀라움·못마땅함을 불러일으킬 때. 뉴스에서 'The move raised eyebrows'.",
+    "examples": [
+      {
+        "en": "His comments raised a few eyebrows.",
+        "ko": "그의 발언은 몇몇 사람을 의아하게 만들었다."
+      },
+      {
+        "en": "The huge bonus raised eyebrows among shareholders.",
+        "ko": "거액의 보너스는 주주들의 눈살을 찌푸리게 했다."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "idiom",
+    "term": "take the edge off",
+    "meaning": "(고통·긴장을) 누그러뜨리다",
+    "note": "배고픔·스트레스·추위를 조금 덜어 줄 때.",
+    "examples": [
+      {
+        "en": "A snack will take the edge off until dinner.",
+        "ko": "저녁 전까지 간식으로 허기 좀 달래."
+      },
+      {
+        "en": "A hot drink took the edge off the cold.",
+        "ko": "따뜻한 음료가 추위를 좀 누그러뜨렸어."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "idiom",
+    "term": "hold one's own",
+    "meaning": "밀리지 않다, 제 몫을 해내다",
+    "note": "강한 상대나 어려운 상황에서도 버틸 때.",
+    "examples": [
+      {
+        "en": "She held her own against much older players.",
+        "ko": "그녀는 훨씬 나이 많은 선수들 사이에서도 밀리지 않았어."
+      },
+      {
+        "en": "The economy held its own despite the storm.",
+        "ko": "폭풍에도 경제는 선방했다."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "idiom",
+    "term": "one for the books",
+    "meaning": "기록에 남을 만한 일, 잊지 못할 일",
+    "note": "아주 특별하거나 놀라운 일. 'That was one for the books!'",
+    "examples": [
+      {
+        "en": "This year was one for the books.",
+        "ko": "올해는 잊지 못할 한 해였어."
+      },
+      {
+        "en": "That snowstorm was one for the books.",
+        "ko": "그 눈폭풍은 기록적이었어."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "word",
+    "term": "shipyard",
+    "meaning": "(명) 조선소",
+    "note": "미군이 아바나의 조선소를 공격. 'naval shipyard'.",
+    "examples": [
+      {
+        "en": "U.S. forces struck a shipyard in Havana.",
+        "ko": "미군은 아바나의 조선소를 공격했다."
+      },
+      {
+        "en": "The shipyard employs thousands of workers.",
+        "ko": "그 조선소는 수천 명을 고용한다."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "word",
+    "term": "war powers",
+    "meaning": "(명) 전쟁 권한",
+    "note": "미국 대통령의 군사 행동 권한. 'War Powers Resolution'에 따라 의회에 통보. 'war powers notification'.",
+    "examples": [
+      {
+        "en": "The White House sent a war powers notification to Congress.",
+        "ko": "백악관은 의회에 전쟁 권한 통보를 보냈다."
+      },
+      {
+        "en": "Lawmakers want to limit the president's war powers.",
+        "ko": "의원들은 대통령의 전쟁 권한을 제한하고 싶어 한다."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "word",
+    "term": "patience",
+    "meaning": "(명) 인내심",
+    "note": "'Our patience is not unlimited'(인내심에 한계가 있다)는 외교적 경고. 'run out of patience', 'lose patience'.",
+    "examples": [
+      {
+        "en": "The president said U.S. patience is not unlimited.",
+        "ko": "대통령은 미국의 인내심에 한계가 있다고 말했다."
+      },
+      {
+        "en": "I'm running out of patience.",
+        "ko": "나 인내심이 바닥나고 있어."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "word",
+    "term": "coup",
+    "meaning": "(명) 쿠데타; 대성공",
+    "note": "'coup plot'(쿠데타 음모). p는 묵음(쿠). 'a major coup'(큰 성공)이라는 뜻도.",
+    "examples": [
+      {
+        "en": "He was sentenced to 27 years for a coup plot.",
+        "ko": "그는 쿠데타 음모로 27년형을 선고받았다."
+      },
+      {
+        "en": "Signing the star player was a major coup.",
+        "ko": "그 스타 선수를 영입한 건 대성공이었다."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "word",
+    "term": "flood risk",
+    "meaning": "(명) 홍수 위험",
+    "note": "LA에 이례적인 최고 단계(Level 4) 홍수 위험 예보. 'high flood risk', 'flood risk area'.",
+    "examples": [
+      {
+        "en": "A rare Level 4 flood risk covers Los Angeles on New Year's Day.",
+        "ko": "새해 첫날 LA에 이례적인 4단계 홍수 위험이 예보됐다."
+      },
+      {
+        "en": "Homes in flood risk areas need special insurance.",
+        "ko": "홍수 위험 지역의 주택은 별도 보험이 필요하다."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "word",
+    "term": "cryptocurrency",
+    "meaning": "(명) 암호화폐",
+    "note": "줄여서 'crypto'. 북한이 올해 암호화폐 70억 달러를 훔쳤다고 한국 측 발표.",
+    "examples": [
+      {
+        "en": "North Korea reportedly stole $7 billion in cryptocurrency.",
+        "ko": "북한이 암호화폐 70억 달러를 훔친 것으로 알려졌다."
+      },
+      {
+        "en": "He invested his savings in crypto.",
+        "ko": "그는 저축을 암호화폐에 투자했다."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "word",
+    "term": "war-torn",
+    "meaning": "(형) 전쟁으로 피폐해진",
+    "note": "'war-torn country/region'. 전 관타나모 수감자들의 예멘 추방 보도.",
+    "examples": [
+      {
+        "en": "Former detainees face deportation to war-torn Yemen.",
+        "ko": "전 수감자들은 전쟁으로 피폐해진 예멘으로 추방될 처지다."
+      },
+      {
+        "en": "Aid groups are struggling to reach the war-torn region.",
+        "ko": "구호 단체들은 전쟁으로 황폐해진 지역에 접근하는 데 애를 먹고 있다."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "word",
+    "term": "shipment",
+    "meaning": "(명) 수송품, 선적, 배송",
+    "note": "이스라엘이 헤즈볼라행 무기 수송품을 공격. 'weapons shipment', 택배 '배송'도.",
+    "examples": [
+      {
+        "en": "Israel struck a weapons shipment bound for Hezbollah.",
+        "ko": "이스라엘은 헤즈볼라로 향하던 무기 수송품을 공격했다."
+      },
+      {
+        "en": "Your shipment is on its way.",
+        "ko": "주문하신 상품이 배송 중입니다."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "word",
+    "term": "early access",
+    "meaning": "(명) 얼리 액세스, 우선 이용",
+    "note": "유료 사전 공개. 판사가 트루스 소셜 게시물 유료 우선 공개가 위헌 소지가 있다고 판단. 게임·앱 용어로도 흔함.",
+    "examples": [
+      {
+        "en": "A judge ruled the paid early access was likely unconstitutional.",
+        "ko": "판사는 유료 우선 공개가 위헌일 가능성이 높다고 판단했다."
+      },
+      {
+        "en": "Subscribers get early access to new features.",
+        "ko": "구독자는 새 기능을 먼저 이용할 수 있다."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "word",
+    "term": "notification",
+    "meaning": "(명) 통보, 알림",
+    "note": "'push notification'(앱 알림), 'formal notification'. 동사 notify.",
+    "examples": [
+      {
+        "en": "Congress received a formal notification of the strikes.",
+        "ko": "의회는 공습에 대한 공식 통보를 받았다."
+      },
+      {
+        "en": "Turn off notifications so you can focus.",
+        "ko": "집중하려면 알림을 꺼."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "phrase",
+    "term": "Happy New Year",
+    "meaning": "새해 복 많이 받으세요",
+    "note": "대답은 'Happy New Year to you too!' 또는 'You too!'. 연말 카드: 'Wishing you a happy New Year'.",
+    "examples": [
+      {
+        "en": "Happy New Year! — Happy New Year to you too!",
+        "ko": "새해 복 많이 받아! — 너도!"
+      },
+      {
+        "en": "Wishing you a happy and healthy New Year.",
+        "ko": "행복하고 건강한 새해 되길 바라."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "phrase",
+    "term": "count down (to ~)",
+    "meaning": "(~까지) 카운트다운하다, 손꼽아 기다리다",
+    "note": "새해 자정 카운트다운. 명사 'countdown'. 'counting down the days'(날짜를 손꼽다).",
+    "examples": [
+      {
+        "en": "Everyone counted down to midnight.",
+        "ko": "모두가 자정까지 카운트다운했어."
+      },
+      {
+        "en": "I'm counting down the days until my vacation.",
+        "ko": "휴가까지 날짜를 손꼽아 기다리고 있어."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "phrase",
+    "term": "all the best",
+    "meaning": "잘되길 바라, 행운을 빌어",
+    "note": "작별·연말 인사나 이메일 맺음말로 많이 씀.",
+    "examples": [
+      {
+        "en": "All the best in the new year!",
+        "ko": "새해에 좋은 일만 가득하길!"
+      },
+      {
+        "en": "Thanks for everything. All the best, Jane.",
+        "ko": "여러모로 고마웠어요. 행운을 빌며, 제인."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "phrase",
+    "term": "bring it on",
+    "meaning": "덤벼, 얼마든지 와라",
+    "note": "도전을 자신 있게 받아들일 때. 새해 각오로도.",
+    "examples": [
+      {
+        "en": "2027? Bring it on!",
+        "ko": "2027년? 얼마든지 와라!"
+      },
+      {
+        "en": "A harder test? Bring it on.",
+        "ko": "더 어려운 시험? 덤벼 봐."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "phrase",
+    "term": "make it count",
+    "meaning": "의미 있게 만들다, 헛되지 않게 하다",
+    "note": "주어진 기회·시간을 소중히 쓰라는 격려.",
+    "examples": [
+      {
+        "en": "You only get one chance, so make it count.",
+        "ko": "기회는 한 번뿐이니 헛되지 않게 해."
+      },
+      {
+        "en": "Let's make this year count.",
+        "ko": "올해는 의미 있게 보내자."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "phrase",
+    "term": "one day at a time",
+    "meaning": "하루하루, 한 번에 하루씩",
+    "note": "조급해하지 말고 천천히 해 나가자고 할 때.",
+    "examples": [
+      {
+        "en": "Recovery takes time. Just take it one day at a time.",
+        "ko": "회복엔 시간이 걸려. 하루하루 해 나가자."
+      },
+      {
+        "en": "I'm learning English one day at a time.",
+        "ko": "영어를 하루하루 꾸준히 배우고 있어."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "phrase",
+    "term": "little by little",
+    "meaning": "조금씩, 점차",
+    "note": "'step by step'과 비슷. 꾸준한 변화를 말할 때.",
+    "examples": [
+      {
+        "en": "Little by little, my English is improving.",
+        "ko": "조금씩 영어 실력이 늘고 있어."
+      },
+      {
+        "en": "Save little by little, and it adds up.",
+        "ko": "조금씩 모으면 쌓여."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "phrase",
+    "term": "see you next year",
+    "meaning": "내년에 봐",
+    "note": "연말 마지막 만남에서 장난스럽게 하는 인사(며칠 뒤에 볼 사이여도).",
+    "examples": [
+      {
+        "en": "Bye! See you next year!",
+        "ko": "안녕! 내년에 봐!"
+      },
+      {
+        "en": "See you next year—it's only two days away!",
+        "ko": "내년에 보자. 이틀밖에 안 남았어!"
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "phrase",
+    "term": "here we go",
+    "meaning": "자, 간다, 시작이다",
+    "note": "무언가를 시작할 때. 'Here we go again'(또 시작이네)은 짜증 섞인 표현.",
+    "examples": [
+      {
+        "en": "Okay, here we go—ten seconds to midnight!",
+        "ko": "자, 간다. 자정까지 10초!"
+      },
+      {
+        "en": "He's complaining again. Here we go again.",
+        "ko": "또 불평이네. 또 시작이야."
+      }
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "type": "phrase",
+    "term": "call it a year",
+    "meaning": "한 해를 마무리하다",
+    "note": "'call it a day'(오늘은 여기까지)를 응용한 표현.",
+    "examples": [
+      {
+        "en": "We finished the last project, so let's call it a year.",
+        "ko": "마지막 프로젝트를 끝냈으니 올해는 여기까지 하자."
+      },
+      {
+        "en": "After the holiday party, the office called it a year.",
+        "ko": "송년 파티 후 사무실은 한 해 업무를 마쳤다."
+      }
+    ],
+    "added": "2026-12-31"
   }
 ]
