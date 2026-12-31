@@ -32661,5 +32661,515 @@
       }
     ],
     "added": "2026-12-31"
+  },
+  {
+    "type": "idiom",
+    "term": "zip it",
+    "meaning": "입 다물어, 조용히 해",
+    "note": "'Zip your lip'과 같음. 친한 사이에서 쓰는 직설적·장난스러운 표현. 윗사람에겐 무례.",
+    "examples": [
+      {
+        "en": "Zip it! I'm trying to watch the movie.",
+        "ko": "조용히 해! 영화 보는 중이잖아."
+      },
+      {
+        "en": "He started to complain, but I told him to zip it.",
+        "ko": "그가 불평하려 해서 입 다물라고 했어."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "idiom",
+    "term": "break even",
+    "meaning": "본전치기하다, 손익분기점에 이르다",
+    "note": "손해도 이익도 없을 때. 명사 'break-even point'(손익분기점).",
+    "examples": [
+      {
+        "en": "We finally broke even after two years.",
+        "ko": "2년 만에 드디어 본전을 찾았어."
+      },
+      {
+        "en": "The movie needs $200 million to break even.",
+        "ko": "그 영화는 손익분기점을 넘으려면 2억 달러가 필요하다."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "idiom",
+    "term": "keep it under your hat",
+    "meaning": "비밀로 해 둬",
+    "note": "아직 공개하지 말라고 부탁할 때. 'keep it to yourself'와 비슷, 조금 옛스럽고 친근함.",
+    "examples": [
+      {
+        "en": "I'm getting promoted, but keep it under your hat.",
+        "ko": "나 승진해. 근데 비밀로 해 줘."
+      },
+      {
+        "en": "Keep it under your hat until the official announcement.",
+        "ko": "공식 발표 전까진 비밀로 해 둬."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "idiom",
+    "term": "a piece of the pie",
+    "meaning": "몫, 이익의 일부",
+    "note": "수익·시장 점유율을 나눠 가질 때. 'a bigger piece of the pie'(더 큰 몫).",
+    "examples": [
+      {
+        "en": "Everyone wants a piece of the pie.",
+        "ko": "다들 자기 몫을 원해."
+      },
+      {
+        "en": "Smaller companies are fighting for a bigger piece of the pie.",
+        "ko": "작은 회사들이 더 큰 몫을 차지하려 경쟁하고 있다."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "idiom",
+    "term": "second nature",
+    "meaning": "몸에 밴 습관, 제2의 천성",
+    "note": "반복해서 자연스럽게 하게 된 것. 'become second nature (to someone)'. 새해 습관 만들기에 딱.",
+    "examples": [
+      {
+        "en": "After a month, speaking English became second nature.",
+        "ko": "한 달 지나자 영어로 말하는 게 몸에 뱄어."
+      },
+      {
+        "en": "Driving is second nature to her now.",
+        "ko": "이제 그녀에게 운전은 몸에 밴 일이야."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "idiom",
+    "term": "the big picture",
+    "meaning": "전체적인 그림, 큰 그림",
+    "note": "세부보다 전체 상황을 볼 때. 'see/look at the big picture'.",
+    "examples": [
+      {
+        "en": "Don't get lost in the details—look at the big picture.",
+        "ko": "세부에 빠지지 말고 큰 그림을 봐."
+      },
+      {
+        "en": "In the big picture, one bad day doesn't matter.",
+        "ko": "큰 그림에서 보면 하루 망친 건 별거 아니야."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "idiom",
+    "term": "cash in on",
+    "meaning": "~을 이용해 돈을 벌다, 덕을 보다",
+    "note": "유행·기회를 이용해 이익을 챙길 때. 다소 기회주의적인 뉘앙스도.",
+    "examples": [
+      {
+        "en": "Stores are cashing in on the New Year's resolution crowd.",
+        "ko": "가게들이 새해 결심 인파 덕을 보고 있다."
+      },
+      {
+        "en": "He cashed in on his fame with a clothing line.",
+        "ko": "그는 유명세를 이용해 의류 브랜드로 돈을 벌었다."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "idiom",
+    "term": "by a hair",
+    "meaning": "아슬아슬하게, 간발의 차로",
+    "note": "'by a hair's breadth'의 줄임. 'by a nose'(경마)와 비슷.",
+    "examples": [
+      {
+        "en": "We won the game by a hair.",
+        "ko": "간발의 차로 경기에서 이겼어."
+      },
+      {
+        "en": "I missed the train by a hair.",
+        "ko": "아슬아슬하게 기차를 놓쳤어."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "idiom",
+    "term": "in deep water",
+    "meaning": "곤경에 빠진, 큰일 난",
+    "note": "'in hot water'(혼날 처지)보다 더 심각한 어려움.",
+    "examples": [
+      {
+        "en": "The company is in deep water after the scandal.",
+        "ko": "그 회사는 스캔들 후 곤경에 빠졌다."
+      },
+      {
+        "en": "If you lie to the police, you'll be in deep water.",
+        "ko": "경찰에게 거짓말하면 큰일 난다."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "idiom",
+    "term": "know-it-all",
+    "meaning": "아는 척하는 사람, 잘난 척쟁이",
+    "note": "명사. 모든 걸 안다고 자부하는 사람을 비꼬는 말.",
+    "examples": [
+      {
+        "en": "Nobody likes a know-it-all.",
+        "ko": "잘난 척하는 사람은 아무도 안 좋아해."
+      },
+      {
+        "en": "Stop being such a know-it-all.",
+        "ko": "그만 좀 아는 척해."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "word",
+    "term": "weigh",
+    "meaning": "(동) 검토하다, 저울질하다; 무게가 ~이다",
+    "note": "'weigh options/strikes'(~을 검토하다). 트럼프 행정부가 이란 추가 공격을 검토 중. 'weigh in'(의견을 내다).",
+    "examples": [
+      {
+        "en": "The administration is weighing new strikes on Iran.",
+        "ko": "행정부는 이란에 대한 추가 공격을 검토하고 있다."
+      },
+      {
+        "en": "We need to weigh the pros and cons.",
+        "ko": "장단점을 따져 봐야 해."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "word",
+    "term": "endgame",
+    "meaning": "(명) 최종 목표, 출구 전략, 마무리 단계",
+    "note": "원래 체스 '종반전'. 'no clear endgame'(분명한 출구 전략이 없다)은 군사·정치 분석 단골.",
+    "examples": [
+      {
+        "en": "Analysts say the operation has no clear endgame.",
+        "ko": "분석가들은 그 작전에 분명한 출구 전략이 없다고 말한다."
+      },
+      {
+        "en": "What's the endgame here?",
+        "ko": "이걸로 결국 뭘 얻겠다는 거야?"
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "word",
+    "term": "copper",
+    "meaning": "(명) 구리",
+    "note": "정제 구리 수입에 15% 관세(1월 1일부터). 'copper prices', 'refined copper'.",
+    "examples": [
+      {
+        "en": "A 15% tariff on copper imports takes effect January 1.",
+        "ko": "구리 수입품에 대한 15% 관세가 1월 1일부터 시행된다."
+      },
+      {
+        "en": "Copper prices surged on the news.",
+        "ko": "그 소식에 구리 가격이 급등했다."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "word",
+    "term": "refined",
+    "meaning": "(형) 정제된; 세련된",
+    "note": "'refined copper/oil/sugar'(정제된). 사람·취향에 쓰면 '세련된'. 동사 refine, 명사 refinery(정유소).",
+    "examples": [
+      {
+        "en": "The tariff applies to refined copper.",
+        "ko": "그 관세는 정제 구리에 적용된다."
+      },
+      {
+        "en": "She has very refined taste in music.",
+        "ko": "그녀는 음악 취향이 아주 세련됐다."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "word",
+    "term": "avalanche",
+    "meaning": "(명) 눈사태; (비유) 쇄도",
+    "note": "인도령 카슈미르 눈사태로 약 60명 사망 추정(미확인). 'an avalanche of emails'(이메일 폭주).",
+    "examples": [
+      {
+        "en": "About 60 people are feared dead in an avalanche.",
+        "ko": "눈사태로 약 60명이 숨진 것으로 우려된다."
+      },
+      {
+        "en": "I came back to an avalanche of emails.",
+        "ko": "돌아오니 이메일이 쏟아져 있었어."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "word",
+    "term": "hospitalized",
+    "meaning": "(형/동) 입원한, 입원시키다",
+    "note": "'be hospitalized with/for ~'. 뉴스에서 'admitted to hospital'과 같은 뜻.",
+    "examples": [
+      {
+        "en": "The player was hospitalized after his injury became infected.",
+        "ko": "그 선수는 부상 부위가 감염돼 입원했다."
+      },
+      {
+        "en": "Two people were hospitalized after the crash.",
+        "ko": "사고 후 두 명이 입원했다."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "word",
+    "term": "infected",
+    "meaning": "(형) 감염된",
+    "note": "'become infected', 'infected wound'. 컴퓨터 바이러스에도. 명사 infection.",
+    "examples": [
+      {
+        "en": "The wound became infected.",
+        "ko": "상처가 감염됐다."
+      },
+      {
+        "en": "My laptop got infected with malware.",
+        "ko": "노트북이 악성코드에 감염됐어."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "word",
+    "term": "homicide",
+    "meaning": "(명) 살인 (사건)",
+    "note": "'murder'보다 넓은 법률·경찰 용어. 'homicide investigation/detective'.",
+    "examples": [
+      {
+        "en": "Police opened a homicide investigation.",
+        "ko": "경찰은 살인 사건 수사에 착수했다."
+      },
+      {
+        "en": "Homicides fell sharply this year.",
+        "ko": "올해 살인 사건이 급감했다."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "word",
+    "term": "scale",
+    "meaning": "(명) 규모; 저울; (동) 오르다",
+    "note": "'the timing and scale of the attack'(공격의 시기와 규모). 'large-scale', 'scale back'(축소하다), 'scale up'(확대하다).",
+    "examples": [
+      {
+        "en": "The scale of any attack remains unclear.",
+        "ko": "공격의 규모는 여전히 불분명하다."
+      },
+      {
+        "en": "The company scaled back its plans.",
+        "ko": "그 회사는 계획을 축소했다."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "word",
+    "term": "take effect",
+    "meaning": "(구) 시행되다, 효력이 생기다",
+    "note": "법·관세·휴전이 발효될 때. 'come into effect'와 같음. 약이 '효과가 나타나다'도.",
+    "examples": [
+      {
+        "en": "The ceasefire takes effect at midnight.",
+        "ko": "휴전은 자정에 발효된다."
+      },
+      {
+        "en": "The medicine will take effect in 20 minutes.",
+        "ko": "약은 20분 뒤에 효과가 나타날 거야."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "phrase",
+    "term": "a fresh start",
+    "meaning": "새 출발",
+    "note": "'make/get a fresh start'. 새해·이직·이사 등에. 'a clean slate'와 비슷.",
+    "examples": [
+      {
+        "en": "The new year is a chance for a fresh start.",
+        "ko": "새해는 새 출발의 기회야."
+      },
+      {
+        "en": "Moving to a new city gave me a fresh start.",
+        "ko": "새 도시로 이사한 게 새 출발이 됐어."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "phrase",
+    "term": "make a toast (to ~)",
+    "meaning": "(~을 위해) 건배하다, 건배사를 하다",
+    "note": "'propose a toast'(격식). 'Let's make a toast to the new year!'",
+    "examples": [
+      {
+        "en": "Let's make a toast to the new year!",
+        "ko": "새해를 위해 건배하자!"
+      },
+      {
+        "en": "He stood up to make a toast to the couple.",
+        "ko": "그는 신랑 신부를 위해 건배사를 하려고 일어섰다."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "phrase",
+    "term": "kick off",
+    "meaning": "시작하다, 개시하다",
+    "note": "행사·시즌·회의 시작. 명사 'kickoff'. 'kick off the new year with ~'.",
+    "examples": [
+      {
+        "en": "Let's kick off the new year with a healthy breakfast.",
+        "ko": "건강한 아침으로 새해를 시작하자."
+      },
+      {
+        "en": "The conference kicks off on Monday.",
+        "ko": "회의는 월요일에 시작한다."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "phrase",
+    "term": "off to a good start",
+    "meaning": "순조롭게 시작한",
+    "note": "'get off to a good/bad/rough start'. 시작이 어땠는지 말할 때.",
+    "examples": [
+      {
+        "en": "The year is off to a good start.",
+        "ko": "올해 시작이 순조로워."
+      },
+      {
+        "en": "We got off to a rough start, but things improved.",
+        "ko": "처음엔 삐걱댔지만 나아졌어."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "phrase",
+    "term": "stay on track",
+    "meaning": "계획대로 가다, 궤도를 유지하다",
+    "note": "목표에서 벗어나지 않을 때. 반대 'get off track'. 'keep ~ on track'.",
+    "examples": [
+      {
+        "en": "An app helps me stay on track with my goals.",
+        "ko": "앱 덕분에 목표대로 잘 가고 있어."
+      },
+      {
+        "en": "The project is staying on track.",
+        "ko": "프로젝트가 일정대로 진행되고 있다."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "phrase",
+    "term": "set a goal",
+    "meaning": "목표를 세우다",
+    "note": "'set a goal to ~ / of ~ing'. 'reach/achieve a goal'(목표를 달성하다).",
+    "examples": [
+      {
+        "en": "I set a goal to read 20 books this year.",
+        "ko": "올해 책 20권 읽기를 목표로 세웠어."
+      },
+      {
+        "en": "Set a realistic goal and stick to it.",
+        "ko": "현실적인 목표를 세우고 지켜."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "phrase",
+    "term": "get into the habit of ~ing",
+    "meaning": "~하는 습관을 들이다",
+    "note": "반대 'get out of the habit of ~ing'. 'make a habit of ~ing'와 비슷.",
+    "examples": [
+      {
+        "en": "I'm trying to get into the habit of studying every morning.",
+        "ko": "매일 아침 공부하는 습관을 들이려고 해."
+      },
+      {
+        "en": "Get into the habit of drinking more water.",
+        "ko": "물을 더 마시는 습관을 들여."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "phrase",
+    "term": "break a habit",
+    "meaning": "습관을 끊다",
+    "note": "나쁜 습관을 고칠 때. 'kick a habit'(더 캐주얼, 중독성 있는 습관).",
+    "examples": [
+      {
+        "en": "It takes time to break a bad habit.",
+        "ko": "나쁜 습관을 끊는 데는 시간이 걸려."
+      },
+      {
+        "en": "I finally broke the habit of checking my phone in bed.",
+        "ko": "침대에서 폰 보는 습관을 드디어 끊었어."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "phrase",
+    "term": "make a habit of ~ing",
+    "meaning": "~하는 것을 습관으로 삼다",
+    "note": "부정문 'I don't make a habit of this'(원래 이러는 사람 아니야)도 자주 씀.",
+    "examples": [
+      {
+        "en": "Make a habit of writing down three new words a day.",
+        "ko": "하루에 새 단어 세 개씩 적는 걸 습관으로 만들어."
+      },
+      {
+        "en": "I don't usually eat this late—I don't make a habit of it.",
+        "ko": "원래 이렇게 늦게 안 먹어. 습관 아니야."
+      }
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "type": "phrase",
+    "term": "this time around",
+    "meaning": "이번에는",
+    "note": "전과 다르게 이번엔 어떻다고 대비할 때.",
+    "examples": [
+      {
+        "en": "This time around, I'm going to keep my resolutions.",
+        "ko": "이번에는 새해 결심을 꼭 지킬 거야."
+      },
+      {
+        "en": "Prices are rising faster this time around.",
+        "ko": "이번엔 물가가 더 빨리 오르고 있다."
+      }
+    ],
+    "added": "2027-01-01"
   }
 ]
