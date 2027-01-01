@@ -33171,5 +33171,515 @@
       }
     ],
     "added": "2027-01-01"
+  },
+  {
+    "type": "idiom",
+    "term": "an early bird",
+    "meaning": "아침형 인간, 일찍 일어나는 사람",
+    "note": "'The early bird catches the worm'(일찍 일어나는 새가 벌레를 잡는다)에서. 반대 'a night owl'. 'early-bird discount'(조기 할인).",
+    "examples": [
+      {
+        "en": "I'm an early bird—I'm up by 5 every day.",
+        "ko": "난 아침형이라 매일 5시면 일어나."
+      },
+      {
+        "en": "Book now to get the early-bird price.",
+        "ko": "지금 예약하면 조기 할인가를 받을 수 있어."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "idiom",
+    "term": "screw up",
+    "meaning": "망치다, 실수하다",
+    "note": "캐주얼. 명사 'screwup'(실수). 'mess up'과 비슷하지만 조금 더 거침.",
+    "examples": [
+      {
+        "en": "I totally screwed up the presentation.",
+        "ko": "발표를 완전히 망쳤어."
+      },
+      {
+        "en": "Don't worry, everyone screws up sometimes.",
+        "ko": "걱정 마, 누구나 가끔 실수해."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "idiom",
+    "term": "big shot",
+    "meaning": "거물, 잘나가는 사람",
+    "note": "중요한 인물. 비꼬는 뉘앙스로 'Mr. Big Shot'처럼도 씀.",
+    "examples": [
+      {
+        "en": "He's a big shot at a tech company now.",
+        "ko": "그는 이제 IT 회사의 거물이야."
+      },
+      {
+        "en": "She acts like a big shot, but she's new here.",
+        "ko": "그녀는 거물인 척하지만 여기 새로 왔어."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "idiom",
+    "term": "dead end",
+    "meaning": "막다른 길, 가망 없는 상황",
+    "note": "길뿐 아니라 일·관계에도. 'a dead-end job'(앞날 없는 일).",
+    "examples": [
+      {
+        "en": "The investigation hit a dead end.",
+        "ko": "수사가 막다른 길에 부딪혔다."
+      },
+      {
+        "en": "I'm stuck in a dead-end job.",
+        "ko": "앞날 없는 일에 갇혀 있어."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "idiom",
+    "term": "fed up (with ~)",
+    "meaning": "(~에) 진저리가 난, 질린",
+    "note": "오래 참다가 더는 못 참겠을 때. 'sick and tired of'와 비슷.",
+    "examples": [
+      {
+        "en": "I'm fed up with all this rain.",
+        "ko": "이 비에 진저리가 나."
+      },
+      {
+        "en": "Voters are fed up with rising prices.",
+        "ko": "유권자들은 치솟는 물가에 질려 있다."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "idiom",
+    "term": "feel blue",
+    "meaning": "우울하다, 기분이 처지다",
+    "note": "'blue'=우울. 'the holiday blues'(연휴 후 우울감), 'the Monday blues'.",
+    "examples": [
+      {
+        "en": "I've been feeling a bit blue since the holidays ended.",
+        "ko": "연휴가 끝나고 좀 우울해."
+      },
+      {
+        "en": "Call me if you're feeling blue.",
+        "ko": "기분 처지면 전화해."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "idiom",
+    "term": "have a ball",
+    "meaning": "아주 즐거운 시간을 보내다",
+    "note": "'have a blast'와 같음. 파티·여행 후기에.",
+    "examples": [
+      {
+        "en": "We had a ball at the New Year's party.",
+        "ko": "새해 파티에서 정말 신나게 놀았어."
+      },
+      {
+        "en": "The kids had a ball at the beach.",
+        "ko": "애들이 해변에서 정말 즐거워했어."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "idiom",
+    "term": "make it big",
+    "meaning": "크게 성공하다, 대박 나다",
+    "note": "연예인·사업가로 유명해질 때. 'make it'(성공하다)보다 강함.",
+    "examples": [
+      {
+        "en": "She moved to LA hoping to make it big.",
+        "ko": "그녀는 크게 성공하길 바라며 LA로 갔다."
+      },
+      {
+        "en": "He made it big with his first app.",
+        "ko": "그는 첫 앱으로 대박을 쳤다."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "idiom",
+    "term": "take a stab at",
+    "meaning": "한번 시도해 보다",
+    "note": "'have a go at', 'give it a shot'과 비슷. 잘 모르지만 해 볼 때.",
+    "examples": [
+      {
+        "en": "I don't know the answer, but I'll take a stab at it.",
+        "ko": "답은 모르지만 한번 해 볼게."
+      },
+      {
+        "en": "Want to take a stab at cooking dinner tonight?",
+        "ko": "오늘 저녁 요리 한번 해 볼래?"
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "idiom",
+    "term": "full of beans",
+    "meaning": "기운이 넘치는, 활기찬",
+    "note": "특히 아이들이 에너지 넘칠 때. 다소 가볍고 친근한 표현.",
+    "examples": [
+      {
+        "en": "The kids are full of beans this morning.",
+        "ko": "애들이 오늘 아침 기운이 넘쳐."
+      },
+      {
+        "en": "You're full of beans today! What happened?",
+        "ko": "오늘 왜 이렇게 쌩쌩해? 무슨 일 있어?"
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "word",
+    "term": "catastrophic",
+    "meaning": "(형) 파국적인, 재앙 수준의",
+    "note": "'potentially catastrophic storms'. 명사 catastrophe. 'disastrous'보다 강함.",
+    "examples": [
+      {
+        "en": "California faces potentially catastrophic storms.",
+        "ko": "캘리포니아는 재앙 수준이 될 수 있는 폭풍에 직면해 있다."
+      },
+      {
+        "en": "The failure could be catastrophic for the company.",
+        "ko": "그 실패는 회사에 치명적일 수 있다."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "word",
+    "term": "downpour",
+    "meaning": "(명) 폭우, 억수",
+    "note": "'heavy downpour', 'sudden downpour'. 'pour'(퍼붓다)에서.",
+    "examples": [
+      {
+        "en": "Downpours flooded streets across Southern California.",
+        "ko": "폭우로 남부 캘리포니아 곳곳의 도로가 침수됐다."
+      },
+      {
+        "en": "We got caught in a sudden downpour.",
+        "ko": "갑자기 쏟아진 폭우를 맞았어."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "word",
+    "term": "mudslide",
+    "meaning": "(명) 산사태, 토사 유출",
+    "note": "폭우로 흙이 쏟아져 내리는 것. 'landslide'(산사태, 압승)와 비슷.",
+    "examples": [
+      {
+        "en": "Heavy rain triggered mudslides in the hills.",
+        "ko": "폭우로 언덕에서 산사태가 일어났다."
+      },
+      {
+        "en": "Residents were evacuated due to mudslide risk.",
+        "ko": "산사태 위험으로 주민들이 대피했다."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "word",
+    "term": "El Niño",
+    "meaning": "(명) 엘니뇨",
+    "note": "적도 태평양 수온 상승 현상. 'El Niño-fueled storms'(엘니뇨로 강해진 폭풍). 반대 현상 La Niña.",
+    "examples": [
+      {
+        "en": "El Niño-fueled storms are battering California.",
+        "ko": "엘니뇨로 강해진 폭풍이 캘리포니아를 강타하고 있다."
+      },
+      {
+        "en": "Scientists expect a strong El Niño this winter.",
+        "ko": "과학자들은 이번 겨울 강한 엘니뇨를 예상한다."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "word",
+    "term": "effective immediately",
+    "meaning": "(구) 즉시 발효되는, 즉각 시행",
+    "note": "공지·인사 발표 단골 표현. 'effective January 1'(1월 1일부로).",
+    "examples": [
+      {
+        "en": "He was named acting ambassador, effective immediately.",
+        "ko": "그는 즉시 발효로 대사 대행에 임명됐다."
+      },
+      {
+        "en": "Effective immediately, all meetings will be online.",
+        "ko": "즉시 모든 회의는 온라인으로 진행합니다."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "word",
+    "term": "reunification",
+    "meaning": "(명) 재통일, 통일",
+    "note": "시진핑 신년사에서 대만 '통일' 언급. 'Korean reunification'. 동사 reunify.",
+    "examples": [
+      {
+        "en": "Xi called for Taiwan's reunification with China.",
+        "ko": "시진핑은 대만과 중국의 통일을 촉구했다."
+      },
+      {
+        "en": "Many Koreans hope for peaceful reunification.",
+        "ko": "많은 한국인이 평화 통일을 바란다."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "word",
+    "term": "uncertainty",
+    "meaning": "(명) 불확실성",
+    "note": "'growing uncertainty', 'economic uncertainty'. 경제·외교 뉴스 필수어.",
+    "examples": [
+      {
+        "en": "There is growing uncertainty over the talks.",
+        "ko": "회담을 둘러싼 불확실성이 커지고 있다."
+      },
+      {
+        "en": "Markets hate uncertainty.",
+        "ko": "시장은 불확실성을 싫어한다."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "word",
+    "term": "pilot",
+    "meaning": "(명) 조종사; 시범 (사업)",
+    "note": "'pilot program/project'(시범 사업)도 자주. 동사 '시범 운영하다'.",
+    "examples": [
+      {
+        "en": "The pilot was identified as a 67-year-old man.",
+        "ko": "조종사는 67세 남성으로 확인됐다."
+      },
+      {
+        "en": "The city launched a pilot program for free buses.",
+        "ko": "시는 무료 버스 시범 사업을 시작했다."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "word",
+    "term": "identify",
+    "meaning": "(동) (신원을) 확인하다, 찾아내다",
+    "note": "사건 기사: 'the victim was identified as ~'(~로 신원 확인). 'identify the cause'.",
+    "examples": [
+      {
+        "en": "Police identified the victim as a local resident.",
+        "ko": "경찰은 피해자가 지역 주민이라고 신원을 확인했다."
+      },
+      {
+        "en": "Investigators are trying to identify the cause.",
+        "ko": "조사관들은 원인을 찾으려 하고 있다."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "word",
+    "term": "single-engine",
+    "meaning": "(형) 단발(엔진 하나)의",
+    "note": "'a single-engine plane/aircraft'. 소형 비행기 사고 기사 단골.",
+    "examples": [
+      {
+        "en": "A single-engine aircraft crashed at the city airport.",
+        "ko": "단발 항공기가 시 공항에서 추락했다."
+      },
+      {
+        "en": "He flies a small single-engine plane.",
+        "ko": "그는 작은 단발기를 몬다."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "phrase",
+    "term": "catch up on ~",
+    "meaning": "(밀린 것을) 따라잡다, 몰아서 하다",
+    "note": "'catch up on sleep/work/emails/a show'. 'catch up with someone'(근황을 나누다)과 구분.",
+    "examples": [
+      {
+        "en": "I spent the weekend catching up on sleep.",
+        "ko": "주말에 밀린 잠을 몰아서 잤어."
+      },
+      {
+        "en": "I need to catch up on emails after the holiday.",
+        "ko": "연휴 끝나고 밀린 이메일을 처리해야 해."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "phrase",
+    "term": "run errands",
+    "meaning": "볼일을 보다, 심부름하다",
+    "note": "은행·마트·우체국 등 자잘한 일을 처리할 때.",
+    "examples": [
+      {
+        "en": "I have to run some errands this afternoon.",
+        "ko": "오늘 오후에 볼일이 좀 있어."
+      },
+      {
+        "en": "Saturday is my day for running errands.",
+        "ko": "토요일은 볼일 보는 날이야."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "phrase",
+    "term": "get back into the swing of things",
+    "meaning": "다시 일상에 적응하다, 감을 되찾다",
+    "note": "연휴·휴가 후 복귀할 때 아주 자주 씀.",
+    "examples": [
+      {
+        "en": "It takes a few days to get back into the swing of things after the holidays.",
+        "ko": "연휴 후엔 다시 적응하는 데 며칠 걸려."
+      },
+      {
+        "en": "I'm slowly getting back into the swing of things.",
+        "ko": "조금씩 다시 감을 찾고 있어."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "phrase",
+    "term": "ease into ~",
+    "meaning": "~에 서서히 적응하다, 천천히 시작하다",
+    "note": "갑자기 말고 천천히. 'ease into the new year', 'ease back into work'.",
+    "examples": [
+      {
+        "en": "Let's ease into the new year with a light schedule.",
+        "ko": "가벼운 일정으로 새해를 천천히 시작하자."
+      },
+      {
+        "en": "Ease into exercise if you haven't worked out in a while.",
+        "ko": "한동안 운동 안 했으면 천천히 시작해."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "phrase",
+    "term": "recharge one's batteries",
+    "meaning": "재충전하다, 기운을 회복하다",
+    "note": "휴식으로 에너지를 채울 때. 짧게 'recharge'.",
+    "examples": [
+      {
+        "en": "A quiet weekend helped me recharge my batteries.",
+        "ko": "조용한 주말 덕에 재충전했어."
+      },
+      {
+        "en": "Take a day off to recharge.",
+        "ko": "하루 쉬면서 재충전해."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "phrase",
+    "term": "wind down",
+    "meaning": "긴장을 풀다; 서서히 끝나다",
+    "note": "(w'ai'nd, 바람 wind와 발음 다름) 자기 전 휴식, 행사·사업이 마무리될 때.",
+    "examples": [
+      {
+        "en": "I read a book to wind down before bed.",
+        "ko": "자기 전에 긴장 풀려고 책을 읽어."
+      },
+      {
+        "en": "The holiday season is winding down.",
+        "ko": "연말연시가 서서히 끝나 가고 있다."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "phrase",
+    "term": "have time to kill",
+    "meaning": "시간이 남다, 때울 시간이 있다",
+    "note": "'kill time'(시간을 때우다). 'We have an hour to kill'.",
+    "examples": [
+      {
+        "en": "We have an hour to kill before the movie.",
+        "ko": "영화 시작 전까지 한 시간이 남아."
+      },
+      {
+        "en": "If you have time to kill, check out the bookstore.",
+        "ko": "시간 남으면 그 서점 가 봐."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "phrase",
+    "term": "it's been ages",
+    "meaning": "정말 오랜만이다",
+    "note": "'It's been a while', 'Long time no see'와 비슷. 'It's been ages since I ~'.",
+    "examples": [
+      {
+        "en": "Hey! It's been ages! How are you?",
+        "ko": "야! 정말 오랜만이다! 잘 지냈어?"
+      },
+      {
+        "en": "It's been ages since I went to the movies.",
+        "ko": "영화관 간 지 정말 오래됐어."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "phrase",
+    "term": "keep me posted",
+    "meaning": "계속 소식 알려 줘",
+    "note": "업무·일상 모두. 'keep me updated / in the loop'와 비슷.",
+    "examples": [
+      {
+        "en": "Keep me posted on how the interview goes.",
+        "ko": "면접 어떻게 됐는지 알려 줘."
+      },
+      {
+        "en": "Thanks for the update. Keep me posted.",
+        "ko": "알려 줘서 고마워. 계속 소식 전해 줘."
+      }
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "type": "phrase",
+    "term": "if you ask me",
+    "meaning": "내 생각엔, 내가 보기엔",
+    "note": "묻지 않았어도 의견을 낼 때. 'in my opinion'보다 구어적.",
+    "examples": [
+      {
+        "en": "If you ask me, the movie was too long.",
+        "ko": "내가 보기엔 그 영화 너무 길었어."
+      },
+      {
+        "en": "If you ask me, we should wait.",
+        "ko": "내 생각엔 기다리는 게 좋겠어."
+      }
+    ],
+    "added": "2027-01-02"
   }
 ]
